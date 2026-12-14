@@ -39,11 +39,11 @@
         {% for category in sorted_categories %}
           {% assign category_name = category[0] %}
           {% assign category_posts = category[1] %}
-          <a class="news-category-card" href="https://www.google.com/search?sitesearch=djvps820.github.io&amp;q={{ category_name | url_encode }}">
+          <a class="news-category-card" href="{% case category_name %}{% when '线路知识' %}/news/category/network-routing/{% when '服务器选购' %}/news/category/server-buying/{% when '系统运维' %}/news/category/system-administration/{% when '行业资讯' %}/news/category/industry-news/{% else %}/news/{% endcase %}">
             <span class="news-category-icon">{% case category_name %}{% when '线路知识' %}NET{% when '服务器选购' %}VPS{% when '系统运维' %}SYS{% when '行业资讯' %}IDC{% else %}DOC{% endcase %}</span>
             <span class="news-category-name">{{ category_name | escape }}</span>
             <span class="news-category-count">{{ category_posts.size }} 篇文章</span>
-            <span class="news-category-arrow">搜索主题 →</span>
+            <span class="news-category-arrow">查看分类 →</span>
           </a>
         {% endfor %}
       </div>
