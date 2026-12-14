@@ -1,0 +1,26 @@
+---
+pagination:
+  enabled: true
+  per_page: 20
+  permalink: '/page/:num/'
+  sort_field: date
+  sort_reverse: true
+---
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ page.autopages.display_name | default: page.title | escape }} 文章归档｜DJVPS820</title>
+<meta name="description" content="浏览 {{ page.autopages.display_name | default: page.title | escape }} 主题下的服务器资讯和技术文章，支持分页阅读。">
+<meta name="robots" content="index,follow"><link rel="canonical" href="{{ page.url | absolute_url }}"><link rel="stylesheet" href="/assets/css/site.css">
+</head><body>{% include common/header.html %}{% include common/top-ads.html %}
+<main class="news-hub-container news-category-archive">
+<nav class="post-breadcrumb"><a href="/">首页</a><span>›</span><a href="/news/">内容中心</a><span>›</span><span>{{ page.autopages.display_name | default: page.title | escape }}</span></nav>
+<header class="news-archive-header"><span class="eyebrow">TOPIC ARCHIVE</span><h1>{{ page.autopages.display_name | default: page.title | escape }}</h1><p>本主题文章按发布时间排列，每页最多 20 篇。</p><a href="/news/">← 返回内容中心</a></header>
+<div class="news-archive-count">当前第 {{ paginator.page }} 页，共 {{ paginator.total_pages }} 页 · {{ paginator.total_posts }} 篇文章</div>
+<div class="news-feed">
+{% for post in paginator.posts %}
+<article class="news-feed-item"><time class="news-feed-date" datetime="{{ post.date | date_to_xmlschema }}"><strong>{{ post.date | date: "%d" }}</strong><span>{{ post.date | date: "%Y.%m" }}</span></time><div class="news-feed-content"><div class="news-feed-meta"><span>{{ page.autopages.display_name | escape }}</span><span>·</span><time>{{ post.date | date: "%Y-%m-%d" }}</time></div><h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2><p>{{ post.description | default: post.excerpt | strip_html | normalize_whitespace | truncate: 180 }}</p><a class="news-read-link" href="{{ post.url | relative_url }}">阅读全文 →</a></div></article>
+{% endfor %}
+</div>
+{% include news/pagination.html %}
+</main>{% include common/sidebar-ads.html %}{% include common/footer.html %}{% include common/scripts.html %}</body></html>
