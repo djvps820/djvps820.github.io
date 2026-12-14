@@ -1,8 +1,8 @@
-<aside class="side-ad-zone" aria-label="页面侧边广告位">
-  <div class="side-ad-title">合作推荐 <span>SPONSORED</span></div>
-  <div class="ad-slot ad-side ad-a"><strong>广告位 01</strong><small>200 × 100</small></div>
-  <div class="ad-slot ad-side ad-b"><strong>广告位 02</strong><small>200 × 100</small></div>
-  <div class="ad-slot ad-side ad-c"><strong>广告位 03</strong><small>200 × 100</small></div>
-  <div class="ad-slot ad-side ad-d"><strong>广告位 04</strong><small>200 × 100</small></div>
-  <div class="ad-slot ad-side ad-e"><strong>广告位 05</strong><small>200 × 100</small></div>
+{% comment %}Reserved inventory: five 200x100 slots. Hidden until a paid placement is configured.{% endcomment %}
+{% if site.data.ad_slots.enabled %}
+<aside class="side-ad-zone" aria-label="广告合作展示">
+{% for slot in site.data.ad_slots.sidebar %}{% if slot.enabled and slot.image %}
+<a class="ad-slot ad-side" href="{{ slot.url | default: '#' }}" rel="sponsored nofollow noopener" target="_blank" aria-label="{{ slot.alt | escape }}"><img src="{{ slot.image | relative_url }}" alt="{{ slot.alt | escape }}" width="200" height="100" loading="lazy"></a>
+{% endif %}{% endfor %}
 </aside>
+{% endif %}
