@@ -30,6 +30,8 @@ autopages:
       cased: false
   tags:
     enabled: false
+  collections:
+    enabled: false
 permalink: /:categories/:year/:month/:day/:title/
 collections:
   providers:
