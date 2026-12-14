@@ -1,7 +1,8 @@
-<section class="top-ad-zone" aria-label="首页及全站顶部广告位"><div class="ad-zone-inner">
-  <div class="ad-slot ad-top ad-a"><span>广告位 01</span><strong>1920 × 100</strong><small>品牌展示 / 旗舰广告</small></div>
-  <div class="ad-slot ad-top ad-b"><span>广告位 02</span><strong>1920 × 100</strong><small>IDC 服务商推广</small></div>
-  <div class="ad-slot ad-top ad-c"><span>广告位 03</span><strong>1920 × 100</strong><small>云服务器产品推荐</small></div>
-  <div class="ad-slot ad-top ad-d"><span>广告位 04</span><strong>1920 × 100</strong><small>活动与优惠信息</small></div>
-  <div class="ad-slot ad-top ad-e"><span>广告位 05</span><strong>1920 × 100</strong><small>合作展示区域</small></div>
+{% comment %}Reserved inventory: five 1920x100 slots. Enable ads in _data/ad_slots.yml and add creatives to publish. Empty slots are intentionally not rendered.{% endcomment %}
+{% if site.data.ad_slots.enabled %}
+<section class="top-ad-zone" aria-label="广告合作展示"><div class="ad-zone-inner">
+{% for slot in site.data.ad_slots.top %}{% if slot.enabled and slot.image %}
+<a class="ad-slot ad-top" href="{{ slot.url | default: '#' }}" rel="sponsored nofollow noopener" target="_blank" aria-label="{{ slot.alt | escape }}"><img src="{{ slot.image | relative_url }}" alt="{{ slot.alt | escape }}" width="1920" height="100" loading="lazy"></a>
+{% endif %}{% endfor %}
 </div></section>
+{% endif %}
