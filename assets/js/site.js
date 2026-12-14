@@ -8,7 +8,7 @@ function setupPager(config){
   var items=Array.from(root.querySelectorAll(".paged-item")),pageSize=Number(root.dataset.pageSize||config.pageSize||12),page=1;
   var search=document.querySelector(config.search),category=document.querySelector(config.category),region=document.querySelector(config.region),count=document.querySelector(config.count),empty=document.querySelector(config.empty),pager=document.querySelector(config.pager);
   function filtered(){var q=(search&&search.value||"").trim().toLowerCase(),c=category&&category.value||"",r=region&&region.value||"";
-    return items.filter(function(item){var text=((item.dataset.name||"")+" "+(item.dataset.title||"")).toLowerCase(),cats=(item.dataset.category||"").toLowerCase(),regions=(item.dataset.region||"").toLowerCase();return (!q||text.indexOf(q)>-1)&&(!c||cats.indexOf(c.toLowerCase())>-1)&&(!r||regions.indexOf(r.toLowerCase())>-1);});
+    return items.filter(function(item){var text=((item.dataset.name||"")+" "+(item.dataset.title||"")+" "+(item.dataset.search||"")).toLowerCase(),cats=(item.dataset.category||"").toLowerCase(),regions=(item.dataset.region||"").toLowerCase();return (!q||text.indexOf(q)>-1)&&(!c||cats.indexOf(c.toLowerCase())>-1)&&(!r||regions.indexOf(r.toLowerCase())>-1);});
   }
   function render(){var list=filtered(),pages=Math.max(1,Math.ceil(list.length/pageSize));page=Math.min(page,pages);items.forEach(function(item){item.hidden=true;});list.forEach(function(item,i){item.hidden=i<(page-1)*pageSize||i>=page*pageSize;});
     if(count)count.textContent="共 "+list.length+" 条";if(empty)empty.hidden=list.length>0;
@@ -23,6 +23,7 @@ function setupPager(config){
 document.addEventListener("DOMContentLoaded",function(){
   document.querySelectorAll("[data-news-topic]").forEach(function(link){link.addEventListener("click",function(){var select=document.querySelector("[data-news-category]");if(select){select.value=link.dataset.newsTopic;select.dispatchEvent(new Event("change",{bubbles:true}));}});});
   setupPager({root:"[data-directory-list]",search:"[data-directory-search]",region:"[data-directory-region]",category:"[data-directory-category]",count:"[data-directory-count]",empty:"[data-directory-empty]",pager:"[data-directory-pagination]",pageSize:12});
+  setupPager({root:"[data-product-list]",search:"[data-product-search]",region:"[data-region-filter]",category:"[data-category-filter]",count:"[data-product-count]",empty:"[data-product-empty]",pager:"[data-product-pagination]",pageSize:12});
   setupPager({root:"[data-news-list]",search:"[data-news-search]",category:"[data-news-category]",empty:"[data-news-empty]",pager:"[data-news-pagination]",pageSize:10});
 });
 document.addEventListener("DOMContentLoaded",function(){
