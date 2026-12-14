@@ -4,7 +4,7 @@
   regions: ["香港", "澳大利亚", "韩国", "日本", "俄罗斯", "美国"]
   categories: ["云服务器", "物理服务器"]
   summary: "站内既有资料介绍其云服务器与物理服务器产品，覆盖多个数据中心地区。购买前请核对实名要求、线路、续费价格和退款规则。"
-  profile_url: "/"
+  profile_url: "/idc/dogyun.html"
   official_url: "https://www.dogyun.com/"
   affiliate_url: "https://www.dogyun.com/?ref=djvps820"
   updated: "2026-12-14"
@@ -14,7 +14,7 @@
   regions: ["香港"]
   categories: ["物理服务器", "BGP 网络", "云服务器"]
   summary: "站内既有资料主要介绍香港服务器与 BGP 网络方案。线路名称、回程路由、带宽和促销条件应以具体产品页面为准。"
-  profile_url: "/hkserver.html"
+  profile_url: "/idc/yecaoyun.html"
   official_url: "https://www.yecaoyun.com/"
   affiliate_url: "https://my.yecaoyun.com/aff.php?aff=5703"
   updated: "2026-12-14"
