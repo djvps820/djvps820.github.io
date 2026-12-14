@@ -64,4 +64,3 @@ author: "DJVPS820 编辑部"
 
 GitHub Pages 使用官方支持的 `jekyll-paginate` 插件和 `github-pages` Gemfile。不要重新加入 `jekyll-paginate-v2` 等 GitHub Pages 默认构建环境不支持的插件；如果未来确实需要复杂分类分页，应先将 Pages 发布源切换为自定义 GitHub Actions，再启用额外插件。
 
-GitHub Pages 使用仓库内的自定义 Actions 工作流构建，必须保留 `Gemfile`、`.github/workflows/pages.yml` 与 `plugins: jekyll-paginate-v2` 配置。发布前检查 Actions 的 build 与 deploy 两个任务均成功。
