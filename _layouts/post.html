@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ page.title | escape }}｜DJVPS820</title>
+<meta name="description" content="{{ page.description | default: page.excerpt | strip_html | normalize_whitespace | truncate: 155 | escape }}">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<link rel="icon" href="/favicon.png"><link rel="stylesheet" href="/assets/css/site.css">
+<meta property="og:type" content="article"><meta property="og:title" content="{{ page.title | escape }}"><meta property="og:description" content="{{ page.description | default: page.excerpt | strip_html | normalize_whitespace | truncate: 155 | escape }}"><meta property="og:url" content="{{ page.url | absolute_url }}">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":{{ page.title | jsonify }},"description":{{ page.description | default: page.excerpt | strip_html | normalize_whitespace | jsonify }},"datePublished":"{{ page.date | date_to_xmlschema }}","dateModified":"{{ page.last_modified_at | default: page.date | date_to_xmlschema }}","mainEntityOfPage":{"@type":"WebPage","@id":"{{ page.url | absolute_url }}"},"author":{"@type":"Organization","name":"DJVPS820"},"publisher":{"@type":"Organization","name":"DJVPS820","url":"https://djvps820.github.io/"}}</script>
+</head>
+<body>
+{% include common/header.html %}
+{% include common/top-ads.html %}
+<main class="listing-wrap post-layout">
+<nav aria-label="面包屑" class="disclosure"><a href="/">首页</a> / <a href="/news/">行业资讯</a> / {{ page.title | escape }}</nav>
+<article class="post-article">
+<header class="post-header"><div class="eyebrow">{{ page.category | default: "服务器技术" }}</div><h1>{{ page.title | escape }}</h1><p class="post-meta">发布时间：<time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y-%m-%d" }}</time>{% if page.author %}　作者：{{ page.author | escape }}{% else %}　作者：DJVPS820 编辑部{% endif %}</p>{% if page.description %}<p class="post-description">{{ page.description | escape }}</p>{% endif %}</header>
+<div class="post-body">{{ content }}</div>
+<p class="disclosure">本文为信息整理与技术参考。涉及服务商价格、库存、线路及优惠时，请以官方最新页面和服务条款为准。部分页面可能包含联盟推广链接。</p>
+</article>
+</main>
+{% include common/sidebar-ads.html %}
+{% include common/footer.html %}
+{% include common/scripts.html %}
+</body></html>
