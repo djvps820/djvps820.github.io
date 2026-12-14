@@ -19,3 +19,4 @@
 .profile-meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:15px}.profile-meta span{font-size:12px;background:#eaf0f8;padding:5px 10px;border-radius:20px}
 @media(max-width:900px){.product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.product-grid{grid-template-columns:1fr}.directory-toolbar input{min-width:100%}.post-body{font-size:15px}.post-body h2{font-size:22px}}
+.compare-choice{display:inline-flex;align-items:center;gap:7px;font-size:12px;color:var(--muted);margin:4px 0 10px}.compare-panel{margin:28px 0;padding:20px;border:1px solid var(--line);border-radius:12px;background:#fff}.compare-panel table{width:100%;border-collapse:collapse;display:block;overflow-x:auto}.compare-panel th,.compare-panel td{padding:10px 12px;border:1px solid var(--line);text-align:left;font-size:12px;white-space:nowrap}.compare-panel th{background:var(--paper)}.compare-panel[hidden]{display:none}
