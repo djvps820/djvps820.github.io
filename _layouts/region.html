@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ page.region }}服务器与IDC服务商｜机房地区目录｜DJVPS820</title>
+<meta name="description" content="查找{{ page.region }}机房的海外 IDC 服务商、VPS、云服务器与物理服务器资料。查看已收录商家档案、相关产品和选购注意事项。">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<link rel="stylesheet" href="/assets/css/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":{{ page.region | append: "服务器与IDC服务商" | jsonify }},"url":"{{ page.url | absolute_url }}"}</script>
+</head><body>
+{% include common/header.html %}{% include common/top-ads.html %}
+<main class="listing-wrap">
+<nav class="post-breadcrumb" aria-label="面包屑"><a href="/">首页</a><span>›</span><a href="/regions/">服务器地区</a><span>›</span><span>{{ page.region }}</span></nav>
+<div class="eyebrow">SERVER LOCATIONS</div><h1>{{ page.region }}服务器与IDC服务商</h1>
+<p>本页汇总本站已录入的{{ page.region }}机房相关服务商与服务器资料。不同商家的网络线路、机房位置、带宽计费和可售套餐可能存在差异，选购时应以具体产品页面和服务商最新说明为准。</p>
+<h2>{{ page.region }}相关服务商</h2>
+<div class="directory-list">
+{% assign found_providers = 0 %}
+{% for provider in site.providers %}{% if provider.regions contains page.region %}{% assign found_providers = found_providers | plus: 1 %}
+<div class="directory-item"><div><h3>{{ provider.name | escape }}</h3><p>{{ provider.description | escape }}</p></div><a class="text-link" href="{{ provider.url | relative_url }}">查看服务商档案 →</a></div>
+{% endif %}{% endfor %}
+{% if found_providers == 0 %}<p>该地区的服务商资料正在核实和补充中。</p>{% endif %}
+</div>
+<h2>{{ page.region }}服务器选购时需要核对什么</h2>
+<p>不要只根据机房所在国家或地区判断访问速度。购买前应确认服务器的实际数据中心城市、目标运营商去程与回程路由、带宽是独享还是共享、流量限制、IP 属性、测试地址、续费价格及退款条件。面向中国大陆用户的业务，还应结合电信、联通和移动网络分别测试；面向海外用户的业务，则应从主要客户所在国家或地区进行延迟和丢包测试。</p>
+<p>本站会在取得可核对的配置和官方资料后逐步补充具体套餐。当前尚未录入的产品参数不会用估算值代替。</p>
+<p class="notice">继续浏览：<a href="/idc/">全部海外 IDC 服务商</a> · <a href="/products/">服务器产品配置目录</a> · <a href="/news/">服务器技术文章</a></p>
+</main>
+{% include common/sidebar-ads.html %}{% include common/footer.html %}{% include common/scripts.html %}
+</body></html>
