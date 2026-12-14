@@ -27,3 +27,22 @@
 4. 付费广告与编辑测评明确区分；联盟链接使用 `rel="sponsored nofollow"`。
 5. 不要批量生成只有商家名称不同、没有独立信息价值的薄内容页面。
 6. 新增页面后同步更新 sitemap.xml，并检查 HTTP 状态、移动端布局和 Search Console 索引情况。
+
+## 发布新闻与技术文章
+
+新增文章建议放在 `_posts/` 目录，文件名使用 `YYYY-MM-DD-英文短slug.md`。文章使用 `layout: post`，新闻页会自动读取 `site.posts` 并生成列表；文章模板会统一输出导航、广告位、页脚、canonical、Open Graph 和 Article JSON-LD。
+
+示例 Front Matter：
+
+```yaml
+---
+layout: post
+title: "香港 VPS 选购时，带宽和流量应该怎么看？"
+description: "从端口带宽、月流量、线路和实际业务场景说明香港 VPS 套餐的关键参数。"
+date: 2026-12-14
+category: "服务器选购"
+author: "DJVPS820 编辑部"
+---
+```
+
+正文使用 Markdown 编写。每篇文章应有独立的问题、原创分析、真实参数或测试依据、内部链接和更新时间。不要只替换关键词批量生成相似文章。
