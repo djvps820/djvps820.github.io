@@ -1,1 +1,9 @@
+title: "DJVPS820 - IDC服务商目录与服务器技术资讯"
+description: "海外IDC服务商、VPS云服务器产品配置、网络线路与运维技术资讯。"
+url: "https://djvps820.github.io"
+baseurl: ""
+lang: "zh-CN"
+timezone: "Asia/Shanghai"
 theme: jekyll-theme-architect
+markdown: kramdown
+permalink: /:categories/:year/:month/:day/:title/
