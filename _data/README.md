@@ -46,3 +46,11 @@ author: "DJVPS820 编辑部"
 ```
 
 正文使用 Markdown 编写。每篇文章应有独立的问题、原创分析、真实参数或测试依据、内部链接和更新时间。不要只替换关键词批量生成相似文章。
+
+## 当前有效的扩展方式
+
+服务商资料放在 `_providers/`，一家公司一份 Markdown 文件；Jekyll 自动生成 `/idc/服务商slug/` 独立档案。新增商家时复制现有文件，修改唯一 `provider_id`、名称、描述、地区、类别、官网、联盟链接和核对日期。首页、IDC目录、地区目录和商家页自动读取该集合。
+
+套餐放在 `_products/`，一款套餐一份 Markdown 文件，自动生成 `/products/产品slug/`。建议字段：`provider_id`、`provider`、`region`、`category`、`cpu`、`ram`、`storage`、`bandwidth`、`traffic`、`ip`、`price`、`billing_cycle`、`official_url`、`updated`。只有核实过的值才填写，未知项留空。产品目录支持按地区、类型筛选和最多三款产品横向对比。
+
+广告位清单为 `_data/ad_slots.yml`。当前总开关为 `enabled: false`，五个顶部广告位（1920×100）和五个侧边广告位（200×100）保留配置，但不在页面渲染。投放时再启用总开关、对应广告位并配置图片、目标 URL、alt 文本；所有商业链接须标注 sponsored。
