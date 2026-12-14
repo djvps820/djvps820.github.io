@@ -54,3 +54,12 @@ author: "DJVPS820 编辑部"
 套餐放在 `_products/`，一款套餐一份 Markdown 文件，自动生成 `/products/产品slug/`。建议字段：`provider_id`、`provider`、`region`、`category`、`cpu`、`ram`、`storage`、`bandwidth`、`traffic`、`ip`、`price`、`billing_cycle`、`official_url`、`updated`。只有核实过的值才填写，未知项留空。产品目录支持按地区、类型筛选和最多三款产品横向对比。
 
 广告位清单为 `_data/ad_slots.yml`。当前总开关为 `enabled: false`，五个顶部广告位（1920×100）和五个侧边广告位（200×100）保留配置，但不在页面渲染。投放时再启用总开关、对应广告位并配置图片、目标 URL、alt 文本；所有商业链接须标注 sponsored。
+
+
+## 大规模文章库与分页发布（2026-12）
+
+新闻中心使用 `jekyll-paginate-v2` 在 GitHub Actions 构建阶段生成静态分页，不会把所有文章一次性输出到浏览器页面。默认每页 20 篇，URL 为 `/news/`、`/news/page/2/`、`/news/page/3/`。分类归档由 AutoPages 根据文章 front matter 自动生成，路径为 `/news/category/分类名/`。
+
+新增文章只需在 `_posts/` 添加 `YYYY-MM-DD-英文slug.md`，填写 title、description、date、category、tags 等 front matter。不要把文章列表硬编码到 `news/index.html`，也不要在前端加载全站几万篇文章的 JSON。新闻首页的全站搜索入口使用 Google 的站内搜索结果，避免浏览器下载数万条记录。
+
+GitHub Pages 使用仓库内的自定义 Actions 工作流构建，必须保留 `Gemfile`、`.github/workflows/pages.yml` 与 `plugins: jekyll-paginate-v2` 配置。发布前检查 Actions 的 build 与 deploy 两个任务均成功。
