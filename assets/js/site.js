@@ -21,6 +21,7 @@ function setupPager(config){
   render();
 }
 document.addEventListener("DOMContentLoaded",function(){
+  document.querySelectorAll("[data-news-topic]").forEach(function(link){link.addEventListener("click",function(){var select=document.querySelector("[data-news-category]");if(select){select.value=link.dataset.newsTopic;select.dispatchEvent(new Event("change",{bubbles:true}));}});});
   setupPager({root:"[data-directory-list]",search:"[data-directory-search]",region:"[data-directory-region]",category:"[data-directory-category]",count:"[data-directory-count]",empty:"[data-directory-empty]",pager:"[data-directory-pagination]",pageSize:12});
   setupPager({root:"[data-news-list]",search:"[data-news-search]",category:"[data-news-category]",empty:"[data-news-empty]",pager:"[data-news-pagination]",pageSize:10});
 });
