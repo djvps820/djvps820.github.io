@@ -1,40 +1,8 @@
 ---
+layout: news
+title: 海外服务器资讯与技术文章中心
+description: 浏览海外 IDC 行业资讯、VPS 与云服务器选购、网络线路知识、Linux 和 Windows 运维教程。支持主题分类、独立文章阅读与静态分页。
+permalink: /news/
+pagination:
+  enabled: true
 ---
-<!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>IDC 行业资讯与服务器技术文章中心｜DJVPS820</title>
-<meta name="description" content="集中阅读 IDC 行业动态、VPS 与云服务器选购、网络线路解析以及 Linux、Windows 运维教程。每篇文章提供独立阅读页面。">
-<link rel="canonical" href="https://djvps820.github.io/news/"><link rel="stylesheet" href="/assets/css/site.css"></head><body>
-{% include common/header.html %}{% include common/top-ads.html %}
-<main>
-<section class="directory-hero news-hero"><div class="directory-hero-inner"><div class="eyebrow">NEWSROOM · SERVER KNOWLEDGE</div><h1>资讯与技术文章</h1><p>从行业动态、线路知识到系统运维，按主题查找文章；点击标题进入独立内容页。</p></div></section>
-<div class="listing-wrap">
-  <section class="news-topic-grid" aria-label="文章分类">
-    <a href="#news-list" data-news-topic="行业资讯"><strong>行业资讯</strong><span>IDC 市场与服务商动态</span></a>
-    <a href="#news-list" data-news-topic="线路知识"><strong>线路知识</strong><span>CN2、CMI、BGP 与国际专线</span></a>
-    <a href="#news-list" data-news-topic="服务器选购"><strong>服务器选购</strong><span>VPS、云服务器与机房选择</span></a>
-    <a href="#news-list" data-news-topic="系统运维"><strong>系统运维</strong><span>Linux、Windows 与网络排障</span></a>
-  </section>
-  <div class="news-list-heading" id="news-list"><div><div class="eyebrow">LATEST ARTICLES</div><h2>文章归档</h2><p>按发布时间排列，可按标题搜索或主题筛选。</p></div>
-    <div class="directory-toolbar news-toolbar"><input type="search" placeholder="搜索文章标题或关键词…" aria-label="搜索文章" data-news-search><select aria-label="文章主题" data-news-category><option value="">全部主题</option><option value="线路知识">线路知识</option><option value="服务器选购">服务器选购</option><option value="系统运维">系统运维</option><option value="行业资讯">行业资讯</option></select></div>
-  </div>
-  <div class="news-collection" data-news-list data-page-size="10">
-    {% for post in site.posts %}
-    <article class="news-entry paged-item" data-title="{{ post.title | downcase | escape }}" data-category="{{ post.category | default: '系统运维' | escape }}">
-      <div class="news-date"><strong>{{ post.date | date: "%d" }}</strong><span>{{ post.date | date: "%Y-%m" }}</span></div>
-      <div class="news-entry-content"><div class="news-entry-meta">{{ post.category | default: "服务器技术" }} · {{ post.author | default: "DJVPS820 编辑部" }}</div><h3><a href="{{ post.url }}">{{ post.title | escape }}</a></h3><p>{{ post.description | default: post.excerpt | strip_html | normalize_whitespace | truncate: 160 }}</p><a class="text-link" href="{{ post.url }}">阅读全文 →</a></div>
-    </article>
-    {% endfor %}
-    <article class="news-entry paged-item" data-title="cmi线路是什么 cmi线路与cn2线路区别对比" data-category="线路知识"><div class="news-date"><strong>07</strong><span>2026-07</span></div><div class="news-entry-content"><div class="news-entry-meta">线路知识 · 网络线路</div><h3><a href="/20260707-1.html">CMI线路是什么？CMI线路与CN2线路区别对比</a></h3><p>梳理 CMI 与 CN2 常见线路概念、路由差异，以及选购服务器时需要关注的实际网络指标。</p><a class="text-link" href="/20260707-1.html">阅读全文 →</a></div></article>
-    <article class="news-entry paged-item" data-title="原生ip节点对tiktok流量质量的影响" data-category="服务器选购"><div class="news-date"><strong>07</strong><span>2026-07</span></div><div class="news-entry-content"><div class="news-entry-meta">服务器选购 · IP 属性</div><h3><a href="/20260707-2.html">原生IP节点对TikTok流量质量的影响</a></h3><p>从 IP 地理属性、网络环境和平台业务场景理解原生 IP 节点的适用范围。</p><a class="text-link" href="/20260707-2.html">阅读全文 →</a></div></article>
-    <article class="news-entry paged-item" data-title="as9929 as4837 cuvip cia线路全面解析" data-category="线路知识"><div class="news-date"><strong>08</strong><span>2026-07</span></div><div class="news-entry-content"><div class="news-entry-meta">线路知识 · 网络技术</div><h3><a href="/20260708.html">AS9929、AS4837、CUVIP、CIA线路全面解析</a></h3><p>解释常见网络线路名称及其网络类型、路由方向和选购参考意义。</p><a class="text-link" href="/20260708.html">阅读全文 →</a></div></article>
-    <article class="news-entry paged-item" data-title="cn2 gia线路是什么 cn2 gia服务器优势" data-category="线路知识"><div class="news-date"><strong>09</strong><span>2026-07</span></div><div class="news-entry-content"><div class="news-entry-meta">线路知识 · CN2 GIA</div><h3><a href="/20260709-1.html">CN2 GIA线路是什么？CN2 GIA服务器优势</a></h3><p>了解 CN2 GIA 的线路定位，以及选购时不能只看线路名称的原因。</p><a class="text-link" href="/20260709-1.html">阅读全文 →</a></div></article>
-    <article class="news-entry paged-item" data-title="ubuntu修改root用户密码教程" data-category="系统运维"><div class="news-date"><strong>09</strong><span>2026-07</span></div><div class="news-entry-content"><div class="news-entry-meta">系统运维 · Linux</div><h3><a href="/20260709-2.html">Ubuntu修改root用户密码教程，新手也能快速掌握</a></h3><p>介绍 Ubuntu 系统中 root 账户密码管理的常见操作与基础注意事项。</p><a class="text-link" href="/20260709-2.html">阅读全文 →</a></div></article>
-    <article class="news-entry paged-item" data-title="如何判断dns污染还是dns劫持" data-category="系统运维"><div class="news-date"><strong>DNS</strong><span>网络排障</span></div><div class="news-entry-content"><div class="news-entry-meta">系统运维 · DNS 排障</div><h3><a href="/dns-pollution-and-dns-hijacking.html">如何判断DNS污染还是DNS劫持</a></h3><p>通过 DNS 查询结果、解析路径与客户端表现分析域名解析异常。</p><a class="text-link" href="/dns-pollution-and-dns-hijacking.html">阅读全文 →</a></div></article>
-    <article class="news-entry paged-item" data-title="gomami vps云服务器全系列介绍 香港日本新加坡洛杉矶" data-category="服务器选购"><div class="news-date"><strong>IDC</strong><span>商家资料</span></div><div class="news-entry-content"><div class="news-entry-meta">服务器选购 · 商家产品</div><h3><a href="/gomami-vps-cloud-server.html">GoMami VPS云服务器全系列介绍：香港、日本、新加坡与洛杉矶</a></h3><p>站内现有多地区服务器产品介绍，具体套餐参数与可售状态请以官网为准。</p><a class="text-link" href="/gomami-vps-cloud-server.html">阅读全文 →</a></div></article>
-    <article class="news-entry paged-item" data-title="iepl专线和iplc专线有什么区别" data-category="线路知识"><div class="news-date"><strong>线路</strong><span>专线知识</span></div><div class="news-entry-content"><div class="news-entry-meta">线路知识 · 国际专线</div><h3><a href="/iepl-dedicated-lines-and-iplc-dedicated-lines.html">IEPL专线和IPLC专线有什么区别？企业如何选择更合适的国际专线</a></h3><p>从企业组网、跨境通信和专线服务角度理解 IEPL 与 IPLC 的区别。</p><a class="text-link" href="/iepl-dedicated-lines-and-iplc-dedicated-lines.html">阅读全文 →</a></div></article>
-    <article class="news-entry paged-item" data-title="windows挂载nfs共享的几种方式" data-category="系统运维"><div class="news-date"><strong>教程</strong><span>Windows</span></div><div class="news-entry-content"><div class="news-entry-meta">系统运维 · Windows</div><h3><a href="/Several-Ways-to-Mount-NFS-Shares-on-Windows.html">Windows 挂载 NFS 共享的几种方式</a></h3><p>介绍 Windows 环境使用 NFS 共享的几种实现方式与注意事项。</p><a class="text-link" href="/Several-Ways-to-Mount-NFS-Shares-on-Windows.html">阅读全文 →</a></div></article>
-  </div>
-  <div class="empty-state" data-news-empty hidden>没有找到相关内容，请调整搜索词或主题。</div><nav class="pagination" data-news-pagination aria-label="文章分页"></nav>
-</div></main>
-{% include common/sidebar-ads.html %}{% include common/footer.html %}{% include common/scripts.html %}</body></html>
