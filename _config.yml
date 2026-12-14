@@ -5,6 +5,31 @@ baseurl: ""
 lang: "zh-CN"
 timezone: "Asia/Shanghai"
 markdown: kramdown
+plugins:
+  - jekyll-paginate-v2
+pagination:
+  enabled: true
+  per_page: 20
+  permalink: '/page/:num/'
+  title: ':title - 第 :num 页'
+  sort_field: date
+  sort_reverse: true
+  trail:
+    before: 2
+    after: 2
+autopages:
+  enabled: true
+  categories:
+    enabled: true
+    layouts:
+      - news-category.html
+    title: ':cat 文章归档'
+    permalink: '/news/category/:cat/'
+    slugify:
+      mode: pretty
+      cased: false
+  tags:
+    enabled: false
 permalink: /:categories/:year/:month/:day/:title/
 collections:
   providers:
