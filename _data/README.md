@@ -58,8 +58,10 @@ author: "DJVPS820 编辑部"
 
 ## 大规模文章库与分页发布（2026-12）
 
-新闻中心使用 `jekyll-paginate-v2` 在 GitHub Actions 构建阶段生成静态分页，不会把所有文章一次性输出到浏览器页面。默认每页 20 篇，URL 为 `/news/`、`/news/page/2/`、`/news/page/3/`。分类归档由 AutoPages 根据文章 front matter 自动生成，路径为 `/news/category/分类名/`。
+新闻中心使用 GitHub Pages 官方支持的 `jekyll-paginate` 在构建阶段生成静态分页，不会把所有文章一次性输出到浏览器页面。默认每页 20 篇，URL 为 `/news/`、`/news/page/2/`、`/news/page/3/`。文章分类从 Front Matter 自动汇总，分类入口通过 Google 站内搜索覆盖全部已收录文章，避免只筛选当前页或下载全站文章索引。
 
-新增文章只需在 `_posts/` 添加 `YYYY-MM-DD-英文slug.md`，填写 title、description、date、category、tags 等 front matter。不要把文章列表硬编码到 `news/index.html`，也不要在前端加载全站几万篇文章的 JSON。新闻首页的全站搜索入口使用 Google 的站内搜索结果，避免浏览器下载数万条记录。
+新增文章只需在 `_posts/` 添加 `YYYY-MM-DD-英文短slug.md`，填写 title、description、date、category、tags 等 front matter。不要把文章列表硬编码到 `news/index.html`，也不要在前端加载全站几万篇文章的 JSON。新闻首页的全站搜索入口使用 Google 的站内搜索结果，避免浏览器下载数万条记录。
+
+GitHub Pages 使用官方支持的 `jekyll-paginate` 插件和 `github-pages` Gemfile。不要重新加入 `jekyll-paginate-v2` 等 GitHub Pages 默认构建环境不支持的插件；如果未来确实需要复杂分类分页，应先将 Pages 发布源切换为自定义 GitHub Actions，再启用额外插件。
 
 GitHub Pages 使用仓库内的自定义 Actions 工作流构建，必须保留 `Gemfile`、`.github/workflows/pages.yml` 与 `plugins: jekyll-paginate-v2` 配置。发布前检查 Actions 的 build 与 deploy 两个任务均成功。
