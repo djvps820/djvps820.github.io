@@ -99,3 +99,117 @@
  .dogyun-reference-content>h4{font-size:15px;padding:10px 11px}
  .dogyun-reference-content table{min-width:760px}
 }
+
+
+/* DogYun: full-width editorial layout, not a narrow centered card */
+.dogyun-review-page{
+  width:calc(100% - 64px);
+  max-width:1680px;
+  margin:0 auto;
+  padding:24px 0 72px;
+}
+.dogyun-review-page .idc-review-hero{
+  width:100%;
+  padding:38px clamp(28px,4vw,64px);
+  border:0;
+  border-radius:10px;
+  box-shadow:none;
+}
+.dogyun-review-page .idc-review-hero>p{max-width:1120px}
+.dogyun-review-page .idc-review-layout{
+  grid-template-columns:minmax(0,1fr) 280px;
+  gap:28px;
+  align-items:start;
+}
+.dogyun-review-page .idc-review-main{min-width:0;width:100%}
+.dogyun-review-page .dogyun-reference-section{
+  width:100%;
+  margin:0;
+  border:0;
+  border-radius:0;
+  box-shadow:none;
+  overflow:visible;
+  background:transparent;
+}
+.dogyun-review-page .dogyun-reference-section>h2{
+  padding:22px 0 16px;
+  border:0;
+  border-bottom:2px solid #1d4e7d;
+  background:transparent;
+  font-size:25px;
+}
+.dogyun-review-page .dogyun-reference-content{
+  padding:10px 0 28px!important;
+  font-size:15px;
+}
+.dogyun-review-page .dogyun-reference-content>h2{
+  margin:38px 0 18px;
+  padding:16px 20px;
+  border-left:5px solid #2867a8;
+  border-radius:0;
+  background:#edf3f9;
+  font-size:24px;
+}
+.dogyun-review-page .dogyun-reference-content>h3{
+  margin:30px 0 14px;
+  padding:0 0 12px;
+  border-bottom:1px solid #d9e2ed;
+  font-size:21px;
+}
+.dogyun-review-page .dogyun-reference-content>h4{
+  margin:26px 0 12px;
+  padding:13px 17px;
+  border:0;
+  border-left:4px solid #8aa8c7;
+  border-radius:0;
+  background:#f5f8fc;
+  font-size:18px;
+}
+.dogyun-review-page .dogyun-reference-content table{
+  display:table;
+  width:100%;
+  min-width:100%;
+  table-layout:auto;
+  overflow:visible;
+  border-collapse:collapse;
+  margin:18px 0 30px;
+  font-size:14px;
+}
+.dogyun-review-page .dogyun-reference-content table th,
+.dogyun-review-page .dogyun-reference-content table td{
+  padding:13px 15px;
+}
+.dogyun-review-page .idc-review-disclosure{
+  max-width:none;
+  margin:24px 0 0;
+  padding:16px 0;
+  border-top:1px solid #dfe6ef;
+}
+.dogyun-review-page .idc-review-toc{
+  border-radius:8px;
+  box-shadow:none;
+  background:#f8fafc;
+}
+@media(max-width:1100px){
+  .dogyun-review-page{width:calc(100% - 40px)}
+  .dogyun-review-page .idc-review-layout{grid-template-columns:minmax(0,1fr) 245px;gap:20px}
+  .dogyun-review-page .dogyun-reference-content table{font-size:12px}
+  .dogyun-review-page .dogyun-reference-content table th,
+  .dogyun-review-page .dogyun-reference-content table td{padding:10px 9px}
+}
+@media(max-width:850px){
+  .dogyun-review-page .idc-review-layout{grid-template-columns:1fr}
+  .dogyun-review-page .idc-review-toc{position:static;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 16px}
+  .dogyun-review-page .idc-review-toc strong{grid-column:1/-1}
+}
+@media(max-width:600px){
+  .dogyun-review-page{width:calc(100% - 26px);padding:14px 0 42px}
+  .dogyun-review-page .idc-review-hero{padding:24px 18px}
+  .dogyun-review-page .dogyun-reference-section>h2{font-size:20px}
+  .dogyun-review-page .dogyun-reference-content{padding:8px 0 20px!important}
+  .dogyun-review-page .dogyun-reference-content>h2{font-size:19px;padding:12px 14px}
+  .dogyun-review-page .dogyun-reference-content>h3{font-size:18px}
+  .dogyun-review-page .dogyun-reference-content>h4{font-size:16px}
+  .dogyun-review-page .dogyun-reference-content table{display:block;min-width:760px;width:100%;overflow-x:auto}
+  .dogyun-review-page .idc-review-toc{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
