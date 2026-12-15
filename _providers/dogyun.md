@@ -8,7 +8,7 @@ updated: "2026-12-15"
 legacy_url: "/idc/dogyun.html"
 ---
 
-本文参考公开评测页的产品分组和资料展示顺序，按香港与韩国机房逐组整理 DogYun 的套餐型号、月付/年付价格、CPU、内存、存储、流量和端口带宽，并补充对应的历史测试日期、评级、三网线路与用户反馈摘要。以下价格和网络记录均为历史资料，不代表实时库存或本站独立实测；购买前请以当前产品页和结算信息为准。
+本文按香港与韩国机房逐组整理 DogYun 的套餐型号、配置及历史价格，并补充对应的历史测试日期、评级、三网线路与用户反馈摘要。表格中的金额是历史整理价格，不应误认为当前官网促销价；每个套餐组均提供官网入口，点击“查看官网优惠价”可核对当前售价、优惠活动、库存和结算金额。
 
 ## 产品资料与测试说明
 
@@ -24,14 +24,14 @@ DogYun 的产品线并非单一规格的 VPS，而是按香港不同机房/网�
 
 该系列资料介绍为多线路可选，并可附加高防 IP。以下按型号列出页面记录的规格：
 
-| 型号 | 售价（人民币） | 核心 | 内存 | 存储 | 月流量（双向） | 带宽 | 备注 |
+| 型号 | 售价（人民币） | 核心 | 内存 | 存储 | 月流量（双向） | 带宽 | 备注 | 官网优惠价 / 购买 |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| HK.KC.S | ¥35/月；¥420/年 | 1 | 1 GB | 20 GB | 250 GB（双向） | 15 Mbps | — |
-| HK.KC.M | ¥45/月；¥540/年 | 1 | 1 GB | 30 GB | 350 GB（双向） | 20 Mbps | — |
-| HK.KC.H | ¥60/月；¥720/年 | 1 | 2 GB | 40 GB | 500 GB（双向） | 25 Mbps | 原生 IP |
-| KC.HIGH.S | ¥100/月；¥1,200/年 | 2 | 4 GB | 60 GB | 800 GB（双向） | 30 Mbps | 原生 IP |
-| KC.HIGH.M | ¥180/月；¥2,160/年 | 4 | 8 GB | 120 GB | 1 TB（双向） | 30 Mbps | 原生 IP |
-| KC.HIGH.L | ¥340/月；¥4,080/年 | 8 | 16 GB | 180 GB | 1.5 TB（双向） | 30 Mbps | 原生 IP |
+| HK.KC.S | ¥35/月；¥420/年 | 1 | 1 GB | 20 GB | 250 GB（双向） | 15 Mbps | — | <a href="https://vm.dogyun.com/server/create" target="_blank" rel="nofollow noopener">查看官网优惠价</a> |
+| HK.KC.M | ¥45/月；¥540/年 | 1 | 1 GB | 30 GB | 350 GB（双向） | 20 Mbps | — | <a href="https://vm.dogyun.com/server/create" target="_blank" rel="nofollow noopener">查看官网优惠价</a> |
+| HK.KC.H | ¥60/月；¥720/年 | 1 | 2 GB | 40 GB | 500 GB（双向） | 25 Mbps | 原生 IP | <a href="https://vm.dogyun.com/server/create" target="_blank" rel="nofollow noopener">查看官网优惠价</a> |
+| KC.HIGH.S | ¥100/月；¥1,200/年 | 2 | 4 GB | 60 GB | 800 GB（双向） | 30 Mbps | 原生 IP | <a href="https://vm.dogyun.com/server/create" target="_blank" rel="nofollow noopener">查看官网优惠价</a> |
+| KC.HIGH.M | ¥180/月；¥2,160/年 | 4 | 8 GB | 120 GB | 1 TB（双向） | 30 Mbps | 原生 IP | <a href="https://vm.dogyun.com/server/create" target="_blank" rel="nofollow noopener">查看官网优惠价</a> |
+| KC.HIGH.L | ¥340/月；¥4,080/年 | 8 | 16 GB | 180 GB | 1.5 TB（双向） | 30 Mbps | 原生 IP | <a href="https://vm.dogyun.com/server/create" target="_blank" rel="nofollow noopener">查看官网优惠价</a> |
 
 **线路与测试记录**
 
@@ -46,9 +46,9 @@ DogYun 的产品线并非单一规格的 VPS，而是按香港不同机房/网�
 
 #### 香港 KC 物理服务器 {#hongkong-kc-baremetal}
 
-| 型号 | 售价（人民币） | 核心 | 内存 | 存储 | 月流量（双向） | 带宽 | 备注 |
+| 型号 | 售价（人民币） | 核心 | 内存 | 存储 | 月流量（双向） | 带宽 | 备注 | 官网优惠价 / 购买 |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| HK.KC.M.S | ¥350/月；¥4,200/年 | 12 | 32 GB | 480 GB | 1 TB（双向） | 50 Mbps | 可自定义配置 |
+| HK.KC.M.S | ¥350/月；¥4,200/年 | 12 | 32 GB | 480 GB | 1 TB（双向） | 50 Mbps | 可自定义配置 | <a href="https://ds.dogyun.com/server/create" target="_blank" rel="nofollow noopener">查看官网优惠价</a> |
 
 **线路与测试记录**
 
@@ -63,12 +63,12 @@ DogYun 的产品线并非单一规格的 VPS，而是按香港不同机房/网�
 
 #### 香港 EQ 系列 {#hongkong-eq}
 
-| 型号 | 售价（人民币） | 核心 | 内存 | 存储 | 月流量（双向） | 带宽 | 备注 |
+| 型号 | 售价（人民币） | 核心 | 内存 | 存储 | 月流量（双向） | 带宽 | 备注 | 官网优惠价 / 购买 |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| HK.EQ.S | ¥35/月；¥420/年 | 1 | 1 GB | 20 GB | 500 GB（双向） | 50 Mbps | — |
-| HK.EQ.M | ¥60/月；¥720/年 | 2 | 2 GB | 40 GB | 1 TB（双向） | 75 Mbps | — |
-| HK.EQ.L | ¥120/月；¥1,440/年 | 4 | 4 GB | 80 GB | 2 TB（双向） | 100 Mbps | — |
-| HK.EQ.XL | ¥220/月；¥2,640/年 | 8 | 8 GB | 160 GB | 4 TB（双向） | 125 Mbps | — |
+| HK.EQ.S | ¥35/月；¥420/年 | 1 | 1 GB | 20 GB | 500 GB（双向） | 50 Mbps | — | <a href="https://vm.dogyun.com/server/create" target="_blank" rel="nofollow noopener">查看官网优惠价</a> |
+| HK.EQ.M | ¥60/月；¥720/年 | 2 | 2 GB | 40 GB | 1 TB（双向） | 75 Mbps | — | <a href="https://vm.dogyun.com/server/create" target="_blank" rel="nofollow noopener">查看官网优惠价</a> |
+| HK.EQ.L | ¥120/月；¥1,440/年 | 4 | 4 GB | 80 GB | 2 TB（双向） | 100 Mbps | — | <a href="https://vm.dogyun.com/server/create" target="_blank" rel="nofollow noopener">查看官网优惠价</a> |
+| HK.EQ.XL | ¥220/月；¥2,640/年 | 8 | 8 GB | 160 GB | 4 TB（双向） | 125 Mbps | — | <a href="https://vm.dogyun.com/server/create" target="_blank" rel="nofollow noopener">查看官网优惠价</a> |
 
 **线路与测试记录**
 
@@ -82,15 +82,15 @@ DogYun 的产品线并非单一规格的 VPS，而是按香港不同机房/网�
 
 #### 香港 MG-BGP 系列 {#hongkong-mgbgp}
 
-| 型号 | 售价（人民币） | 核心 | 内存 | 存储 | 月流量（双向） | 带宽 | 备注 |
+| 型号 | 售价（人民币） | 核心 | 内存 | 存储 | 月流量（双向） | 带宽 | 备注 | 官网优惠价 / 购买 |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| HK.MG.BGP.S | ¥25/月；¥300/年 | 1 | 1 GB | 20 GB | 500 GB（双向） | 100 Mbps | — |
-| HK.MG.BGP.M | ¥45/月；¥540/年 | 2 | 2 GB | 40 GB | 1 TB（双向） | 200 Mbps | 原生 IP |
-| HK.MG.BGP.XM | ¥65/月；¥780/年 | 2 | 4 GB | 60 GB | 1.5 TB（双向） | 300 Mbps | 原生 IP |
-| HK.MG.BGP.L | ¥80/月；¥960/年 | 2 | 4 GB | 80 GB | 2 TB（双向） | 400 Mbps | 原生 IP |
-| HK.MG.BGP.XL | ¥110/月；¥1,320/年 | 4 | 8 GB | 120 GB | 3 TB（双向） | 500 Mbps | 原生 IP |
-| HK.MG.BGP.XXL | ¥140/月；¥1,680/年 | 4 | 8 GB | 160 GB | 4 TB（双向） | 500 Mbps | 原生 IP |
-| HK.MG.BGP.XXXL | ¥200/月；¥2,400/年 | 8 | 16 GB | 240 GB | 6 TB（双向） | 500 Mbps | 原生 IP |
+| HK.MG.BGP.S | ¥25/月；¥300/年 | 1 | 1 GB | 20 GB | 500 GB（双向） | 100 Mbps | — | <a href="https://vm.dogyun.com/server/create" target="_blank" rel="nofollow noopener">查看官网优惠价</a> |
+| HK.MG.BGP.M | ¥45/月；¥540/年 | 2 | 2 GB | 40 GB | 1 TB（双向） | 200 Mbps | 原生 IP | <a href="https://vm.dogyun.com/server/create" target="_blank" rel="nofollow noopener">查看官网优惠价</a> |
+| HK.MG.BGP.XM | ¥65/月；¥780/年 | 2 | 4 GB | 60 GB | 1.5 TB（双向） | 300 Mbps | 原生 IP | <a href="https://vm.dogyun.com/server/create" target="_blank" rel="nofollow noopener">查看官网优惠价</a> |
+| HK.MG.BGP.L | ¥80/月；¥960/年 | 2 | 4 GB | 80 GB | 2 TB（双向） | 400 Mbps | 原生 IP | <a href="https://vm.dogyun.com/server/create" target="_blank" rel="nofollow noopener">查看官网优惠价</a> |
+| HK.MG.BGP.XL | ¥110/月；¥1,320/年 | 4 | 8 GB | 120 GB | 3 TB（双向） | 500 Mbps | 原生 IP | <a href="https://vm.dogyun.com/server/create" target="_blank" rel="nofollow noopener">查看官网优惠价</a> |
+| HK.MG.BGP.XXL | ¥140/月；¥1,680/年 | 4 | 8 GB | 160 GB | 4 TB（双向） | 500 Mbps | 原生 IP | <a href="https://vm.dogyun.com/server/create" target="_blank" rel="nofollow noopener">查看官网优惠价</a> |
+| HK.MG.BGP.XXXL | ¥200/月；¥2,400/年 | 8 | 16 GB | 240 GB | 6 TB（双向） | 500 Mbps | 原生 IP | <a href="https://vm.dogyun.com/server/create" target="_blank" rel="nofollow noopener">查看官网优惠价</a> |
 
 **线路与测试记录**
 
@@ -105,16 +105,16 @@ DogYun 的产品线并非单一规格的 VPS，而是按香港不同机房/网�
 
 该系列资料强调较高端口带宽，并可选高防 IP。套餐中包含仅提供 IPv6 的型号，购买前应确认应用是否支持 IPv6-only 环境。
 
-| 型号 | 售价/计费周期 | 核心 | 内存 | 存储 | 月流量（双向） | 带宽 | 备注 |
+| 型号 | 售价/计费周期 | 核心 | 内存 | 存储 | 月流量（双向） | 带宽 | 备注 | 官网优惠价 / 购买 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| HK.MG.IPV6 | ¥45/半年（约 ¥7.50/月） | 1 | 1 GB | 20 GB | 1 TB（双向） | 500 Mbps | 仅 IPv6 |
-| HK.MG.GB.S | ¥65/半年（约 ¥10.83/月） | 1 | 1 GB | 20 GB | 1 TB（双向） | 500 Mbps | — |
-| HK.MG.GB.M | ¥65/季度（约 ¥21.67/月） | 2 | 2 GB | 40 GB | 2 TB（双向） | 750 Mbps | — |
-| HK.MG.GB.XM | ¥30/月 | 2 | 4 GB | 60 GB | 3 TB（双向） | 1 Gbps | 原生 IP |
-| HK.MG.GB.L | ¥40/月 | 4 | 4 GB | 80 GB | 4 TB（双向） | 1.5 Gbps | 原生 IP |
-| HK.MG.GB.XL | ¥55/月 | 4 | 8 GB | 120 GB | 6 TB（双向） | 2 Gbps | 原生 IP |
-| HK.MG.GB.XXL | ¥70/月 | 8 | 8 GB | 160 GB | 8 TB（双向） | 2.5 Gbps | 原生 IP |
-| HK.MG.GB.XXXL | ¥100/月 | 8 | 16 GB | 240 GB | 12 TB（双向） | 3 Gbps | 原生 IP |
+| HK.MG.IPV6 | ¥45/半年（约 ¥7.50/月） | 1 | 1 GB | 20 GB | 1 TB（双向） | 500 Mbps | 仅 IPv6 | <a href="https://vm.dogyun.com/server/create" target="_blank" rel="nofollow noopener">查看官网优惠价</a> |
+| HK.MG.GB.S | ¥65/半年（约 ¥10.83/月） | 1 | 1 GB | 20 GB | 1 TB（双向） | 500 Mbps | — | <a href="https://vm.dogyun.com/server/create" target="_blank" rel="nofollow noopener">查看官网优惠价</a> |
+| HK.MG.GB.M | ¥65/季度（约 ¥21.67/月） | 2 | 2 GB | 40 GB | 2 TB（双向） | 750 Mbps | — | <a href="https://vm.dogyun.com/server/create" target="_blank" rel="nofollow noopener">查看官网优惠价</a> |
+| HK.MG.GB.XM | ¥30/月 | 2 | 4 GB | 60 GB | 3 TB（双向） | 1 Gbps | 原生 IP | <a href="https://vm.dogyun.com/server/create" target="_blank" rel="nofollow noopener">查看官网优惠价</a> |
+| HK.MG.GB.L | ¥40/月 | 4 | 4 GB | 80 GB | 4 TB（双向） | 1.5 Gbps | 原生 IP | <a href="https://vm.dogyun.com/server/create" target="_blank" rel="nofollow noopener">查看官网优惠价</a> |
+| HK.MG.GB.XL | ¥55/月 | 4 | 8 GB | 120 GB | 6 TB（双向） | 2 Gbps | 原生 IP | <a href="https://vm.dogyun.com/server/create" target="_blank" rel="nofollow noopener">查看官网优惠价</a> |
+| HK.MG.GB.XXL | ¥70/月 | 8 | 8 GB | 160 GB | 8 TB（双向） | 2.5 Gbps | 原生 IP | <a href="https://vm.dogyun.com/server/create" target="_blank" rel="nofollow noopener">查看官网优惠价</a> |
+| HK.MG.GB.XXXL | ¥100/月 | 8 | 16 GB | 240 GB | 12 TB（双向） | 3 Gbps | 原生 IP | <a href="https://vm.dogyun.com/server/create" target="_blank" rel="nofollow noopener">查看官网优惠价</a> |
 
 **线路与测试记录**
 
@@ -128,9 +128,9 @@ DogYun 的产品线并非单一规格的 VPS，而是按香港不同机房/网�
 
 #### 香港 MG 物理服务器 {#hongkong-mg-baremetal}
 
-| 型号 | 售价（人民币） | 核心 | 内存 | 存储 | 月流量（双向） | 带宽 | 备注 |
+| 型号 | 售价（人民币） | 核心 | 内存 | 存储 | 月流量（双向） | 带宽 | 备注 | 官网优惠价 / 购买 |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| HK.MG.A | ¥800/月；¥9,600/年 | 32 | 64 GB | 1,000 GB | 15 TB（双向） | 1 Gbps | — |
+| HK.MG.A | ¥800/月；¥9,600/年 | 32 | 64 GB | 1,000 GB | 15 TB（双向） | 1 Gbps | — | <a href="https://ds.dogyun.com/server/create" target="_blank" rel="nofollow noopener">查看官网优惠价</a> |
 
 **线路与测试记录**
 
@@ -145,14 +145,14 @@ DogYun 的产品线并非单一规格的 VPS，而是按香港不同机房/网�
 
 资料将 CLD 描述为较早期、强调性价比的机房系列。
 
-| 型号 | 售价（人民币） | 核心 | 内存 | 存储 | 月流量（双向） | 带宽 | 备注 |
+| 型号 | 售价（人民币） | 核心 | 内存 | 存储 | 月流量（双向） | 带宽 | 备注 | 官网优惠价 / 购买 |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| HK.CLD.S | ¥25/月；¥300/年 | 1 | 1 GB | 20 GB | 300 GB（双向） | 50 Mbps | — |
-| HK.CLD.M | ¥35/月；¥420/年 | 1 | 1 GB | 30 GB | 500 GB（双向） | 60 Mbps | — |
-| HK.CLD.L | ¥50/月；¥600/年 | 1 | 2 GB | 40 GB | 800 GB（双向） | 70 Mbps | — |
-| HK.HIGH.S | ¥80/月；¥960/年 | 2 | 4 GB | 60 GB | 1 TB（双向） | 70 Mbps | 原生 IP |
-| HK.HIGH.M | ¥150/月；¥1,800/年 | 4 | 8 GB | 120 GB | 2 TB（双向） | 70 Mbps | 原生 IP |
-| HK.HIGH.L | ¥250/月；¥3,000/年 | 8 | 16 GB | 180 GB | 3 TB（双向） | 70 Mbps | 原生 IP |
+| HK.CLD.S | ¥25/月；¥300/年 | 1 | 1 GB | 20 GB | 300 GB（双向） | 50 Mbps | — | <a href="https://vm.dogyun.com/server/create" target="_blank" rel="nofollow noopener">查看官网优惠价</a> |
+| HK.CLD.M | ¥35/月；¥420/年 | 1 | 1 GB | 30 GB | 500 GB（双向） | 60 Mbps | — | <a href="https://vm.dogyun.com/server/create" target="_blank" rel="nofollow noopener">查看官网优惠价</a> |
+| HK.CLD.L | ¥50/月；¥600/年 | 1 | 2 GB | 40 GB | 800 GB（双向） | 70 Mbps | — | <a href="https://vm.dogyun.com/server/create" target="_blank" rel="nofollow noopener">查看官网优惠价</a> |
+| HK.HIGH.S | ¥80/月；¥960/年 | 2 | 4 GB | 60 GB | 1 TB（双向） | 70 Mbps | 原生 IP | <a href="https://vm.dogyun.com/server/create" target="_blank" rel="nofollow noopener">查看官网优惠价</a> |
+| HK.HIGH.M | ¥150/月；¥1,800/年 | 4 | 8 GB | 120 GB | 2 TB（双向） | 70 Mbps | 原生 IP | <a href="https://vm.dogyun.com/server/create" target="_blank" rel="nofollow noopener">查看官网优惠价</a> |
+| HK.HIGH.L | ¥250/月；¥3,000/年 | 8 | 16 GB | 180 GB | 3 TB（双向） | 70 Mbps | 原生 IP | <a href="https://vm.dogyun.com/server/create" target="_blank" rel="nofollow noopener">查看官网优惠价</a> |
 
 **线路与测试记录**
 
@@ -167,12 +167,12 @@ DogYun 的产品线并非单一规格的 VPS，而是按香港不同机房/网�
 
 该系列主要面向需要较大存储容量和流量额度的场景。大容量硬盘与高 I/O 性能是两回事，适合文件存储、备份或对随机读写要求不高的用途；数据库和高并发应用需要单独评估磁盘性能。
 
-| 型号 | 售价（人民币） | 核心 | 内存 | 存储 | 月流量（双向） | 带宽 | 备注 |
+| 型号 | 售价（人民币） | 核心 | 内存 | 存储 | 月流量（双向） | 带宽 | 备注 | 官网优惠价 / 购买 |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| HK.ST.S | ¥40/月；¥480/年 | 1 | 1 GB | 250 GB | 5 TB（双向） | 1 Gbps | — |
-| HK.ST.M | ¥80/月；¥960/年 | 2 | 2 GB | 500 GB | 10 TB（双向） | 2 Gbps | — |
-| HK.ST.L | ¥140/月；¥1,680/年 | 4 | 4 GB | 1,000 GB | 20 TB（双向） | 3.5 Gbps | — |
-| HK.ST.XL | ¥260/月；¥3,120/年 | 8 | 8 GB | 2,000 GB | 40 TB（双向） | 5 Gbps | — |
+| HK.ST.S | ¥40/月；¥480/年 | 1 | 1 GB | 250 GB | 5 TB（双向） | 1 Gbps | — | <a href="https://vm.dogyun.com/server/create" target="_blank" rel="nofollow noopener">查看官网优惠价</a> |
+| HK.ST.M | ¥80/月；¥960/年 | 2 | 2 GB | 500 GB | 10 TB（双向） | 2 Gbps | — | <a href="https://vm.dogyun.com/server/create" target="_blank" rel="nofollow noopener">查看官网优惠价</a> |
+| HK.ST.L | ¥140/月；¥1,680/年 | 4 | 4 GB | 1,000 GB | 20 TB（双向） | 3.5 Gbps | — | <a href="https://vm.dogyun.com/server/create" target="_blank" rel="nofollow noopener">查看官网优惠价</a> |
+| HK.ST.XL | ¥260/月；¥3,120/年 | 8 | 8 GB | 2,000 GB | 40 TB（双向） | 5 Gbps | — | <a href="https://vm.dogyun.com/server/create" target="_blank" rel="nofollow noopener">查看官网优惠价</a> |
 
 **线路与测试记录**
 
@@ -189,11 +189,11 @@ DogYun 的产品线并非单一规格的 VPS，而是按香港不同机房/网�
 
 页面资料介绍该系列位于韩国首尔，提供多线路 BGP 网络优化。
 
-| 型号 | 售价（人民币） | 核心 | 内存 | 存储 | 月流量（双向） | 带宽 | 备注 |
+| 型号 | 售价（人民币） | 核心 | 内存 | 存储 | 月流量（双向） | 带宽 | 备注 | 官网优惠价 / 购买 |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| KR.S | ¥25/月；¥300/年 | 1 | 1 GB | 20 GB | 500 GB（双向） | 30 Mbps | — |
-| KR.M | ¥40/月；¥480/年 | 1 | 2 GB | 40 GB | 1 TB（双向） | 30 Mbps | — |
-| KR.L | ¥50/月；¥600/年 | 2 | 2 GB | 60 GB | 1 TB（双向） | 30 Mbps | — |
+| KR.S | ¥25/月；¥300/年 | 1 | 1 GB | 20 GB | 500 GB（双向） | 30 Mbps | — | <a href="https://vm.dogyun.com/server/create" target="_blank" rel="nofollow noopener">查看官网优惠价</a> |
+| KR.M | ¥40/月；¥480/年 | 1 | 2 GB | 40 GB | 1 TB（双向） | 30 Mbps | — | <a href="https://vm.dogyun.com/server/create" target="_blank" rel="nofollow noopener">查看官网优惠价</a> |
+| KR.L | ¥50/月；¥600/年 | 2 | 2 GB | 60 GB | 1 TB（双向） | 30 Mbps | — | <a href="https://vm.dogyun.com/server/create" target="_blank" rel="nofollow noopener">查看官网优惠价</a> |
 
 **线路与测试记录**
 
@@ -208,9 +208,9 @@ DogYun 的产品线并非单一规格的 VPS，而是按香港不同机房/网�
 
 弹性云采用硬件费用与流量费用分开计费的方式，适合希望按需调整配置、流量用量相对可控的用户。页面所列为一个参考配置：
 
-| 产品 | 月度硬件参考价 | CPU 核心 | 内存 | 存储 | 流量费用 | 带宽 | 备注 |
-|---|---:|---:|---:|---:|---:|---:|---|
-| 韩国弹性云 | ¥42.84 | 1 | 2 GB | 20 GB | ¥0.10/GB | 50 Mbps | 流量另计，可自定义配置 |
+| 产品 | 月度硬件参考价 | CPU 核心 | 内存 | 存储 | 流量费用 | 带宽 | 备注 | 官网优惠价 / 购买 |
+|---|---:|---:|---:|---:|---:|---:| --- |
+| 韩国弹性云 | ¥42.84 | 1 | 2 GB | 20 GB | ¥0.10/GB | 50 Mbps | 流量另计，可自定义配置 | <a href="https://cvm.dogyun.com/server/create" target="_blank" rel="nofollow noopener">查看官网优惠价</a> |
 
 **线路与测试记录**
 
