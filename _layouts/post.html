@@ -11,6 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M' }}">
 <link rel="stylesheet" href="{{ '/assets/css/article-docs.css' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M' }}">
+<link rel="stylesheet" href="{{ '/assets/css/news-article-wide.css' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M' }}">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="DJVPS820">
 <meta property="og:title" content="{{ page.title | escape }}">
@@ -47,9 +48,6 @@
 </div>
 </header>
 <div class="post-reading-grid">
-<aside class="post-rail" aria-label="文档导航">
-{% include common/article-doc-sidebar.html %}
-</aside>
 {{ content }}
 </div>
 <section class="post-bottom" aria-label="文章延伸阅读">
