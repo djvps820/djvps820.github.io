@@ -1,5 +1,5 @@
 ---
-layout: null
+layout: post
 title: "Windows 挂载 NFS 共享的几种方式"
 description: "混合云和本地数据中心架构里，Windows 访问 Linux 存储已经是非常常见的需求。尤其是在做虚拟化平台、容器节点、日志系统、备份归档、AI数据训练目录时，NFS（Network File System）依然是Linux侧最稳定的共享协议之一"
 date: 2026-07-10
@@ -8,45 +8,8 @@ tags: ["Windows 挂载","NFS 共享"]
 author: "DJVPS820 编辑部"
 permalink: /Several-Ways-to-Mount-NFS-Shares-on-Windows.html
 ---
-<!DOCTYPE html>
-<html lang="zh-CN">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Windows 挂载 NFS 共享的几种方式</title>
-<meta name="description" content="混合云和本地数据中心架构里，Windows 访问 Linux 存储已经是非常常见的需求。尤其是在做虚拟化平台、容器节点、日志系统、备份归档、AI数据训练目录时，NFS（Network File System）依然是Linux侧最稳定的共享协议之一">
-<meta name="keywords" content="Windows 挂载,NFS 共享">
-  <link rel="stylesheet" href="./djvps820_files/bootstrap.min.css">
-  <link rel="stylesheet" href="./djvps820_files/all.min.css">
-  <link rel="stylesheet" href="./djvps820_files/animate.css">
-  <link rel="stylesheet" href="./djvps820_files/nice-select.css">
-  <link rel="stylesheet" href="./djvps820_files/owl.min.css">
-  <link rel="stylesheet" href="./djvps820_files/magnific-popup.css">
-  <link rel="stylesheet" href="./djvps820_files/flaticon.css">
-  <link rel="stylesheet" href="./djvps820_files/main.css">
-  <link rel="stylesheet" href="./djvps820_files/heplnewsstyle.css">
-  <link rel="icon" type="image/x-icon" href="https://djvps820.github.io/favicon.png">
-<link rel="stylesheet" href="/assets/css/site.css"><link rel="canonical" href="https://djvps820.github.io/Several-Ways-to-Mount-NFS-Shares-on-Windows.html">
-</head>
-
-</head>
-<body>
-
- <!--============= ScrollToTop Section Starts Here =============-->
-
-  <div class="overlay"></div>
-  <!--============= ScrollToTop Section Ends Here =============-->
-  {% include common/header.html %}
-{% include common/top-ads.html %}
-  <!--============= Banner Section Starts Here =============-->
-  <div class="hero-section style-three" style="background-color: #0052d9";> </div>
-  <!--============= Banner Section Ends Here =============-->
-
-<div class="page">
-
-    <!-- 左侧目录（不参与1200） -->
-    <aside class="toc">
+<aside class="post-toc">
         <div class="toc-title">目录</div>
         <a href="#s1">1 Windows 自带 NFS Client 挂载（最基础方案，但问题最多）</a>
         <a href="#s2">2 PowerShell 挂载（自动化环境常用）</a>
@@ -56,23 +19,7 @@ permalink: /Several-Ways-to-Mount-NFS-Shares-on-Windows.html
         <a href="#s6">6 真实生产环境中的坑点（重点章节）</a>
         <a href="#s7">7 排障流程（实战版）</a>
         <a href="#s8">8 方案选择建议（非常关键）</a>       
-    </aside>
-
-    <!-- 右侧内容区域（唯一1200） -->
-    <main class="main">
-
-        <!-- 面包屑（在标题上面） -->
-        <div class="breadcrumb">
-            <a href="https://djvps820.github.io/">首页</a> >> Windows 挂载 NFS 共享的几种方式
-        </div>
-
-        <!-- 标题 -->
-        <h1 class="title">Windows 挂载 NFS 共享的几种方式</h1>
-
-        <div class="meta">作者：djvps820 ｜ 2026-06-28</div>
-
-        <!-- 内容 -->
-        <article class="content">
+    </aside><div class="post-body"><article>
             <p>在混合云和本地数据中心架构里，Windows 访问 Linux 存储已经是非常常见的需求。尤其是在做虚拟化平台、容器节点、日志系统、备份归档、AI数据训练目录时，NFS（Network File System）依然是Linux侧最稳定的共享协议之一。
             <p>但问题在于：NFS在Linux是标准，在Windows却是“半兼容实现”。</p>
             <p>很多人第一次做 Windows 挂载 NFS 会有一个非常典型的体验：</p>
@@ -166,25 +113,4 @@ statd</code>
             <h2 id="s8">8 方案选择建议</h2>
             <p>Windows Server 推荐使用原生 NFS Client；自动化环境建议使用 PowerShell + Task Scheduler；开发或AI环境推荐 WSL；企业生产环境优先使用 SMB 或存储网关方案。</p>
             <p>核心结论是：Windows 挂 NFS 的问题本质不是“能不能挂”，而是“能不能稳定用”。很多情况下，架构绕开比强行兼容更可靠。</p>
-        </article>
-
-    </main>
-</div>
-<!-- FOOTER -->
-<!-- FOOTER -->
-{% include common/sidebar-ads.html %}
-{% include common/footer.html %}
-    <!--============= Footer Section Ends Here =============-->
-  <script src="./djvps820_files/jquery-3.3.1.min.js.下载"></script>
-  <script src="./djvps820_files/modernizr-3.6.0.min.js.下载"></script>
-  <script src="./djvps820_files/plugins.js.下载"></script>
-  <script src="./djvps820_files/bootstrap.min.js.下载"></script>
-  <script src="./djvps820_files/wow.min.js.下载"></script>
-  <script src="./djvps820_files/waypoints.js.下载"></script>
-  <script src="./djvps820_files/nice-select.js.下载"></script>
-  <script src="./djvps820_files/owl.min.js.下载"></script>
-  <script src="./djvps820_files/magnific-popup.min.js.下载"></script>
-  <script src="./djvps820_files/main.js.下载"></script>
-{% include common/scripts.html %}
-</body>
-</html>
+        </article></div>
