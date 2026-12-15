@@ -277,3 +277,20 @@
  .side-ad-zone{width:calc(100% - 24px);grid-template-columns:repeat(2,minmax(0,1fr));margin:16px auto}
  .side-ad-title{grid-column:1/-1}
 }
+
+/* Keep the desktop ad rail at the viewport's far-right edge and reserve its space on article pages. */
+@media (min-width: 1501px) {
+  .side-ad-zone {
+    position: fixed !important;
+    right: 12px !important;
+    left: auto !important;
+    width: 220px;
+    z-index: 900;
+  }
+  .article-page .post-reference-layout {
+    width: calc(100% - 260px);
+    max-width: 1480px;
+    margin-left: 24px;
+    margin-right: 248px;
+  }
+}
