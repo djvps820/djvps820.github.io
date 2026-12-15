@@ -94,26 +94,11 @@
             <span>NO.</span><strong>{{ forloop.index | prepend: '0' | slice: -2, 2 }}</strong>
           </div>
           <div class="idc-provider-entry-main">
-            <div class="idc-provider-entry-topline">
-              <span class="idc-provider-status{% if provider.provider_id == 'dogyun' %} has-history{% endif %}">
-                {% if provider.provider_id == "dogyun" %}含历史测试记录{% else %}资料档案已收录{% endif %}
-              </span>
-              <time datetime="{{ provider.updated | default: '1900-01-01' }}">更新于 {{ provider.updated | default: "待核对" }}</time>
-            </div>
             <h3><a href="{{ provider.url }}">{{ provider.name | escape }}</a></h3>
             <p class="idc-provider-entry-description">{{ provider.description | default: provider.excerpt | strip_html | normalize_whitespace | truncate: 160 }}</p>
             <div class="idc-provider-entry-tags">
               {% for region in provider.regions %}<span>{{ region }}</span>{% endfor %}
               {% for category in provider.categories %}<span class="is-category">{{ category }}</span>{% endfor %}
-            </div>
-            <div class="idc-provider-entry-facts">
-              <div><span>本站评分</span><strong>暂无评分</strong></div>
-              <div><span>用户评价</span><strong>暂无统计</strong></div>
-              <div><span>资料状态</span><strong>{% if provider.provider_id == "dogyun" %}历史线路与产品测试{% else %}产品资料整理{% endif %}</strong></div>
-            </div>
-            <div class="idc-provider-entry-actions">
-              <a href="{{ provider.url }}">查看服务商档案 <span aria-hidden="true">→</span></a>
-              {% if provider.legacy_url %}<a class="is-secondary" href="{{ provider.legacy_url }}">查看站内历史文章</a>{% endif %}
             </div>
           </div>
         </article>
