@@ -9,7 +9,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"{{ '/' | absolute_url }}"},{"@type":"ListItem","position":2,"name":"IDC服务商目录","item":"{{ '/idc/' | absolute_url }}"},{"@type":"ListItem","position":3,"name":{{ page.name | jsonify }}}]}</script>
 </head><body>
 {% include common/header.html %}{% include common/top-ads.html %}
-<main class="idc-review-shell">
+<main class="idc-review-shell{% if page.provider_id == "dogyun" %} dogyun-review-page{% endif %}">
 <div class="idc-review-topline"><nav class="idc-breadcrumb" aria-label="面包屑"><a href="/">首页</a><span>/</span><a href="/idc/">IDC 服务商</a><span>/</span><span aria-current="page">{{ page.name | escape }}</span></nav><span class="provider-updated">资料更新：{{ page.updated | default: "待核对" }}</span></div>
 <header class="idc-review-hero"><div class="eyebrow">IDC PROVIDER REVIEW · DJVPS820</div><h1>{{ page.name | escape }}服务器套餐、机房地区与线路资料</h1><p>{{ page.description | escape }}</p>
 <div class="idc-review-meta">{% for region in page.regions %}<span>{{ region }}</span>{% endfor %}{% for category in page.categories %}<span>{{ category }}</span>{% endfor %}<span>独立资料页</span></div>
