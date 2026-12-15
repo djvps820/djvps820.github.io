@@ -26,3 +26,54 @@
 @media(max-width:600px){.idc-review-shell{padding:14px 13px 42px}.idc-review-hero{padding:23px 19px}.idc-review-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.idc-review-toc{grid-template-columns:repeat(2,minmax(0,1fr));padding:13px}.idc-review-section>h2{padding:14px 16px;font-size:17px}.idc-review-section-body,.idc-review-section .idc-rich-content{padding:16px}.idc-review-topline{display:block}.idc-review-topline .idc-breadcrumb{margin-bottom:10px}}
 
 .idc-directory-wrap .provider-card-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px;padding-top:12px;border-top:1px solid #edf1f6}.idc-directory-wrap .provider-card-links .text-link{width:auto;border:0;padding:0}.idc-directory-wrap .provider-card-links .text-link-secondary{color:#718198;font-weight:600}
+
+
+/* Provider article markdown pricing tables */
+.idc-review-section .idc-rich-content table{
+  display:block;
+  width:100%;
+  max-width:100%;
+  overflow-x:auto;
+  -webkit-overflow-scrolling:touch;
+  border-collapse:separate;
+  border-spacing:0;
+  margin:18px 0 26px;
+  font-size:13px;
+  line-height:1.55;
+  color:#30445d;
+  background:#fff;
+  scrollbar-width:thin;
+}
+.idc-review-section .idc-rich-content table thead{background:#edf3fa}
+.idc-review-section .idc-rich-content table th{
+  padding:12px 13px;
+  border:1px solid #dce5f0;
+  background:#eaf1f9;
+  color:#203b5b;
+  font-size:12px;
+  font-weight:800;
+  text-align:left;
+  white-space:nowrap;
+}
+.idc-review-section .idc-rich-content table td{
+  padding:11px 13px;
+  border-right:1px solid #e3eaf2;
+  border-bottom:1px solid #e3eaf2;
+  text-align:left;
+  vertical-align:middle;
+  white-space:nowrap;
+}
+.idc-review-section .idc-rich-content table td:first-child{border-left:1px solid #e3eaf2;font-weight:750;color:#1e4f83}
+.idc-review-section .idc-rich-content table tbody tr:first-child td{border-top:1px solid #e3eaf2}
+.idc-review-section .idc-rich-content table tbody tr:nth-child(even) td{background:#f7faff}
+.idc-review-section .idc-rich-content table tbody tr:hover td{background:#eef5fd}
+.idc-review-section .idc-rich-content table th:first-child{border-left:1px solid #dce5f0}
+.idc-review-section .idc-rich-content table tr:last-child td{border-bottom:1px solid #dce5f0}
+.idc-review-section .idc-rich-content table th:last-child,
+.idc-review-section .idc-rich-content table td:last-child{border-right:1px solid #dce5f0}
+.idc-review-section .idc-rich-content table + p{margin-top:10px}
+@media(max-width:600px){
+  .idc-review-section .idc-rich-content table{font-size:12px;margin:14px 0 21px}
+  .idc-review-section .idc-rich-content table th,
+  .idc-review-section .idc-rich-content table td{padding:10px 11px}
+}
