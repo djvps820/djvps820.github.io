@@ -1,0 +1,9 @@
+/* Shared wide layout for the news archive and topic listings. */
+.news-hub .news-hub-container{width:min(100% - 48px,1440px);max-width:1440px}
+.news-hub .news-main-grid{display:block;width:100%}
+.news-hub .news-feed-section,.news-hub .news-feed{width:100%;max-width:none}
+.news-hub .news-sidebar{display:none!important}
+.listing-wrap.post-layout{width:min(100% - 48px,1440px);max-width:1440px;margin-left:auto;margin-right:auto}
+@media(max-width:760px){
+ .news-hub .news-hub-container,.listing-wrap.post-layout{width:calc(100% - 32px)}
+}
