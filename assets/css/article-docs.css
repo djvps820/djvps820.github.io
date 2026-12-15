@@ -5,7 +5,8 @@
 .article-page .post-breadcrumb a{color:#647b96;text-decoration:none}
 .article-page .post-breadcrumb a+a:before{content:"/";display:inline-block;margin:0 12px;color:#b4bfcc}
 .article-page .post-breadcrumb a:hover{color:#1765ad}
-.article-page .post-hero{max-width:1320px;margin:0 auto;padding:18px 0 28px;border:0;background:transparent;box-shadow:none}
+ .article-page .post-hero{max-width:1320px;margin:0 auto;padding:18px 0 28px;border:0;border-radius:0;background:transparent;box-shadow:none;overflow:visible}
+.article-page .post-hero:after{display:none}
 .article-page .post-hero h1{max-width:1240px;margin:0;color:#172b4d;font-size:36px;line-height:1.45;font-weight:750;letter-spacing:0}
 .article-page .post-byline{display:flex;align-items:center;gap:10px;margin:18px 0 0;color:#78879a;font-size:14px;line-height:1.6}
 .article-page .post-byline strong{color:#344b67;font-size:14px;font-weight:700}
