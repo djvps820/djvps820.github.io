@@ -1,6 +1,6 @@
 # IDC 数据维护规范
 
-本仓库使用 Jekyll 的 `_data` 数据文件维护服务商和产品资料。新增服务商时，优先编辑 `providers.yml`，不要复制粘贴一整张商家卡片到多个页面。
+本仓库使用 Jekyll 的 `_data` 数据文件维护服务商资料。新增服务商时，优先编辑 `providers.yml`，不要复制粘贴一整张商家卡片到多个页面。
 
 ## providers.yml 字段
 
@@ -15,13 +15,9 @@
 - `affiliate_url`：联盟推广链接；没有就留空。
 - `updated`：最近核对资料的日期，格式 YYYY-MM-DD。
 
-## products.yml 建议字段
-
-每条产品记录应包含唯一 `id`、对应的 `provider_id`、产品名称、地区、虚拟化/CPU/内存/存储、带宽、流量、IP、价格、计费周期、测试 IP、官方产品 URL、联盟 URL、信息来源及 `updated`。未知参数留空，不要猜测。不同地区或套餐应拆分成独立产品记录。
-
 ## SEO 与广告规范
 
-1. 每家服务商使用唯一档案页，每个产品使用稳定 URL；不要为同一产品创建重复内容。
+1. 每家服务商使用唯一档案页；不要为同一服务商创建重复内容。
 2. 页面标题、描述、H1、canonical、面包屑和内部链接应与页面主题一致。
 3. 标注价格核对日期、促销条件和参数来源；过期优惠应更新或移除。
 4. 付费广告与编辑测评明确区分；联盟链接使用 `rel="sponsored nofollow"`。
@@ -50,8 +46,6 @@ author: "DJVPS820 编辑部"
 ## 当前有效的扩展方式
 
 服务商资料放在 `_providers/`，一家公司一份 Markdown 文件；Jekyll 自动生成 `/idc/服务商slug/` 独立档案。新增商家时复制现有文件，修改唯一 `provider_id`、名称、描述、地区、类别、官网、联盟链接和核对日期。首页、IDC目录、地区目录和商家页自动读取该集合。
-
-套餐放在 `_products/`，一款套餐一份 Markdown 文件，自动生成 `/products/产品slug/`。建议字段：`provider_id`、`provider`、`region`、`category`、`cpu`、`ram`、`storage`、`bandwidth`、`traffic`、`ip`、`price`、`billing_cycle`、`official_url`、`updated`。只有核实过的值才填写，未知项留空。产品目录支持按地区、类型筛选和最多三款产品横向对比。
 
 广告位清单为 `_data/ad_slots.yml`。当前总开关为 `enabled: false`，五个顶部广告位（1920×100）和五个侧边广告位（200×100）保留配置，但不在页面渲染。投放时再启用总开关、对应广告位并配置图片、目标 URL、alt 文本；所有商业链接须标注 sponsored。
 
