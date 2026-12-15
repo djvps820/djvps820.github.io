@@ -24,24 +24,19 @@
 {% endif %}
 </div></header>
 <div class="idc-review-layout"><article class="idc-review-main">
-{% if page.provider_id == "dogyun" %}
-<section class="idc-review-section dogyun-reference-section"><h2>DogYun（狗云）产品系列、套餐价格与网络评测</h2><div class="idc-rich-content dogyun-reference-content">{{ content }}</div></section>
-{% else %}
 
-<section class="idc-review-section" id="overview"><h2>服务商介绍与资料说明</h2><div class="idc-rich-content">{{ content }}</div></section>
-<section class="idc-review-section" id="locations"><h2>机房地区与产品类型</h2><div class="idc-review-section-body"><p>以下为本站已收录的服务覆盖地区和产品分类。地区标签不等同于具体机房城市或线路承诺，实际可选区域请以商家下单页面为准。</p><div class="tag-row">{% for region in page.regions %}<span class="tag">{{ region }}</span>{% endfor %}</div><div class="tag-row">{% for category in page.categories %}<span class="tag tag-muted">{{ category }}</span>{% endfor %}</div></div></section>
-<section class="idc-review-section" id="plans"><h2>服务器套餐与配置价格</h2><div class="idc-review-section-body">{% if page.plans %}<div class="idc-review-table-wrap"><table class="idc-review-table"><thead><tr><th>地区/机房</th><th>套餐名称</th><th>CPU</th><th>内存</th><th>存储</th><th>带宽</th><th>流量</th><th>价格</th><th>产品链接</th></tr></thead><tbody>{% for plan in page.plans %}<tr><td>{{ plan.region | default: "未注明" }}</td><td>{{ plan.name | default: "未注明" }}</td><td>{{ plan.cpu | default: "未公布" }}</td><td>{{ plan.ram | default: "未公布" }}</td><td>{{ plan.storage | default: "未公布" }}</td><td>{{ plan.bandwidth | default: "未公布" }}</td><td>{{ plan.traffic | default: "未公布" }}</td><td>{{ plan.price | default: "以官网为准" }}</td><td>{% if plan.url %}<a href="{{ plan.url }}" target="_blank" rel="nofollow noopener">查看</a>{% else %}—{% endif %}</td></tr>{% endfor %}</tbody></table></div>{% else %}<div class="idc-review-empty">目前尚无完成核实并结构化录入的套餐数据。我们不会用推测的 CPU、内存、硬盘、流量、带宽或价格填充表格。请查看历史套餐资料或商家官方产品页，购买前以实时库存和结算页为准。</div>{% endif %}</div></section>
-<section class="idc-review-section" id="network"><h2>网络线路与实测数据</h2><div class="idc-review-section-body">{% if page.tests %}<div class="idc-review-table-wrap"><table class="idc-review-table"><thead><tr><th>测试项目</th><th>记录结果</th><th>测试时间</th><th>测试说明</th></tr></thead><tbody>{% for test in page.tests %}<tr><td>{{ test.name }}</td><td>{{ test.result }}</td><td>{{ test.date | default: "未注明" }}</td><td>{{ test.note | default: "—" }}</td></tr>{% endfor %}</tbody></table></div>{% else %}<div class="idc-review-empty">暂无本站独立实测记录。线路名称、三网去程/回程、延迟、丢包率、晚高峰速度、MTR 路由、BGP 信息及 IP 质量均需基于真实测试结果填写，当前不提供未经验证的评级或测速结论。</div>{% endif %}<p class="idc-review-callout">测试建议：从目标用户所在地区分别测试电信、联通、移动及海外网络；同时记录测试节点、时间、套餐型号和测试方法，避免把单次测试结果当成长期线路表现。</p></div></section>
-<section class="idc-review-section" id="assessment"><h2>优缺点与购买建议</h2><div class="idc-review-section-body">{% if page.pros %}<h3>优势</h3><ul>{% for item in page.pros %}<li>{{ item }}</li>{% endfor %}</ul>{% else %}<p>优势项目尚未按统一测试标准核实，不作主观星级或排名。</p>{% endif %}{% if page.cons %}<h3>需要留意</h3><ul>{% for item in page.cons %}<li>{{ item }}</li>{% endfor %}</ul>{% else %}<p>下单前建议重点核对续费价格、退款政策、流量计费、端口速率、IP 属性、实名要求、工单响应和数据备份方式。</p>{% endif %}</div></section>
-<section class="idc-review-section" id="reviews"><h2>用户反馈与更新记录</h2><div class="idc-review-section-body">{% if page.reviews %}{% for review in page.reviews %}<article class="review-entry"><p><strong>{{ review.date }}</strong> · {{ review.title }}</p><p>{{ review.content }}</p></article>{% endfor %}{% else %}<div class="idc-review-empty">目前没有经过整理并注明来源、时间和产品型号的用户反馈。后续收到可核实的长期使用反馈后再更新，避免展示无法追溯的评价。</div>{% endif %}</div></section>
-<p class="idc-review-disclosure">资料说明：本站页面用于整理公开资料与独立测试记录，不代表服务商官方承诺。价格、库存、网络线路和产品规则可能变化，请以商家官网及下单页面为准。本站可能通过部分商家链接获得推广佣金，推广关系不会替代实际测试结论。</p>
-
-{% endif %}
+<section class="idc-review-section dogyun-reference-section" id="provider-content">
+<h2>{{ page.name | escape }}产品系列、套餐价格与网络评测</h2>
+<div class="idc-rich-content dogyun-reference-content">{{ content }}</div>
+</section>
+{% unless page.provider_id == "dogyun" %}
+<p class="idc-review-disclosure" id="provider-disclosure">资料说明：本站页面用于整理公开资料与独立测试记录，不代表服务商官方承诺。价格、库存、网络线路和产品规则可能变化，请以商家官网及下单页面为准。本站可能通过部分商家链接获得推广佣金，推广关系不会替代实际测试结论。</p>
+{% endunless %}
 </article><aside><nav class="idc-review-toc" aria-label="本页目录"><strong>产品目录</strong>
 {% if page.provider_id == "dogyun" %}
 <a href="#china">中国 / 香港机房</a><a href="#hongkong-kc">香港 KC 云服务器</a><a href="#hongkong-kc-baremetal">香港 KC 物理机</a><a href="#hongkong-eq">香港 EQ 系列</a><a href="#hongkong-mgbgp">香港 MG-BGP</a><a href="#hongkong-mggb">香港 MG-GB</a><a href="#hongkong-mg-baremetal">香港 MG 物理机</a><a href="#hongkong-cld">香港 CLD</a><a href="#hongkong-storage">香港大盘</a><a href="#korea">韩国机房</a><a href="#korea-classic">韩国经典云</a><a href="#korea-elastic">韩国弹性云</a><a href="#network-notes">线路与性能说明</a><a href="#buying-guide">选购建议</a>
 {% else %}
-<a href="#overview">服务商介绍</a><a href="#locations">机房地区与产品</a><a href="#plans">套餐配置与价格</a><a href="#network">线路与实测数据</a><a href="#assessment">优缺点与购买建议</a><a href="#reviews">用户反馈与更新</a>
+<a href="#provider-content">产品资料与套餐介绍</a><a href="#provider-disclosure">资料说明与购买提醒</a>
 {% endif %}
 </nav>
 <section class="idc-review-aside-card"><h2>服务商资料</h2><p>名称：{{ page.name | escape }}</p><p>地区：{{ page.regions | join: "、" }}</p><p>类型：{{ page.categories | join: "、" }}</p><p>更新：{{ page.updated | default: "待核对" }}</p><p>官网链接：nofollow</p></section>
