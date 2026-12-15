@@ -1,15 +1,132 @@
 ---
 ---
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>海外IDC服务商目录与VPS云服务器信息｜DJVPS820</title><meta name="description" content="DJVPS820整理海外IDC服务商资料、香港美国日本VPS、云服务器与物理服务器信息、网络线路和优惠动态，并持续发布服务器测评与运维技术文章。"><meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="https://djvps820.github.io/"><link rel="icon" href="/favicon.png"><link rel="stylesheet" href="/assets/css/site.css"><script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"DJVPS820","url":"https://djvps820.github.io/","description":"海外IDC服务商目录与服务器技术资讯平台"}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"DJVPS820","url":"https://djvps820.github.io/","inLanguage":"zh-CN"}</script></head><body>
-{% include common/header.html %}{% include common/top-ads.html %}
-<main><section class="home-hero"><div class="home-hero-inner"><div><div class="eyebrow" style="color:#9fc2ff">IDC DIRECTORY · SERVER KNOWLEDGE</div><h1>找到合适的 IDC 服务商<br>先看清服务器与网络配置</h1><p>汇集海外 IDC 服务商信息、VPS 与云服务器资料、机房地区、网络线路和优惠动态。通过服务商目录与技术文章，减少选购服务器时的信息差。</p><div class="stat-row"><div class="stat"><b>IDC</b><span>服务商资料与产品信息</span></div><div class="stat"><b>VPS / Cloud</b><span>多地区服务器方案</span></div><div class="stat"><b>Tech</b><span>线路与运维知识库</span></div></div></div><div class="hero-panel"><strong>从需求开始查找</strong><ul><li>按机房地区查找香港、美国、日本等节点</li><li>按产品类型查看 VPS、云服务器与物理服务器</li><li>阅读线路解析、测评和服务器运维教程</li><li>查看商家官网、套餐配置与当前优惠</li></ul><a class="header-cta" href="/idc/">浏览 IDC 服务商目录　→</a></div></div></section>
-<section class="home-wrap"><div class="section-head"><div><div class="eyebrow">Explore by location</div><h2>按机房地区查找服务器</h2><p>先确定目标用户所在地和网络方向，再比较不同服务商的方案。</p></div><a class="text-link" href="/idc/">查看服务商目录 →</a></div><div class="category-grid">
-<a class="category-card" href="/hongkongcloud.html"><div class="symbol">HK</div><h3>香港云服务器</h3><p>香港 VPS、云主机与大陆访问线路方案。</p></a><a class="category-card" href="/uscloud.html"><div class="symbol">US</div><h3>美国云服务器</h3><p>美国机房、CN2 线路及海外业务部署参考。</p></a><a class="category-card" href="/jpcloud.html"><div class="symbol">JP</div><h3>日本 VPS</h3><p>日本节点、延迟表现与套餐信息。</p></a><a class="category-card" href="/hkserver.html"><div class="symbol">DC</div><h3>香港物理服务器</h3><p>独立服务器、带宽资源与机房方案。</p></a></div></section>
-<section class="home-wrap" style="padding-top:4px"><div class="section-head"><div><div class="eyebrow">Server categories</div><h2>按服务器类型浏览</h2><p>从实际用途出发，找到更匹配的服务器类别。</p></div></div><div class="category-grid"><a class="category-card" href="/hkvps.html"><div class="symbol">01</div><h3>VPS 主机</h3><p>KVM 虚拟化、独立资源与月付套餐。</p></a><a class="category-card" href="/hongkongbandwidth.html"><div class="symbol">02</div><h3>大带宽服务器</h3><p>高带宽端口、流量政策与线路差异。</p></a><a class="category-card" href="/duaisp.html"><div class="symbol">03</div><h3>双 ISP / 家宽 IP</h3><p>IP 属性、网络用途及节点选择参考。</p></a><a class="category-card" href="/idc/"><div class="symbol">04</div><h3>全部 IDC 服务商</h3><p>按地区和服务类型浏览商家信息。</p></a></div></section>
-<section class="home-wrap" style="padding-top:0"><div class="section-head"><div><div class="eyebrow">Listed providers</div><h2>已收录服务商信息</h2><p>以下为现有内容中已介绍的服务商示例。套餐、库存及促销以商家官网实时信息为准。</p></div><a class="text-link" href="/idc/">浏览全部目录 →</a></div><div class="provider-grid">
-{% for provider in site.providers limit:4 %}
-<article class="provider-card"><div class="eyebrow">IDC PROVIDER · {{ provider.regions | join: " / " }}</div><h3>{{ provider.name }}</h3><p>{{ provider.description }}</p><div class="tag-row">{% for category in provider.categories %}<span class="tag">{{ category }}</span>{% endfor %}</div><div class="card-foot"><span>资料更新：{{ provider.updated }}</span><span><a href="{{ provider.url }}">站内资料 →</a>{% if provider.affiliate_url != "" %}　<a href="{{ provider.affiliate_url }}" rel="sponsored nofollow noopener" target="_blank">官网 ↗</a>{% endif %}</span></div></article>
-{% endfor %}
-</div><p class="disclosure">说明：本站包含联盟推广链接。用户通过部分链接访问或购买产品时，本站可能获得佣金；商家价格不因该佣金而增加。收录不代表对服务商作出担保。</p></section>
-<section class="home-wrap" style="padding-top:0"><div class="section-head"><div><div class="eyebrow">Latest insights</div><h2>服务器技术与行业资讯</h2><p>持续更新线路知识、服务器选购和 Linux / Windows 运维教程。</p></div><a class="text-link" href="/news/">进入资讯中心 →</a></div><div class="article-list"><a class="article-card" href="/20260707-1.html"><time>线路知识</time><h3>CMI线路是什么？CMI线路与CN2线路区别对比</h3><p>了解不同运营商线路的特点与适用场景。</p></a><a class="article-card" href="/20260708.html"><time>网络技术</time><h3>AS9929、AS4837、CUVIP、CIA线路全面解析</h3><p>从网络类型和路由方向理解常见线路名称。</p></a><a class="article-card" href="/dns-pollution-and-dns-hijacking.html"><time>网络排障</time><h3>如何判断DNS污染还是DNS劫持</h3><p>从解析结果和网络现象定位常见 DNS 问题。</p></a><a class="article-card" href="/Several-Ways-to-Mount-NFS-Shares-on-Windows.html"><time>Windows</time><h3>Windows 挂载 NFS 共享的几种方式</h3><p>梳理系统组件、客户端和 WSL 等实现路径。</p></a><a class="article-card" href="/20260709-2.html"><time>Linux</time><h3>Ubuntu修改root用户密码教程，新手也能快速掌握</h3><p>常见账户管理操作与基础注意事项。</p></a><a class="article-card" href="/iepl-dedicated-lines-and-iplc-dedicated-lines.html"><time>专线知识</time><h3>IEPL专线和IPLC专线有什么区别？企业如何选择更合适的国际专线</h3><p>从组网方式和业务需求理解国际专线。</p></a></div></section><section class="home-wrap" style="padding-top:0"><div class="notice"><strong>平台说明：</strong>DJVPS820 提供公开信息整理、服务器资料与技术内容，不直接销售服务器，也不代替用户进行服务质量担保。商家信息、套餐价格、库存和促销可能变化，购买前请在服务商官网再次确认。</div></section></main>
-{% include common/sidebar-ads.html %}{% include common/footer.html %}{% include common/scripts.html %}</body></html>
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>海外IDC服务商目录｜香港美国日本VPS与云服务器配置参考 - DJVPS820</title>
+  <meta name="description" content="DJVPS820整理海外IDC服务商、香港美国日本VPS、云服务器与物理服务器资料，提供机房地区、网络线路、服务器配置和运维技术参考，帮助用户比较不同海外服务器方案。">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://djvps820.github.io/">
+  <link rel="icon" href="/favicon.png">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"DJVPS820","url":"https://djvps820.github.io/","description":"海外IDC服务商目录与服务器技术资讯平台"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"DJVPS820","url":"https://djvps820.github.io/","inLanguage":"zh-CN"}</script>
+</head>
+<body class="home-page">
+{% include common/header.html %}
+{% include common/top-ads.html %}
+<main>
+  <section class="portal-hero">
+    <div class="portal-hero-glow"></div>
+    <div class="portal-hero-inner">
+      <div class="portal-hero-copy">
+        <div class="portal-kicker"><span></span> IDC DIRECTORY & SERVER INTELLIGENCE</div>
+        <h1>海外服务器怎么选，<br><em>先从看懂资源开始。</em></h1>
+        <p class="portal-lead">面向真实服务器需求，整理海外 IDC 服务商、VPS 云服务器、物理服务器与网络线路资料。按地区、产品和技术主题查找信息，让每一次选择都有依据。</p>
+        <div class="portal-actions">
+          <a class="portal-button portal-button-primary" href="/idc/">浏览 IDC 服务商 <span>↗</span></a>
+          <a class="portal-button portal-button-ghost" href="/news/">阅读技术与行业文章 <span>→</span></a>
+        </div>
+        <div class="portal-proofline">
+          <span><i>01</i> 服务商资料整理</span>
+          <span><i>02</i> 多地区节点参考</span>
+          <span><i>03</i> 线路与运维知识</span>
+        </div>
+      </div>
+      <div class="portal-visual" aria-label="海外服务器资源与网络节点示意图">
+        <div class="visual-orbit orbit-one"></div>
+        <div class="visual-orbit orbit-two"></div>
+        <div class="visual-core"><span class="core-mark">D</span><strong>DJVPS820</strong><small>SERVER RESOURCE HUB</small></div>
+        <div class="visual-node node-hk"><b>HK</b><span>香港节点</span><i></i></div>
+        <div class="visual-node node-us"><b>US</b><span>美国节点</span><i></i></div>
+        <div class="visual-node node-jp"><b>JP</b><span>日本节点</span><i></i></div>
+        <div class="visual-node node-sg"><b>SG</b><span>新加坡节点</span><i></i></div>
+        <div class="visual-caption"><span class="caption-pulse"></span> 多地区资源 · 多线路信息 · 持续整理</div>
+      </div>
+    </div>
+    <div class="portal-hero-bottom"><span>EXPLORE THE INFRASTRUCTURE</span><span>海外 IDC · VPS · CLOUD · DEDICATED SERVER</span></div>
+  </section>
+
+  <section class="portal-section portal-discover">
+    <div class="portal-section-heading">
+      <div><span class="portal-overline">EXPLORE BY LOCATION</span><h2>从机房地区开始，<br class="mobile-break">找到合适的服务器</h2><p>不同地区的网络方向、机房资源和业务适配各不相同，先按目标地区缩小选择范围。</p></div>
+      <a class="portal-more" href="/regions/">查看地区分类 <span>→</span></a>
+    </div>
+    <div class="portal-region-grid">
+      <a class="region-feature region-hk" href="/hongkongcloud.html"><span class="region-code">HK / 01</span><div><small>HONG KONG</small><h3>香港云服务器</h3><p>香港 VPS、云主机与大陆访问线路参考</p></div><span class="region-arrow">↗</span></a>
+      <a class="region-feature region-us" href="/uscloud.html"><span class="region-code">US / 02</span><div><small>UNITED STATES</small><h3>美国云服务器</h3><p>美国机房、CN2 线路与海外业务部署</p></div><span class="region-arrow">↗</span></a>
+      <a class="region-feature region-jp" href="/jpcloud.html"><span class="region-code">JP / 03</span><div><small>JAPAN</small><h3>日本 VPS</h3><p>日本节点、延迟表现与套餐信息</p></div><span class="region-arrow">↗</span></a>
+      <a class="region-feature region-dc" href="/hkserver.html"><span class="region-code">DC / 04</span><div><small>DEDICATED</small><h3>香港物理服务器</h3><p>独立服务器、带宽资源与机房方案</p></div><span class="region-arrow">↗</span></a>
+    </div>
+  </section>
+
+  <section class="portal-category-band">
+    <div class="portal-section portal-category-inner">
+      <div class="portal-section-heading">
+        <div><span class="portal-overline">BROWSE BY SERVER TYPE</span><h2>按服务器类型查找</h2><p>从业务用途和资源需求出发，了解不同产品类别的特点。</p></div>
+        <a class="portal-more" href="/idc/">全部服务商 <span>→</span></a>
+      </div>
+      <div class="portal-type-grid">
+        <a href="/hkvps.html"><span class="type-index">01</span><span class="type-icon">▦</span><strong>VPS 主机</strong><small>KVM 虚拟化 · 独立资源 · 月付方案</small><b>了解更多　↗</b></a>
+        <a href="/hongkongbandwidth.html"><span class="type-index">02</span><span class="type-icon">⌁</span><strong>大带宽服务器</strong><small>端口带宽 · 流量政策 · 网络线路</small><b>了解更多　↗</b></a>
+        <a href="/duaisp.html"><span class="type-index">03</span><span class="type-icon">◎</span><strong>双 ISP / 家宽 IP</strong><small>IP 属性 · 网络用途 · 节点选择</small><b>了解更多　↗</b></a>
+        <a href="/idc/"><span class="type-index">04</span><span class="type-icon">⌘</span><strong>IDC 服务商目录</strong><small>按地区与服务类型查找商家</small><b>浏览完整目录　↗</b></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="portal-section portal-providers">
+    <div class="portal-section-heading">
+      <div><span class="portal-overline">IDC PROVIDER DIRECTORY</span><h2>服务商资料精选</h2><p>集中查看已整理的商家背景、服务地区和产品资料；具体套餐与库存请以官网为准。</p></div>
+      <a class="portal-more" href="/idc/">浏览全部服务商 <span>→</span></a>
+    </div>
+    <div class="portal-provider-grid">
+      {% for provider in site.providers limit:3 %}
+      <article class="portal-provider-card">
+        <div class="provider-card-top"><span class="provider-monogram">{{ provider.name | slice: 0 }}</span><span class="provider-region">{{ provider.regions | join: " / " }}</span><span class="provider-open">资料已收录</span></div>
+        <h3>{{ provider.name }}</h3>
+        <p>{{ provider.description }}</p>
+        <div class="provider-tags">{% for category in provider.categories %}<span>{{ category }}</span>{% endfor %}</div>
+        <div class="provider-card-bottom"><small>资料更新：{{ provider.updated }}</small><a href="{{ provider.url }}">查看商家资料 <span>→</span></a></div>
+      </article>
+      {% endfor %}
+    </div>
+    <p class="portal-disclosure">本站包含部分联盟推广链接。通过相关链接访问或购买产品时，本站可能获得佣金；收录仅为公开资料整理，不代表对服务商作出担保。</p>
+  </section>
+
+  <section class="portal-insight-band">
+    <div class="portal-section">
+      <div class="portal-section-heading">
+        <div><span class="portal-overline">KNOWLEDGE & INSIGHTS</span><h2>选服务器之前，先把关键问题弄明白</h2><p>围绕网络线路、服务器配置、系统管理与常见故障，提供可查阅的技术内容。</p></div>
+        <a class="portal-more" href="/news/">进入内容中心 <span>→</span></a>
+      </div>
+      <div class="portal-article-grid">
+        <a class="portal-article-card article-featured" href="/20260707-1.html"><span class="article-label">NETWORK ROUTING</span><h3>CMI线路是什么？CMI线路与CN2线路区别对比</h3><p>从运营商网络和访问方向理解常见线路差异。</p><span class="article-read">阅读文章　↗</span></a>
+        <a class="portal-article-card" href="/20260708.html"><span class="article-label">NETWORK KNOWLEDGE</span><h3>AS9929、AS4837、CUVIP、CIA线路全面解析</h3><p>了解常见网络类型、路由方向与使用场景。</p><span class="article-read">阅读文章　↗</span></a>
+        <a class="portal-article-card" href="/dns-pollution-and-dns-hijacking.html"><span class="article-label">TROUBLESHOOTING</span><h3>如何判断 DNS 污染还是 DNS 劫持</h3><p>从解析结果和网络现象定位 DNS 问题。</p><span class="article-read">阅读文章　↗</span></a>
+        <a class="portal-article-card" href="/Several-Ways-to-Mount-NFS-Shares-on-Windows.html"><span class="article-label">WINDOWS SERVER</span><h3>Windows 挂载 NFS 共享的几种方式</h3><p>梳理系统组件、客户端与 WSL 等实现路径。</p><span class="article-read">阅读文章　↗</span></a>
+        <a class="portal-article-card" href="/20260709-2.html"><span class="article-label">LINUX GUIDE</span><h3>Ubuntu 修改 root 用户密码教程</h3><p>了解账户管理操作和基础安全注意事项。</p><span class="article-read">阅读文章　↗</span></a>
+        <a class="portal-article-card" href="/iepl-dedicated-lines-and-iplc-dedicated-lines.html"><span class="article-label">DEDICATED LINE</span><h3>IEPL 专线和 IPLC 专线有什么区别？</h3><p>结合组网方式与业务需求理解国际专线。</p><span class="article-read">阅读文章　↗</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="portal-partner-wrap">
+    <div class="portal-partner">
+      <div><span class="portal-overline">FOR IDC PROVIDERS</span><h2>让更多有需求的用户，<br>发现你的服务器产品。</h2><p>欢迎 IDC 服务商提交企业与产品资料，洽谈品牌展示、内容合作及广告投放。</p></div>
+      <a href="/advertise.html">了解商家合作 <span>↗</span></a>
+    </div>
+  </section>
+
+  <section class="portal-section portal-about">
+    <div class="portal-about-mark">D</div>
+    <div><span class="portal-overline">ABOUT DJVPS820</span><h2>一个专注海外 IDC 与服务器知识的资料平台</h2><p>DJVPS820 持续整理海外 IDC 服务商公开资料、VPS 与云服务器信息、机房地区和网络线路知识，并分享服务器选购与系统运维经验。本站不直接销售服务器，商家套餐、价格、库存和服务条款可能变化，请在购买前以服务商官网信息为准。</p></div>
+  </section>
+</main>
+{% include common/sidebar-ads.html %}
+{% include common/footer.html %}
+{% include common/scripts.html %}
+</body>
+</html>
