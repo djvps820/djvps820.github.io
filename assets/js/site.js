@@ -6,7 +6,7 @@ document.addEventListener("DOMContentLoaded",function(){
 function setupPager(config){
   var root=document.querySelector(config.root);if(!root)return;
   var items=Array.from(root.querySelectorAll(".paged-item")),pageSize=Number(root.dataset.pageSize||config.pageSize||12),page=1;
-  var search=document.querySelector(config.search),category=document.querySelector(config.category),region=document.querySelector(config.region),count=document.querySelector(config.count),empty=document.querySelector(config.empty),pager=document.querySelector(config.pager);
+  var search=document.querySelector(config.search),category=document.querySelector(config.category),region=document.querySelector(config.region),sort=document.querySelector(config.sort),count=document.querySelector(config.count),empty=document.querySelector(config.empty),pager=document.querySelector(config.pager);
   function filtered(){var q=(search&&search.value||"").trim().toLowerCase(),c=category&&category.value||"",r=region&&region.value||"";
     return items.filter(function(item){var text=((item.dataset.name||"")+" "+(item.dataset.title||"")+" "+(item.dataset.search||"")).toLowerCase(),cats=(item.dataset.category||"").toLowerCase(),regions=(item.dataset.region||"").toLowerCase();return (!q||text.indexOf(q)>-1)&&(!c||cats.indexOf(c.toLowerCase())>-1)&&(!r||regions.indexOf(r.toLowerCase())>-1);});
   }
@@ -17,7 +17,7 @@ function setupPager(config){
       var next=document.createElement("button");next.type="button";next.textContent="下一页";next.disabled=page===pages;next.addEventListener("click",function(){page++;render();});pager.appendChild(next);
     }}
   }
-  [search,category,region].forEach(function(el){if(el){el.addEventListener("input",function(){page=1;render();});el.addEventListener("change",function(){page=1;render();});}});
+  [search,category,region,sort].forEach(function(el){if(el){el.addEventListener("input",function(){page=1;render();});el.addEventListener("change",function(){page=1;render();});}});
   render();
 }
 document.addEventListener("DOMContentLoaded",function(){
