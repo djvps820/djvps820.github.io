@@ -9,17 +9,7 @@ author: "DJVPS820 编辑部"
 permalink: /Several-Ways-to-Mount-NFS-Shares-on-Windows.html
 ---
 
-<aside class="post-toc">
-        <div class="toc-title">目录</div>
-        <a href="#s1">1 Windows 自带 NFS Client 挂载（最基础方案，但问题最多）</a>
-        <a href="#s2">2 PowerShell 挂载（自动化环境常用）</a>
-        <a href="#s3">3 第三方 NFS Client（兼容方案）</a>
-        <a href="#s4">4 WSL方式挂载（目前最实用方案之一）</a>
-        <a href="#s5">5 企业级方案：SMB / 存储网关（最稳定）</a>
-        <a href="#s6">6 真实生产环境中的坑点（重点章节）</a>
-        <a href="#s7">7 排障流程（实战版）</a>
-        <a href="#s8">8 方案选择建议（非常关键）</a>       
-    </aside><div class="post-body"><article>
+<div class="post-body"><article>
             <p>在混合云和本地数据中心架构里，Windows 访问 Linux 存储已经是非常常见的需求。尤其是在做虚拟化平台、容器节点、日志系统、备份归档、AI数据训练目录时，NFS（Network File System）依然是Linux侧最稳定的共享协议之一。
             <p>但问题在于：NFS在Linux是标准，在Windows却是“半兼容实现”。</p>
             <p>很多人第一次做 Windows 挂载 NFS 会有一个非常典型的体验：</p>
