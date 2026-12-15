@@ -64,7 +64,8 @@
 .article-page .related-card strong{display:block;color:#293548;font-size:14px;font-weight:650;line-height:1.55}
 .article-page .related-card time{margin-top:10px;color:#8993a2;font-size:11px}
 .article-page .related-card-arrow{margin-top:auto;padding-top:12px;color:#1677ff;font-size:11px}
-.article-page .site-footer{margin-top:0}
+/* Keep article pages on the same shared footer spacing as the homepage and news archive. */
+.article-page .site-footer{margin-top:70px}
 @media(max-width:1100px){
  .article-page .post-reference-layout{grid-template-columns:210px minmax(0,1fr);gap:28px}
  .article-page .related-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
