@@ -277,13 +277,13 @@
   overscroll-behavior:auto;
   scrollbar-gutter:auto;
 }
-.idc-provider-page:not(.dogyun-review-page) .idc-review-section{
-  border-radius:10px;
+.idc-provider-page .idc-review-section{
+  border-radius:0;
   box-shadow:none;
 }
-.idc-provider-page:not(.dogyun-review-page) .idc-review-section>h2{
-  padding:19px 22px;
-  font-size:21px;
+.idc-provider-page .idc-review-section>h2{
+  padding:22px 0 16px;
+  font-size:25px;
 }
 @media(max-width:1100px){
   .idc-provider-page{width:calc(100% - 40px)}
