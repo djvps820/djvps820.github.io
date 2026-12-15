@@ -9,7 +9,7 @@
 <link rel="canonical" href="{{ page.url | absolute_url }}">
 <link rel="icon" href="/favicon.png">
 <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
-<link rel="stylesheet" href="{{ '/assets/css/article-docs.css' | relative_url }}?v=20261215-2">
+<link rel="stylesheet" href="{{ '/assets/css/article-docs.css' | relative_url }}?v=20261215-3">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="DJVPS820">
 <meta property="og:title" content="{{ page.title | escape }}">
@@ -31,8 +31,14 @@
 {% assign previous_article = all_articles[previous_index] %}
 {% assign next_article = all_articles[next_index] %}
 <nav class="breadcrumbs" aria-label="面包屑导航"><a href="/">首页</a><span aria-hidden="true">/</span><a href="/news/">资讯中心</a></nav>
-<main class="container post-reference-container">
-<div class="post-reference-article">
+<main class="post-reference-layout">
+<aside class="post-toc-panel" aria-label="文章目录">
+<details class="post-toc-details" open>
+<summary>文章目录</summary>
+<nav id="article-toc" class="post-toc-list" aria-label="文章目录列表"><p class="toc-loading">正在整理目录…</p></nav>
+</details>
+</aside>
+<article class="post-reference-article">
 <header class="post-reference-header">
 <h1>{{ page.title | escape }}</h1>
 <p class="meta-info"><strong>{{ page.author | default: "DJVPS820 编辑部" | escape }}</strong><span>更新时间：<time datetime="{{ page.last_modified_at | default: page.date | date_to_xmlschema }}">{{ page.last_modified_at | default: page.date | date: "%Y年%m月%d日" }}</time></span></p>
@@ -44,24 +50,37 @@
 </nav>
 {% assign related_articles = all_articles | reverse %}
 {% assign related_count = 0 %}
-{% for related in related_articles %}{% if related.url != page.url and related.category == page.category %}{% assign related_count = related_count | plus: 1 %}{% endif %}{% endfor %}
+{% for related in related_articles %}
+{% if related.url != page.url %}
+{% assign related_match = false %}
+{% if related.category == page.category %}{% assign related_match = true %}{% endif %}
+{% for tag in page.tags %}{% if related.tags contains tag %}{% assign related_match = true %}{% endif %}{% endfor %}
+{% if related_match %}{% assign related_count = related_count | plus: 1 %}{% endif %}
+{% endif %}
+{% endfor %}
 {% if related_count > 0 %}
 <section class="related-section" aria-labelledby="related-title">
-<h2 id="related-title">同主题文章</h2>
-<div class="related-list">
+<div class="related-heading"><h2 id="related-title">同主题文章</h2><span>共 {{ related_count }} 篇相关内容</span></div>
+<div class="related-grid">
 {% assign shown_related = 0 %}
 {% for related in related_articles %}
-{% if related.url != page.url and related.category == page.category and shown_related < 3 %}
-<a class="related-card" href="{{ related.url }}"><strong>{{ related.title | escape }}</strong><time datetime="{{ related.date | date_to_xmlschema }}">{{ related.date | date: "%Y年%m月%d日" }}</time></a>
+{% if related.url != page.url and shown_related < 10 %}
+{% assign related_match = false %}
+{% if related.category == page.category %}{% assign related_match = true %}{% endif %}
+{% for tag in page.tags %}{% if related.tags contains tag %}{% assign related_match = true %}{% endif %}{% endfor %}
+{% if related_match %}
+<a class="related-card" href="{{ related.url }}"><span class="related-card-category">{{ related.category | default: "相关文章" | escape }}</span><strong>{{ related.title | escape }}</strong><time datetime="{{ related.date | date_to_xmlschema }}">{{ related.date | date: "%Y年%m月%d日" }}</time><span class="related-card-arrow" aria-hidden="true">阅读文章 →</span></a>
 {% assign shown_related = shown_related | plus: 1 %}
+{% endif %}
 {% endif %}
 {% endfor %}
 </div>
 </section>
 {% endif %}
-</div>
+</article>
 </main>
 {% include common/footer.html %}
 {% include common/scripts.html %}
+<script src="{{ '/assets/js/article-toc.js' | relative_url }}?v=20261215-1" defer></script>
 </body>
 </html>
