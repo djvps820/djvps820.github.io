@@ -1,59 +1,73 @@
-/* Shared article-page styles. One reading column; no sidebars or in-article TOC. */
-.article-page{background:#fff;color:#263445}
-.article-page .post-shell{width:calc(100% - 48px);max-width:1400px;margin:0 auto}
-.article-page .post-breadcrumb{display:flex;align-items:center;gap:0;max-width:1320px;margin:0 auto;padding:22px 0 18px;color:#718096;font-size:13px}
-.article-page .post-breadcrumb a{color:#647b96;text-decoration:none}
-.article-page .post-breadcrumb a+a:before{content:"/";display:inline-block;margin:0 12px;color:#b4bfcc}
-.article-page .post-breadcrumb a:hover{color:#1765ad}
- .article-page .post-hero{max-width:1320px;margin:0 auto;padding:18px 0 28px;border:0;border-radius:0;background:transparent;box-shadow:none;overflow:visible}
-.article-page .post-hero:after{display:none}
-.article-page .post-hero h1{max-width:1240px;margin:0;color:#172b4d;font-size:36px;line-height:1.45;font-weight:750;letter-spacing:0}
-.article-page .post-byline{display:flex;align-items:center;gap:10px;margin:18px 0 0;color:#78879a;font-size:14px;line-height:1.6}
-.article-page .post-byline strong{color:#344b67;font-size:14px;font-weight:700}
-.article-page .post-reading-grid{display:block;width:100%;max-width:1320px;margin:0 auto;padding:28px 0 52px;border-top:1px solid #edf0f4}
-.article-page .post-body{width:100%;max-width:1240px;margin:0 auto;color:#303b4b;font-size:17px;line-height:1.95}
-.article-page .post-body article{width:100%;max-width:none}
-.article-page .post-body h2{margin:38px 0 16px;padding:0 0 10px;border-bottom:1px solid #e9edf2;color:#1c3555;font-size:25px;line-height:1.5}
-.article-page .post-body h3{margin:28px 0 12px;color:#253e5d;font-size:20px;line-height:1.55}
-.article-page .post-body p{margin:0 0 20px}
-.article-page .post-body ul,.article-page .post-body ol{margin:0 0 22px;padding-left:1.7em}
-.article-page .post-body li{padding:3px 0}
-.article-page .post-body img{display:block;max-width:100%;height:auto;margin:22px auto}
-.article-page .post-body table{width:100%;max-width:100%;margin:22px 0 28px;border-collapse:collapse;font-size:14px}
-.article-page .post-body th,.article-page .post-body td{padding:11px 13px;border:1px solid #e1e7ef;text-align:left;white-space:normal}
-.article-page .post-body th{background:#f5f7fa;color:#30445f;font-weight:700}
-.article-page .post-body tr:nth-child(even) td{background:#fafbfd}
-.article-page .post-body pre{overflow:auto;margin:20px 0;padding:18px;border:1px solid #e5eaf0;border-radius:5px;background:#f5f7fa;color:#27364a;font-size:13px;line-height:1.7}
-.article-page .post-body code{padding:2px 5px;border-radius:3px;background:#f1f4f8}
-.article-page .post-body pre code{padding:0;background:transparent}
-.article-page .post-body blockquote{margin:22px 0;padding:14px 18px;border-left:3px solid #3685d6;background:#f6f9fc;color:#596a80}
-.article-page .post-bottom{max-width:1240px;margin:0 auto;padding:0 0 54px}
-.article-page .post-pagination{display:flex;flex-wrap:wrap;gap:24px;margin:0 0 34px;padding:18px 0;border-top:1px solid #e8edf2;border-bottom:1px solid #e8edf2}
-.article-page .post-pagination>a{display:flex;flex:1 1 360px;align-items:flex-start;gap:14px;min-width:0;padding:5px 0;color:#344b67;text-decoration:none}
-.article-page .post-pagination>a span{flex:0 0 auto;color:#8492a3;font-size:13px}
-.article-page .post-pagination>a strong{font-size:14px;font-weight:650;line-height:1.7}
-.article-page .post-pagination>a:hover strong,.article-page .related-card:hover strong{color:#1765ad}
-.article-page .related-section{padding:0;border:0}
-.article-page .related-section>h2{margin:0 0 14px;color:#263d59;font-size:20px;font-weight:700}
-.article-page .related-list{border-top:1px solid #edf0f4}
-.article-page .related-card{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:15px 2px;border-bottom:1px solid #edf0f4;color:#344b67;text-decoration:none}
-.article-page .related-card strong{font-size:14px;font-weight:600;line-height:1.65}
+/* DJVPS820 article page — adapted to the Iyasomed reference reading layout, Chinese UI. */
+.article-page{min-height:100vh;background:#f3f6f8;color:#20364a;font-family:Arial,Helvetica,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.7}
+.article-page .site-header{position:sticky;top:0;z-index:1000;background:#fff;border-bottom:1px solid #d9e5eb;box-shadow:0 4px 18px rgba(16,45,77,.06)}
+.article-page .site-header-inner{width:min(1320px,calc(100% - 64px));max-width:1320px;min-height:82px;margin:0 auto;padding:0;display:flex;align-items:center;justify-content:space-between;gap:28px}
+.article-page .brand-mark{width:46px;height:46px;border-radius:12px}
+.article-page .main-nav{gap:10px 24px}
+.article-page .breadcrumbs{display:flex;align-items:center;gap:12px;width:min(1120px,calc(100% - 48px));max-width:1120px;margin:22px auto 0;padding:0;color:#71869a;font-size:13px;line-height:1.6}
+.article-page .breadcrumbs a{color:#17618a;font-weight:600;text-decoration:none}
+.article-page .breadcrumbs a:hover{text-decoration:underline}
+.article-page .breadcrumbs span{color:#b1bfca}
+.article-page .post-reference-container{box-sizing:border-box;width:calc(100% - 60px);max-width:1320px;margin:22px auto 54px;padding:clamp(28px,4vw,54px);background:#fff;border:1px solid #e8eef2;border-radius:16px;box-shadow:0 12px 36px rgba(16,45,77,.055)}
+.article-page .post-reference-article{width:100%;max-width:1100px;margin:0 auto;color:#34495b;overflow-wrap:anywhere}
+.article-page .post-reference-header{margin:0 0 30px;padding:0 0 22px;border-bottom:1px solid #e2eaf0}
+.article-page .post-reference-header h1{margin:0 0 16px;color:#102d4d;font-size:clamp(30px,4.2vw,43px);font-weight:800;line-height:1.2;letter-spacing:-.8px}
+.article-page .post-reference-header .meta-info{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin:0;color:#718596;font-size:13px;line-height:1.6}
+.article-page .post-reference-header .meta-info strong{color:#31546c;font-weight:700}
+.article-page .post-reference-content{width:100%;max-width:none}
+.article-page .post-reference-content .post-body{width:100%;max-width:none;margin:0;color:#34495b;font-size:17px;line-height:1.88}
+.article-page .post-reference-content .post-body article{width:100%;max-width:none;margin:0;color:inherit;font:inherit;line-height:inherit}
+.article-page .post-reference-content .post-body p{margin:0 0 1.18em;color:#3c5061;font-size:17px;line-height:1.88}
+.article-page .post-reference-content .post-body h2{margin:2.1em 0 .72em;padding:8px 0 0;border:0;color:#102d4d;font-size:27px;line-height:1.35;letter-spacing:-.35px}
+.article-page .post-reference-content .post-body h3{margin:1.8em 0 .65em;color:#155b83;font-size:21px;line-height:1.4}
+.article-page .post-reference-content .post-body h4{margin:1.45em 0 .55em;color:#31546c;font-size:17px;line-height:1.45}
+.article-page .post-reference-content .post-body ul,.article-page .post-reference-content .post-body ol{margin:0 0 1.35em;padding-left:1.45em}
+.article-page .post-reference-content .post-body li{margin:.42em 0;padding-left:.18em;color:#40576a;line-height:1.78}
+.article-page .post-reference-content .post-body a{color:#12658d;text-decoration:underline;text-decoration-color:#b5d0df;text-underline-offset:3px}
+.article-page .post-reference-content .post-body a:hover{color:#0c4668;text-decoration-color:currentColor}
+.article-page .post-reference-content .post-body strong{color:#203e55}
+.article-page .post-reference-content .post-body img{display:block;max-width:100%;height:auto;margin:26px auto;border-radius:10px}
+.article-page .post-reference-content .post-body figure{margin:28px 0}
+.article-page .post-reference-content .post-body figcaption{margin-top:8px;color:#718596;font-size:13px;text-align:center}
+.article-page .post-reference-content .post-body table{display:block;width:100%;max-width:100%;overflow-x:auto;border-collapse:collapse;margin:24px 0;font-size:14px}
+.article-page .post-reference-content .post-body th,.article-page .post-reference-content .post-body td{padding:12px 14px;border:1px solid #dce6ec;text-align:left;vertical-align:top}
+.article-page .post-reference-content .post-body th{background:#f0f6f9;color:#24465d;font-weight:750}
+.article-page .post-reference-content .post-body blockquote{margin:26px 0;padding:18px 22px;border-left:4px solid #4c91a6;border-radius:0 8px 8px 0;background:#f3f8fa;color:#496174}
+.article-page .post-reference-content .post-body pre{overflow:auto;margin:22px 0;padding:18px;border:1px solid #e1e9ef;border-radius:8px;background:#102d4d;color:#e7edf7;font-size:13px;line-height:1.75}
+.article-page .post-reference-content .post-body code{padding:2px 5px;border-radius:4px;background:#f0f5f8;color:#24465d}
+.article-page .post-reference-content .post-body pre code{padding:0;background:transparent;color:inherit}
+.article-page .article-pagination{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start;column-gap:clamp(24px,5vw,72px);width:100%;margin:46px auto 10px;padding-top:25px;border-top:1px solid #e2eaf0}
+.article-page .article-pagination__item{display:flex;align-items:baseline;justify-content:flex-start;gap:12px;min-width:0}
+.article-page .article-pagination__item--next{justify-content:flex-end;text-align:right}
+.article-page .article-pagination__label{flex:0 0 auto;color:#718496;font-size:13px;font-weight:600;line-height:1.6}
+.article-page .article-pagination__title{min-width:0;color:#155b83!important;font-size:15px;font-weight:700;line-height:1.6;text-decoration:none!important;overflow-wrap:anywhere}
+.article-page .article-pagination__title:hover,.article-page .related-card:hover strong{color:#0c4668!important;text-decoration:underline!important}
+.article-page .related-section{margin:32px 0 0;padding:25px 0 0;border-top:1px solid #e2eaf0}
+.article-page .related-section>h2{margin:0 0 14px;color:#102d4d;font-size:22px;line-height:1.4}
+.article-page .related-list{border-top:1px solid #e8eef2}
+.article-page .related-card{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:15px 2px;border-bottom:1px solid #e8eef2;color:#344b67;text-decoration:none}
+.article-page .related-card strong{font-size:14px;font-weight:650;line-height:1.65}
 .article-page .related-card time{flex:0 0 auto;color:#8a97a8;font-size:12px}
 .article-page .site-footer{margin-top:0}
+@media(max-width:900px){.article-page .site-header-inner{width:calc(100% - 36px)}}
 @media(max-width:760px){
- .article-page .post-shell{width:calc(100% - 32px)}
- .article-page .post-breadcrumb{padding:16px 0 12px;font-size:12px}
- .article-page .post-hero{padding:12px 0 22px}
- .article-page .post-hero h1{font-size:26px;line-height:1.45}
- .article-page .post-byline{flex-wrap:wrap;gap:7px;font-size:13px}
- .article-page .post-byline strong{font-size:13px}
- .article-page .post-reading-grid{padding:22px 0 34px}
- .article-page .post-body{font-size:15px;line-height:1.9}
- .article-page .post-body h2{margin:30px 0 13px;font-size:21px}
- .article-page .post-body h3{font-size:18px}
- .article-page .post-body table{display:block;overflow-x:auto;white-space:nowrap}
- .article-page .post-bottom{padding-bottom:32px}
- .article-page .post-pagination{display:block;margin-bottom:25px}
- .article-page .post-pagination>a{display:flex;padding:10px 0}
- .article-page .related-card{display:flex;align-items:flex-start;flex-direction:column;gap:4px;padding:12px 0}
+ .article-page .site-header-inner{min-height:70px}
+ .article-page .breadcrumbs{width:calc(100% - 32px);margin-top:16px;font-size:12px}
+ .article-page .post-reference-container{width:calc(100% - 24px);margin:18px auto 40px;padding:30px 21px;border-radius:12px}
+ .article-page .post-reference-header{margin-bottom:24px;padding-bottom:18px}
+ .article-page .post-reference-header h1{font-size:30px;line-height:1.35}
+ .article-page .post-reference-content .post-body{font-size:16px;line-height:1.82}
+ .article-page .post-reference-content .post-body p{font-size:16px;line-height:1.82}
+ .article-page .post-reference-content .post-body h2{font-size:24px}
+ .article-page .post-reference-content .post-body h3{font-size:19px}
+ .article-page .post-reference-content .post-body table{white-space:nowrap}
+ .article-page .article-pagination{column-gap:18px;margin-top:36px;padding-top:20px}
+ .article-page .article-pagination__item{gap:8px}
+ .article-page .article-pagination__label{font-size:12px}
+ .article-page .article-pagination__title{font-size:13px}
+ .article-page .related-card{align-items:flex-start;flex-direction:column;gap:4px;padding:12px 0}
+}
+@media(max-width:520px){
+ .article-page .article-pagination{grid-template-columns:1fr;row-gap:14px}
+ .article-page .article-pagination__item--next{justify-content:flex-start;text-align:left}
 }
