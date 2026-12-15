@@ -23,6 +23,7 @@
 </head>
 <body class="article-page">
 {% include common/header.html %}
+{% include common/top-ads.html %}
 {% assign all_articles = site.pages | where: "layout", "post" | sort: "date" %}
 {% assign current_index = nil %}
 {% for item in all_articles %}{% if item.url == page.url %}{% assign current_index = forloop.index0 %}{% endif %}{% endfor %}
@@ -79,6 +80,7 @@
 {% endif %}
 </article>
 </main>
+{% include common/sidebar-ads.html %}
 {% include common/footer.html %}
 {% include common/scripts.html %}
 <script src="{{ '/assets/js/article-toc.js' | relative_url }}?v=20261215-1" defer></script>
