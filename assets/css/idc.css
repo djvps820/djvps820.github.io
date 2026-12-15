@@ -213,3 +213,22 @@
   .dogyun-review-page .dogyun-reference-content table{display:block;min-width:760px;width:100%;overflow-x:auto}
   .dogyun-review-page .idc-review-toc{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
+
+
+/* DogYun: keep the long product directory inside its own scroll area */
+.dogyun-review-page .idc-review-toc{
+  position:sticky;
+  top:18px;
+  align-self:start;
+  max-height:calc(100vh - 36px);
+  overflow-y:auto;
+  overscroll-behavior:contain;
+  scrollbar-width:thin;
+  scrollbar-gutter:stable;
+}
+.dogyun-review-page .idc-review-toc::-webkit-scrollbar{width:6px}
+.dogyun-review-page .idc-review-toc::-webkit-scrollbar-thumb{background:#c8d3e0;border-radius:8px}
+.dogyun-review-page .idc-review-toc::-webkit-scrollbar-track{background:transparent}
+@media(max-width:850px){
+  .dogyun-review-page .idc-review-toc{max-height:none;overflow:visible}
+}
