@@ -10,7 +10,6 @@
 .article-page .post-byline{display:flex;align-items:center;gap:10px;margin:18px 0 0;color:#78879a;font-size:14px;line-height:1.6}
 .article-page .post-byline strong{color:#344b67;font-size:14px;font-weight:700}
 .article-page .post-reading-grid{display:block;width:100%;max-width:1320px;margin:0 auto;padding:28px 0 52px;border-top:1px solid #edf0f4}
-.article-page .post-rail,.article-page .post-toc{display:none!important}
 .article-page .post-body{width:100%;max-width:1240px;margin:0 auto;color:#303b4b;font-size:17px;line-height:1.95}
 .article-page .post-body article{width:100%;max-width:none}
 .article-page .post-body h2{margin:38px 0 16px;padding:0 0 10px;border-bottom:1px solid #e9edf2;color:#1c3555;font-size:25px;line-height:1.5}
