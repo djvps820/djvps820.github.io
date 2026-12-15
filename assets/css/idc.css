@@ -566,3 +566,66 @@
 .idc-directory-note p{margin:6px 0 0;color:#758397;font-size:11px;line-height:1.8}
 @media(max-width:1000px){.idc-directory-toolbar{grid-template-columns:repeat(2,minmax(0,1fr))}.idc-directory-results{grid-template-columns:1fr}}
 @media(max-width:600px){.idc-directory-page .idc-directory-hero{padding:36px 17px 31px}.idc-directory-content{padding:20px 14px 42px}.idc-directory-intro{align-items:flex-start;flex-direction:column;gap:9px;padding:15px}.idc-directory-section-head{align-items:flex-start;flex-direction:column;gap:8px}.idc-directory-section-head h2{font-size:21px}.idc-directory-toolbar{grid-template-columns:1fr}.idc-provider-entry{grid-template-columns:36px minmax(0,1fr);gap:10px;padding:15px 12px}.idc-provider-entry-number strong{font-size:19px}.idc-provider-entry h3{font-size:17px}.idc-provider-entry-topline{align-items:flex-start;flex-direction:column;gap:5px}.idc-provider-entry-facts{grid-template-columns:1fr 1fr}.idc-provider-entry-facts div:last-child{grid-column:1/-1}}
+
+
+/* IDC directory: wide, flat five-column provider catalogue */
+.idc-directory-page{width:100%;max-width:none}
+.idc-directory-content{width:100%;max-width:1840px;padding:34px 30px 64px}
+.idc-directory-hero-inner{max-width:1840px}
+.idc-directory-results{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));column-gap:26px;row-gap:0}
+.idc-provider-entry{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  gap:10px;
+  min-width:0;
+  min-height:190px;
+  padding:21px 12px 19px;
+  border:0;
+  border-bottom:1px solid #e4eaf1;
+  border-radius:0;
+  background:transparent;
+  box-shadow:none;
+  transition:background-color .18s ease;
+}
+.idc-provider-entry:hover{
+  border-color:#d5e0eb;
+  background:#f7f9fc;
+  box-shadow:none;
+}
+.idc-provider-entry-number{
+  display:flex;
+  flex-direction:row;
+  align-items:baseline;
+  justify-content:flex-start;
+  gap:7px;
+  padding:0;
+  color:#91a2b5;
+}
+.idc-provider-entry-number span{font-size:9px;letter-spacing:1.1px}
+.idc-provider-entry-number strong{font-size:17px;color:#8b9bad}
+.idc-provider-entry-main{width:100%}
+.idc-provider-entry h3{margin:0 0 9px;font-size:18px;line-height:1.45}
+.idc-provider-entry-description{font-size:12px;line-height:1.85;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.idc-provider-entry-tags{margin:12px 0 0;gap:5px}
+.idc-provider-entry-tags span{padding:4px 7px;font-size:10px}
+.idc-directory-pagination{margin-top:28px}
+@media(max-width:1500px){
+  .idc-directory-content{max-width:1440px;padding-left:26px;padding-right:26px}
+  .idc-directory-results{grid-template-columns:repeat(4,minmax(0,1fr));column-gap:22px}
+}
+@media(max-width:1100px){
+  .idc-directory-results{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:18px}
+  .idc-directory-toolbar{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:760px){
+  .idc-directory-content{padding:22px 18px 44px}
+  .idc-directory-results{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:16px}
+  .idc-provider-entry{min-height:0;padding:17px 8px}
+  .idc-provider-entry h3{font-size:16px}
+}
+@media(max-width:460px){
+  .idc-directory-results{grid-template-columns:1fr}
+  .idc-provider-entry{padding:16px 4px}
+  .idc-directory-toolbar{grid-template-columns:1fr}
+}
