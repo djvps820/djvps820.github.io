@@ -126,3 +126,50 @@
  .article-page .related-title-link{padding:13px 0}
  .article-page .related-title-link span:first-child{font-size:13px}
 }
+
+
+/* 2026-12-15: full-page white, seamless article layout. */
+html:has(body.article-page),
+body.article-page,
+.article-page,
+.article-page main,
+.article-page .post-reference-layout,
+.article-page .post-reference-article,
+.article-page .post-reference-header,
+.article-page .post-reference-content,
+.article-page .post-reference-content .post-body,
+.article-page .post-reference-content .post-body article,
+.article-page .post-toc-panel,
+.article-page .post-toc-details,
+.article-page .related-section,
+.article-page .site-footer{
+  background:#fff!important;
+}
+.article-page{color:#263445}
+.article-page .post-reference-layout{
+  width:min(1480px,calc(100% - 64px));
+  max-width:1480px;
+  grid-template-columns:240px minmax(0,1fr);
+  gap:44px;
+}
+.article-page .post-reference-article{
+  max-width:none;
+  padding:30px 0 42px;
+  border:0;
+  border-radius:0;
+  box-shadow:none;
+}
+.article-page .post-toc-details,
+.article-page .post-toc-details>summary{
+  background:#fff!important;
+}
+.article-page .post-toc-list a:hover,
+.article-page .post-toc-list a.is-active{background:#f3f7fc}
+.article-page .related-card,
+.article-page .related-title-link{background:#fff!important}
+.article-page .site-footer{border-top:1px solid #edf0f3}
+@media(max-width:760px){
+  .article-page .post-reference-layout{width:calc(100% - 32px)}
+  .article-page .post-reference-article{padding:12px 0 30px}
+  .article-page .post-toc-details{border:1px solid #e7ebf0;background:#fff!important}
+}
