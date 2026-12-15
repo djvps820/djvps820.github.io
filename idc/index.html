@@ -24,7 +24,7 @@
       <h2><a href="{{ provider.url }}">{{ provider.name | escape }}</a></h2>
       <p>{{ provider.description | default: provider.excerpt | strip_html | normalize_whitespace | truncate: 125 }}</p>
       <div class="tag-row">{% for region in provider.regions %}<span class="tag">{{ region }}</span>{% endfor %}{% for category in provider.categories %}<span class="tag tag-muted">{{ category }}</span>{% endfor %}</div>
-      <a class="text-link" href="{{ provider.url }}">查看服务商档案 →</a>
+      <div class="provider-card-links"><a class="text-link" href="{{ provider.url }}">查看评测档案 →</a>{% if provider.legacy_url %}<a class="text-link text-link-secondary" href="{{ provider.legacy_url }}">查看历史套餐与介绍 →</a>{% endif %}</div>
     </article>
   {% endfor %}
   </div>
