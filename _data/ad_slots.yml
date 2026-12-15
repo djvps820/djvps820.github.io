@@ -1,13 +1,14 @@
-enabled: false
+enabled: true
+preview_mode: true
 top:
-  - { id: top-01, width: 1920, height: 100, enabled: false }
-  - { id: top-02, width: 1920, height: 100, enabled: false }
-  - { id: top-03, width: 1920, height: 100, enabled: false }
-  - { id: top-04, width: 1920, height: 100, enabled: false }
-  - { id: top-05, width: 1920, height: 100, enabled: false }
+  - { id: top-01, width: 1920, height: 100, enabled: true }
+  - { id: top-02, width: 1920, height: 100, enabled: true }
+  - { id: top-03, width: 1920, height: 100, enabled: true }
+  - { id: top-04, width: 1920, height: 100, enabled: true }
+  - { id: top-05, width: 1920, height: 100, enabled: true }
 sidebar:
-  - { id: side-01, width: 200, height: 100, enabled: false }
-  - { id: side-02, width: 200, height: 100, enabled: false }
-  - { id: side-03, width: 200, height: 100, enabled: false }
-  - { id: side-04, width: 200, height: 100, enabled: false }
-  - { id: side-05, width: 200, height: 100, enabled: false }
+  - { id: side-01, width: 200, height: 100, enabled: true }
+  - { id: side-02, width: 200, height: 100, enabled: true }
+  - { id: side-03, width: 200, height: 100, enabled: true }
+  - { id: side-04, width: 200, height: 100, enabled: true }
+  - { id: side-05, width: 200, height: 100, enabled: true }
