@@ -9,7 +9,7 @@
 <link rel="canonical" href="{{ page.url | absolute_url }}">
 <link rel="icon" href="/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="/assets/css/site.css">
+<link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M' }}">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="DJVPS820">
 <meta property="og:title" content="{{ page.title | escape }}">
