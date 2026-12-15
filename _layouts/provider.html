@@ -13,7 +13,7 @@
 <div class="idc-review-topline"><nav class="idc-breadcrumb" aria-label="面包屑"><a href="/">首页</a><span>/</span><a href="/idc/">IDC 服务商</a><span>/</span><span aria-current="page">{{ page.name | escape }}</span></nav><span class="provider-updated">资料更新：{{ page.updated | default: "待核对" }}</span></div>
 <header class="idc-review-hero"><div class="eyebrow">IDC PROVIDER REVIEW · DJVPS820</div><h1>{{ page.name | escape }}服务器套餐、机房地区与线路资料</h1><p>{{ page.description | escape }}</p>
 <div class="idc-review-meta">{% for region in page.regions %}<span>{{ region }}</span>{% endfor %}{% for category in page.categories %}<span>{{ category }}</span>{% endfor %}<span>独立资料页</span></div>
-<div class="idc-review-actions">{% if page.provider_id == "dogyun" %}<a class="secondary" href="/idc/dogyun.html">本站历史套餐资料</a>{% endif %}{% if page.provider_id == "yecaoyun" %}<a class="secondary" href="/idc/yecaoyun.html">本站历史套餐资料</a>{% endif %}<span class="secondary">站外链接已关闭</span></div>
+<div class="idc-review-actions">{% if page.provider_id == "dogyun" %}<a href="https://vm.dogyun.com/server/create" target="_blank" rel="nofollow noopener">经典云官网优惠价</a><a href="https://cvm.dogyun.com/server/create" target="_blank" rel="nofollow noopener">弹性云官网优惠价</a><a href="https://ds.dogyun.com/server/create" target="_blank" rel="nofollow noopener">物理服务器官网价格</a>{% endif %}{% if page.provider_id == "yecaoyun" %}<a class="secondary" href="/idc/yecaoyun.html">本站历史套餐资料</a>{% endif %}<span class="secondary">站外链接已关闭</span></div>
 <div class="idc-review-kpis">
 <div class="idc-review-kpi"><b>{{ page.regions | size }}</b><span>已整理地区</span></div>
 <div class="idc-review-kpi"><b>{{ page.categories | size }}</b><span>产品类型</span></div>
@@ -26,7 +26,7 @@
 <div class="idc-review-layout"><article class="idc-review-main">
 {% if page.provider_id == "dogyun" %}
 <section class="idc-review-section dogyun-reference-section"><h2>DogYun（狗云）产品系列、套餐价格与网络评测</h2><div class="idc-rich-content dogyun-reference-content">{{ content }}</div></section>
-<p class="idc-review-disclosure">资料说明：本页根据公开产品配置及历史测试信息重新整理，非 DogYun 官方页面，也非本站对全部型号的独立复测。产品价格、库存、线路和 IP 属性可能变化，请以购买时实际显示为准。站外购买入口和推广链接均不在本页输出。</p>
+<p class="idc-review-disclosure">资料说明：本页根据公开产品配置及历史测试信息重新整理，非 DogYun 官方页面，也非本站对全部型号的独立复测。产品价格、库存、线路和 IP 属性可能变化，请以购买时实际显示为准。本页提供指向 DogYun 官方产品页面的价格查询入口；所有站外官方链接均设置 rel="nofollow noopener"。表格中的历史金额仅供对照，当前优惠价、库存和最终结算金额以官网实时页面为准。</p>
 {% else %}
 
 <section class="idc-review-section" id="overview"><h2>服务商介绍与资料说明</h2><div class="idc-rich-content">{{ content }}</div></section>
