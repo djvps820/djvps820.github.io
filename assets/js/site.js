@@ -8,7 +8,10 @@ function setupPager(config){
   var items=Array.from(root.querySelectorAll(".paged-item")),pageSize=Number(root.dataset.pageSize||config.pageSize||12),page=1;
   var search=document.querySelector(config.search),category=document.querySelector(config.category),region=document.querySelector(config.region),sort=document.querySelector(config.sort),count=document.querySelector(config.count),empty=document.querySelector(config.empty),pager=document.querySelector(config.pager);
   function filtered(){var q=(search&&search.value||"").trim().toLowerCase(),c=category&&category.value||"",r=region&&region.value||"";
-    return items.filter(function(item){var text=((item.dataset.name||"")+" "+(item.dataset.title||"")+" "+(item.dataset.search||"")).toLowerCase(),cats=(item.dataset.category||"").toLowerCase(),regions=(item.dataset.region||"").toLowerCase();return (!q||text.indexOf(q)>-1)&&(!c||cats.indexOf(c.toLowerCase())>-1)&&(!r||regions.indexOf(r.toLowerCase())>-1);});
+    var result=items.filter(function(item){var text=((item.dataset.name||"")+" "+(item.dataset.title||"")+" "+(item.dataset.search||"")).toLowerCase(),cats=(item.dataset.category||"").toLowerCase(),regions=(item.dataset.region||"").toLowerCase();return (!q||text.indexOf(q)>-1)&&(!c||cats.indexOf(c.toLowerCase())>-1)&&(!r||regions.indexOf(r.toLowerCase())>-1);});
+    var mode=sort&&sort.value||"name";
+    result.sort(function(x,y){if(mode==="tested")return Number(y.dataset.tested||0)-Number(x.dataset.tested||0)||((x.dataset.name||"").localeCompare(y.dataset.name||"","zh-CN"));if(mode==="updated")return (y.dataset.updated||"").localeCompare(x.dataset.updated||"")||((x.dataset.name||"").localeCompare(y.dataset.name||"","zh-CN"));return (x.dataset.name||"").localeCompare(y.dataset.name||"","zh-CN");});
+    return result;
   }
   function render(){var list=filtered(),pages=Math.max(1,Math.ceil(list.length/pageSize));page=Math.min(page,pages);items.forEach(function(item){item.hidden=true;});list.forEach(function(item,i){item.hidden=i<(page-1)*pageSize||i>=page*pageSize;});
     if(count)count.textContent="共 "+list.length+" 条";if(empty)empty.hidden=list.length>0;
