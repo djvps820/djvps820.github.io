@@ -1,5 +1,5 @@
-enabled: true
-preview_mode: true
+enabled: false
+preview_mode: false
 top:
   - { id: top-01, width: 1920, height: 100, enabled: true }
   - { id: top-02, width: 1920, height: 100, enabled: true }
