@@ -77,3 +77,30 @@
  .article-page .post-pagination{grid-template-columns:1fr}
  .article-page .related-grid{grid-template-columns:1fr}
 }
+
+
+/* Article ending: compact navigation, no repeated disclaimer or decorative label */
+.article-page .post-bottom{max-width:850px;margin:0 auto;padding:0 0 52px}
+.article-page .post-pagination{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 30px;padding:16px 0;border-top:1px solid #e8edf2;border-bottom:1px solid #e8edf2}
+.article-page .post-pagination>a{display:flex;flex:1 1 280px;align-items:center;gap:12px;min-width:0;padding:7px 0;border:0;background:transparent;color:#334b68;text-decoration:none;box-shadow:none}
+.article-page .post-pagination>a span{flex:0 0 auto;color:#8492a3;font-size:12px}
+.article-page .post-pagination>a strong{font-size:13px;font-weight:600;line-height:1.6}
+.article-page .post-pagination>a:hover strong{color:#1765ad}
+.article-page .related-section{padding:0;border:0}
+.article-page .related-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:0 0 12px}
+.article-page .related-heading h2{margin:0;color:#263d59;font-size:17px;font-weight:700}
+.article-page .related-heading>a{color:#647b96;font-size:12px;text-decoration:none}
+.article-page .related-heading>a:hover{color:#1765ad}
+.article-page .related-grid{display:grid;grid-template-columns:1fr;gap:0;border-top:1px solid #edf0f4}
+.article-page .related-card{display:grid;grid-template-columns:90px minmax(0,1fr) auto;align-items:center;gap:14px;min-height:0;padding:13px 2px;border:0;border-bottom:1px solid #edf0f4;border-radius:0;background:transparent;text-decoration:none}
+.article-page .related-card>span{color:#8492a3;font-size:11px}
+.article-page .related-card strong{color:#344b67;font-size:13px;font-weight:600;line-height:1.6}
+.article-page .related-card small{color:#8a97a8;font-size:11px;white-space:nowrap}
+.article-page .related-card:hover strong{color:#1765ad}
+@media(max-width:760px){
+ .article-page .post-bottom{width:calc(100% - 32px);padding-bottom:30px}
+ .article-page .post-pagination{display:block;margin-bottom:24px}
+ .article-page .post-pagination>a{display:flex;padding:9px 0}
+ .article-page .related-card{grid-template-columns:1fr;gap:3px;padding:12px 0}
+ .article-page .related-card small{white-space:normal}
+}
