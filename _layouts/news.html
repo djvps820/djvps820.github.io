@@ -7,6 +7,7 @@
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="{{ page.url | absolute_url }}">
 <link rel="icon" href="/favicon.png"><link rel="stylesheet" href="/assets/css/site.css">
+<link rel="stylesheet" href="/assets/css/news-article-wide.css">
 <meta property="og:type" content="website"><meta property="og:title" content="{{ page.title | escape }}"><meta property="og:description" content="{{ page.description | escape }}"><meta property="og:url" content="{{ page.url | absolute_url }}">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":{{ page.title | jsonify }},"description":{{ page.description | jsonify }},"url":"{{ page.url | absolute_url }}","isPartOf":{"@type":"WebSite","name":"DJVPS820","url":"https://djvps820.github.io/"}}</script>
 </head>
@@ -70,22 +71,7 @@
           {% endfor %}
         </div>
       </section>
-      <aside class="news-sidebar">
-        <section class="news-sidebar-card">
-          <span class="eyebrow">EDITORIAL GUIDE</span><h3>内容导航</h3>
-          <a href="/idc/">海外 IDC 服务商目录 <span>→</span></a>
-          <a href="/products/">VPS 与服务器产品库 <span>→</span></a>
-          <a href="/regions/">按机房地区浏览 <span>→</span></a>
-          <a href="/heip.html">服务器技术专题 <span>→</span></a>
-        </section>
-        <section class="news-sidebar-card">
-          <span class="eyebrow">PUBLISHING RULES</span><h3>文章资料说明</h3>
-          <p>服务器价格、库存、线路和促销信息可能变化。涉及具体套餐时，请以服务商官网和最新服务条款为准。</p>
-        </section>
-        <section class="news-sidebar-card news-submit-card">
-          <h3>内容合作与投稿</h3><p>欢迎提交可核实的 IDC 产品资料、线路信息和技术主题。</p><a href="/advertise.html">商务合作入口 →</a>
-        </section>
-      </aside>
+
     </div>
   </div>
 </main>
