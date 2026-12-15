@@ -9,7 +9,7 @@
 <link rel="canonical" href="{{ page.url | absolute_url }}">
 <link rel="icon" href="/favicon.png">
 <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
-<link rel="stylesheet" href="{{ '/assets/css/article-docs.css' | relative_url }}?v=20261215-3">
+<link rel="stylesheet" href="{{ '/assets/css/article-docs.css' | relative_url }}?v=20261215-4">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="DJVPS820">
 <meta property="og:title" content="{{ page.title | escape }}">
@@ -69,7 +69,7 @@
 {% if related.category == page.category %}{% assign related_match = true %}{% endif %}
 {% for tag in page.tags %}{% if related.tags contains tag %}{% assign related_match = true %}{% endif %}{% endfor %}
 {% if related_match %}
-<a class="related-card" href="{{ related.url }}"><span class="related-card-category">{{ related.category | default: "相关文章" | escape }}</span><strong>{{ related.title | escape }}</strong><time datetime="{{ related.date | date_to_xmlschema }}">{{ related.date | date: "%Y年%m月%d日" }}</time><span class="related-card-arrow" aria-hidden="true">阅读文章 →</span></a>
+<a class="related-title-link" href="{{ related.url }}"><span>{{ related.title | escape }}</span><span class="related-title-arrow" aria-hidden="true">→</span></a>
 {% assign shown_related = shown_related | plus: 1 %}
 {% endif %}
 {% endif %}
