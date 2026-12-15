@@ -9,7 +9,7 @@
 <link rel="canonical" href="{{ page.url | absolute_url }}">
 <link rel="icon" href="/favicon.png">
 <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
-<link rel="stylesheet" href="{{ '/assets/css/article-docs.css' | relative_url }}?v=20261215">
+<link rel="stylesheet" href="{{ '/assets/css/article-docs.css' | relative_url }}?v=20261215-2">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="DJVPS820">
 <meta property="og:title" content="{{ page.title | escape }}">
@@ -30,28 +30,21 @@
 {% assign next_index = current_index | plus: 1 %}
 {% assign previous_article = all_articles[previous_index] %}
 {% assign next_article = all_articles[next_index] %}
-<main class="post-shell">
-<nav class="post-breadcrumb" aria-label="面包屑导航">
-<a href="/">首页</a>
-<a href="/news/">资讯中心</a>
-</nav>
-<header class="post-hero">
+<nav class="breadcrumbs" aria-label="面包屑导航"><a href="/">首页</a><span aria-hidden="true">/</span><a href="/news/">资讯中心</a></nav>
+<main class="container post-reference-container">
+<div class="post-reference-article">
+<header class="post-reference-header">
 <h1>{{ page.title | escape }}</h1>
-<p class="post-byline"><strong>{{ page.author | default: "DJVPS820 编辑部" | escape }}</strong><span>更新时间</span><time datetime="{{ page.last_modified_at | default: page.date | date_to_xmlschema }}">{{ page.last_modified_at | default: page.date | date: "%Y年%m月%d日" }}</time></p>
+<p class="meta-info"><strong>{{ page.author | default: "DJVPS820 编辑部" | escape }}</strong><span>更新时间：<time datetime="{{ page.last_modified_at | default: page.date | date_to_xmlschema }}">{{ page.last_modified_at | default: page.date | date: "%Y年%m月%d日" }}</time></span></p>
 </header>
-<div class="post-reading-grid">
-{{ content }}
-</div>
-<section class="post-bottom" aria-label="文章延伸阅读">
-<nav class="post-pagination" aria-label="上一篇和下一篇">
-{% if current_index > 0 %}<a href="{{ previous_article.url }}"><span>上一篇</span><strong>{{ previous_article.title | escape }}</strong></a>{% endif %}
-{% if next_index < all_articles.size %}<a class="pagination-next" href="{{ next_article.url }}"><span>下一篇</span><strong>{{ next_article.title | escape }}</strong></a>{% endif %}
+<div class="post-reference-content">{{ content }}</div>
+<nav class="article-pagination" aria-label="上一篇和下一篇">
+<div class="article-pagination__item article-pagination__item--previous">{% if current_index > 0 %}<span class="article-pagination__label">上一篇</span><a class="article-pagination__title" href="{{ previous_article.url }}">{{ previous_article.title | escape }}</a>{% endif %}</div>
+<div class="article-pagination__item article-pagination__item--next">{% if next_index < all_articles.size %}<span class="article-pagination__label">下一篇</span><a class="article-pagination__title" href="{{ next_article.url }}">{{ next_article.title | escape }}</a>{% endif %}</div>
 </nav>
 {% assign related_articles = all_articles | reverse %}
 {% assign related_count = 0 %}
-{% for related in related_articles %}
-{% if related.url != page.url and related.category == page.category %}{% assign related_count = related_count | plus: 1 %}{% endif %}
-{% endfor %}
+{% for related in related_articles %}{% if related.url != page.url and related.category == page.category %}{% assign related_count = related_count | plus: 1 %}{% endif %}{% endfor %}
 {% if related_count > 0 %}
 <section class="related-section" aria-labelledby="related-title">
 <h2 id="related-title">同主题文章</h2>
@@ -66,7 +59,7 @@
 </div>
 </section>
 {% endif %}
-</section>
+</div>
 </main>
 {% include common/footer.html %}
 {% include common/scripts.html %}
