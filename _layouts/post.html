@@ -10,6 +10,7 @@
 <link rel="icon" href="/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M' }}">
+<link rel="stylesheet" href="{{ '/assets/css/article-docs.css' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M' }}">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="DJVPS820">
 <meta property="og:title" content="{{ page.title | escape }}">
@@ -29,21 +30,20 @@
 <a href="/">首页</a><span aria-hidden="true">/</span><a href="/news/">内容中心</a><span aria-hidden="true">/</span><span>{{ page.category | default: "服务器技术" | escape }}</span><span aria-hidden="true">/</span><span aria-current="page">{{ page.title | escape }}</span>
 </nav>
 <header class="post-hero">
-<div class="post-kicker"><span>{{ page.category | default: "服务器技术" | escape }}</span><span class="kicker-dot"></span><span>DJVPS820 技术与选购指南</span></div>
+<div class="post-kicker"><span>{{ page.category | default: "服务器技术" | escape }}</span><span class="kicker-dot"></span><span>DJVPS820 技术文档</span></div>
 <h1>{{ page.title | escape }}</h1>
 {% if page.description %}<p class="post-deck">{{ page.description | escape }}</p>{% endif %}
 <div class="post-byline">
 <span class="byline-mark">D</span><span><strong>{{ page.author | default: "DJVPS820 编辑部" | escape }}</strong><small>服务器资讯与技术内容编辑</small></span>
-<span class="byline-divider"></span><span class="byline-date">发布于 <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y年%m月%d日" }}</time></span>
+<span class="byline-divider"></span><span class="byline-date">更新时间 <time datetime="{{ page.last_modified_at | default: page.date | date_to_xmlschema }}">{{ page.last_modified_at | default: page.date | date: "%Y年%m月%d日" }}</time></span>
 <span class="byline-divider"></span><span class="byline-category">{{ page.category | default: "服务器技术" | escape }}</span>
 </div>
 </header>
 <div class="post-reading-grid">
-{{ content }}
-<aside class="post-rail">
-<section class="rail-card rail-guide"><span class="rail-eyebrow">EXPLORE DJVPS820</span><h2>继续探索服务器资源</h2><a href="/idc/">海外 IDC 服务商目录 <span>→</span></a><a href="/products/">VPS 与服务器产品库 <span>→</span></a><a href="/regions/">按机房地区查找 <span>→</span></a><a href="/news/">更多技术文章 <span>→</span></a></section>
-<section class="rail-card rail-note"><strong>资料核对提醒</strong><p>线路表现、产品配置、价格与促销可能随时间变化。涉及具体服务时，请以服务商官网及正式服务条款为准。</p></section>
+<aside class="post-rail" aria-label="文档导航">
+{% include common/article-doc-sidebar.html %}
 </aside>
+{{ content }}
 </div>
 <div class="post-bottom">
 <div class="post-disclaimer"><strong>内容说明</strong><p>本文用于服务器选购与网络技术知识参考。文中涉及的服务能力和技术表现应结合实际线路、测试环境及服务商说明判断。</p></div>
