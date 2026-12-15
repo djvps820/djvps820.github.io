@@ -610,7 +610,7 @@
 .idc-provider-entry-tags{margin:12px 0 0;gap:5px}
 .idc-provider-entry-tags span{padding:4px 7px;font-size:10px}
 .idc-directory-pagination{margin-top:28px}
-@media(max-width:1500px){
+@media(max-width:1200px){
   .idc-directory-content{max-width:1440px;padding-left:26px;padding-right:26px}
   .idc-directory-results{grid-template-columns:repeat(4,minmax(0,1fr));column-gap:22px}
 }
