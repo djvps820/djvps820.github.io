@@ -5,10 +5,6 @@ baseurl: ""
 lang: "zh-CN"
 timezone: "Asia/Shanghai"
 markdown: kramdown
-plugins:
-  - jekyll-paginate
-paginate: 20
-paginate_path: "/news/page/:num/"
 permalink: /:categories/:year/:month/:day/:title/
 collections:
   providers:
@@ -29,8 +25,7 @@ defaults:
     values:
       layout: product
   - scope:
-      path: ""
-      type: posts
+      path: "news"
     values:
       layout: post
 exclude:

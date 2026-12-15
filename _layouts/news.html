@@ -11,6 +11,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":{{ page.title | jsonify }},"description":{{ page.description | jsonify }},"url":"{{ page.url | absolute_url }}","isPartOf":{"@type":"WebSite","name":"DJVPS820","url":"https://djvps820.github.io/"}}</script>
 </head>
 <body>
+{% assign all_articles = site.pages | where: "layout", "post" | sort: "date" | reverse %}
 {% include common/header.html %}{% include common/top-ads.html %}
 <main class="news-hub">
   <section class="news-hub-hero">
@@ -19,9 +20,9 @@
       <h1>海外服务器资讯与技术中心</h1>
       <p>从 IDC 服务商动态、服务器选购，到网络线路与系统运维。按主题浏览，按时间阅读，每篇内容都有独立页面。</p>
       <div class="news-hub-stats">
-        <div><strong>{{ paginator.total_posts | default: site.posts.size }}</strong><span>篇已发布文章</span></div>
-        <div><strong>{{ site.categories.size }}</strong><span>个内容主题</span></div>
-        <div><strong>{{ paginator.per_page | default: 20 }}</strong><span>篇 / 页</span></div>
+        <div><strong>{{ all_articles.size }}</strong><span>篇已发布文章</span></div>
+        <div><strong>3</strong><span>个内容主题</span></div>
+        <div><strong>全部</strong><span>篇 / 页</span></div>
       </div>
       <form class="news-global-search" action="https://www.google.com/search" method="get" target="_blank">
         <input type="hidden" name="sitesearch" value="djvps820.github.io">
@@ -35,12 +36,11 @@
     <section class="news-category-section">
       <div class="news-section-heading"><div><span class="eyebrow">BROWSE BY TOPIC</span><h2>按主题查找内容</h2></div><span>分类会根据文章自动更新</span></div>
       <div class="news-category-grid">
-        {% assign sorted_categories = site.categories | sort %}
-        {% for category in sorted_categories %}
-          {% assign category_name = category[0] %}
-          {% assign category_posts = category[1] %}
-          <a class="news-category-card" href="{% case category_name %}{% when '线路知识' %}/news/category/network-routing/{% when '服务器选购' %}/news/category/server-buying/{% when '系统运维' %}/news/category/system-administration/{% else %}/news/{% endcase %}">
-            <span class="news-category-icon">{% case category_name %}{% when '线路知识' %}NET{% when '服务器选购' %}VPS{% when '系统运维' %}SYS{% when '行业资讯' %}IDC{% else %}DOC{% endcase %}</span>
+        {% assign category_names = "线路知识|服务器选购|系统运维" | split: "|" %}
+        {% for category_name in category_names %}
+          {% assign category_posts = all_articles | where: "category", category_name %}
+          <a class="news-category-card" href="{% case category_name %}{% when '线路知识' %}/news/category/network-routing/{% when '服务器选购' %}/news/category/server-buying/{% when '系统运维' %}/news/category/system-administration/{% endcase %}">
+            <span class="news-category-icon">{% case category_name %}{% when '线路知识' %}NET{% when '服务器选购' %}VPS{% when '系统运维' %}SYS{% endcase %}</span>
             <span class="news-category-name">{{ category_name | escape }}</span>
             <span class="news-category-count">{{ category_posts.size }} 篇文章</span>
             <span class="news-category-arrow">查看分类 →</span>
@@ -51,11 +51,11 @@
     <div class="news-main-grid">
       <section class="news-feed-section">
         <div class="news-section-heading news-feed-heading">
-          <div><span class="eyebrow">LATEST PUBLISHED</span><h2>最新发布</h2><p>按照发布时间倒序排列，旧文章可通过分页继续浏览。</p></div>
-          <span class="news-total-count">共 {{ paginator.total_posts }} 篇</span>
+          <div><span class="eyebrow">LATEST PUBLISHED</span><h2>最新发布</h2><p>按照发布时间倒序排列，全部文章按发布时间倒序排列。</p></div>
+          <span class="news-total-count">共 {{ all_articles.size }} 篇</span>
         </div>
         <div class="news-feed">
-          {% for post in paginator.posts %}
+          {% for post in all_articles %}
           <article class="news-feed-item">
             <time class="news-feed-date" datetime="{{ post.date | date_to_xmlschema }}"><strong>{{ post.date | date: "%d" }}</strong><span>{{ post.date | date: "%Y.%m" }}</span></time>
             <div class="news-feed-content">
@@ -66,10 +66,9 @@
             </div>
           </article>
           {% else %}
-          <div class="news-empty-state"><strong>文章正在整理中</strong><p>发布到 _posts 目录的文章会自动显示在这里。</p></div>
+          <div class="news-empty-state"><strong>文章正在整理中</strong><p>放入 news 文件夹并设置 layout: post 的文章会自动显示在这里。</p></div>
           {% endfor %}
         </div>
-        {% include news/pagination.html %}
       </section>
       <aside class="news-sidebar">
         <section class="news-sidebar-card">
