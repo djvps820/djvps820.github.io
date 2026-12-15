@@ -7,6 +7,7 @@ categories: ["云服务器", "物理服务器"]
 official_url: "https://www.dogyun.com/"
 affiliate_url: "https://www.dogyun.com/?ref=djvps820"
 updated: "2026-12-14"
+legacy_url: "/idc/dogyun.html"
 ---
 站内既有资料介绍其云服务器与物理服务器产品。地区、产品库存和线路以服务商最新官方资料为准。
 
