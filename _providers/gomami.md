@@ -7,6 +7,7 @@ categories: ["VPS", "云服务器"]
 official_url: ""
 affiliate_url: ""
 updated: "2026-12-14"
+legacy_url: "/gomami-vps-cloud-server.html"
 ---
 站内已有多地区服务器产品介绍文章。具体套餐、配置与可售状态请以服务商官方信息为准。
 
