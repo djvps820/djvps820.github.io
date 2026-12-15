@@ -23,14 +23,5 @@ function setupPager(config){
 document.addEventListener("DOMContentLoaded",function(){
   document.querySelectorAll("[data-news-topic]").forEach(function(link){link.addEventListener("click",function(){var select=document.querySelector("[data-news-category]");if(select){select.value=link.dataset.newsTopic;select.dispatchEvent(new Event("change",{bubbles:true}));}});});
   setupPager({root:"[data-directory-list]",search:"[data-directory-search]",region:"[data-directory-region]",category:"[data-directory-category]",count:"[data-directory-count]",empty:"[data-directory-empty]",pager:"[data-directory-pagination]",pageSize:12});
-  setupPager({root:"[data-product-list]",search:"[data-product-search]",region:"[data-region-filter]",category:"[data-category-filter]",count:"[data-product-count]",empty:"[data-product-empty]",pager:"[data-product-pagination]",pageSize:12});
   setupPager({root:"[data-news-list]",search:"[data-news-search]",category:"[data-news-category]",empty:"[data-news-empty]",pager:"[data-news-pagination]",pageSize:10});
-});
-document.addEventListener("DOMContentLoaded",function(){
-  var boxes=Array.from(document.querySelectorAll("[data-compare-item]")),panel=document.querySelector("[data-compare-panel]"),table=document.querySelector("[data-compare-table]");
-  function render(){var selected=boxes.filter(function(x){return x.checked;});if(selected.length>3){selected[selected.length-1].checked=false;selected.pop();}if(!panel||!table)return;panel.hidden=selected.length===0;if(!selected.length){table.innerHTML="";return;}
-    var fields=[["CPU","cpu"],["内存","ram"],["存储","storage"],["带宽","bandwidth"],["价格","price"]],html="<table><thead><tr><th>配置项</th>"+selected.map(function(x){return "<th>"+x.value+"</th>";}).join("")+"</tr></thead><tbody>";
-    fields.forEach(function(f){html+="<tr><th>"+f[0]+"</th>"+selected.map(function(x){return "<td>"+(x.dataset[f[1]]||"—")+"</td>";}).join("")+"</tr>";});table.innerHTML=html+"</tbody></table>";
-  }
-  boxes.forEach(function(x){x.addEventListener("change",render);});render();
 });
