@@ -1,20 +1,76 @@
 <!doctype html>
-<html lang="zh-CN"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{{ page.title | escape }}｜DJVPS820</title>
-<meta name="description" content="{{ page.description | default: page.excerpt | strip_html | normalize_whitespace | truncate: 155 | escape }}">
-<meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="{{ page.url | absolute_url }}">
-<link rel="icon" href="/favicon.png"><link rel="stylesheet" href="/assets/css/site.css">
-<meta property="og:type" content="article"><meta property="og:title" content="{{ page.title | escape }}"><meta property="og:description" content="{{ page.description | default: page.excerpt | strip_html | normalize_whitespace | truncate: 155 | escape }}"><meta property="og:url" content="{{ page.url | absolute_url }}">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"{{ '/' | absolute_url }}"},{"@type":"ListItem","position":2,"name":"资讯与技术文章","item":"{{ '/news/' | absolute_url }}"},{"@type":"ListItem","position":3,"name":{{ page.title | jsonify }}}]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":{{ page.title | jsonify }},"description":{{ page.description | default: page.excerpt | strip_html | normalize_whitespace | jsonify }},"datePublished":"{{ page.date | date_to_xmlschema }}","dateModified":"{{ page.last_modified_at | default: page.date | date_to_xmlschema }}","mainEntityOfPage":{"@type":"WebPage","@id":"{{ page.url | absolute_url }}"},"author":{"@type":"Organization","name":"DJVPS820 编辑部"},"publisher":{"@type":"Organization","name":"DJVPS820","url":"https://djvps820.github.io/"}}</script>
-</head><body>
-{% include common/header.html %}{% include common/top-ads.html %}
-<main class="listing-wrap post-layout">
-<nav aria-label="面包屑" class="post-breadcrumb"><a href="/">首页</a><span>›</span><a href="/news/">资讯与技术文章</a><span>›</span><span>{{ page.title | escape }}</span></nav>
-<article class="post-article"><header class="post-header"><div class="eyebrow">{{ page.category | default: "服务器技术" }}</div><h1>{{ page.title | escape }}</h1><p class="post-meta">发布时间：<time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y-%m-%d" }}</time>　·　作者：{{ page.author | default: "DJVPS820 编辑部" | escape }}</p>{% if page.description %}<p class="post-description">{{ page.description | escape }}</p>{% endif %}</header>
-<div class="post-body">{{ content }}</div>
-<div class="post-endnote">本文为信息整理与技术参考。涉及服务商价格、库存、线路及优惠时，请以官方最新页面和服务条款为准。</div>
-<nav class="post-pagination" aria-label="上一篇和下一篇">{% if page.previous.url %}<a href="{{ page.previous.url }}"><small>上一篇</small><strong>{{ page.previous.title | escape }}</strong></a>{% else %}<span></span>{% endif %}{% if page.next.url %}<a class="next-post" href="{{ page.next.url }}"><small>下一篇</small><strong>{{ page.next.title | escape }}</strong></a>{% endif %}</nav>
-</article></main>
-{% include common/sidebar-ads.html %}{% include common/footer.html %}{% include common/scripts.html %}</body></html>
+<meta name="description" content="{{ page.description | default: page.excerpt | strip_html | normalize_whitespace | truncate: 160 | escape }}">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<link rel="icon" href="/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="/assets/css/site.css">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DJVPS820">
+<meta property="og:title" content="{{ page.title | escape }}">
+<meta property="og:description" content="{{ page.description | default: page.excerpt | strip_html | normalize_whitespace | truncate: 160 | escape }}">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="{{ page.title | escape }}">
+<meta name="twitter:description" content="{{ page.description | default: page.excerpt | strip_html | normalize_whitespace | truncate: 160 | escape }}">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"{{ '/' | absolute_url }}"},{"@type":"ListItem","position":2,"name":"内容中心","item":"{{ '/news/' | absolute_url }}"},{"@type":"ListItem","position":3,"name":{{ page.category | default: "服务器技术" | jsonify }},"item":"{{ '/news/' | absolute_url }}"},{"@type":"ListItem","position":4,"name":{{ page.title | jsonify }}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":{{ page.title | jsonify }},"description":{{ page.description | default: page.excerpt | strip_html | normalize_whitespace | jsonify }},"datePublished":"{{ page.date | date_to_xmlschema }}","dateModified":"{{ page.last_modified_at | default: page.date | date_to_xmlschema }}","inLanguage":"zh-CN","mainEntityOfPage":{"@type":"WebPage","@id":"{{ page.url | absolute_url }}"},"author":{"@type":"Organization","name":"DJVPS820 编辑部"},"publisher":{"@type":"Organization","name":"DJVPS820","url":"{{ '/' | absolute_url }}","logo":{"@type":"ImageObject","url":"{{ '/favicon.png' | absolute_url }}"}}}</script>
+</head>
+<body class="article-page">
+{% include common/header.html %}
+{% include common/top-ads.html %}
+<main class="post-shell">
+<nav class="post-breadcrumb" aria-label="面包屑导航">
+<a href="/">首页</a><span aria-hidden="true">/</span><a href="/news/">内容中心</a><span aria-hidden="true">/</span><span>{{ page.category | default: "服务器技术" | escape }}</span><span aria-hidden="true">/</span><span aria-current="page">{{ page.title | escape }}</span>
+</nav>
+<header class="post-hero">
+<div class="post-kicker"><span>{{ page.category | default: "服务器技术" | escape }}</span><span class="kicker-dot"></span><span>DJVPS820 技术与选购指南</span></div>
+<h1>{{ page.title | escape }}</h1>
+{% if page.description %}<p class="post-deck">{{ page.description | escape }}</p>{% endif %}
+<div class="post-byline">
+<span class="byline-mark">D</span><span><strong>{{ page.author | default: "DJVPS820 编辑部" | escape }}</strong><small>服务器资讯与技术内容编辑</small></span>
+<span class="byline-divider"></span><span class="byline-date">发布于 <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y年%m月%d日" }}</time></span>
+<span class="byline-divider"></span><span class="byline-category">{{ page.category | default: "服务器技术" | escape }}</span>
+</div>
+</header>
+<div class="post-reading-grid">
+{{ content }}
+<aside class="post-rail">
+<section class="rail-card rail-guide"><span class="rail-eyebrow">EXPLORE DJVPS820</span><h2>继续探索服务器资源</h2><a href="/idc/">海外 IDC 服务商目录 <span>→</span></a><a href="/products/">VPS 与服务器产品库 <span>→</span></a><a href="/regions/">按机房地区查找 <span>→</span></a><a href="/news/">更多技术文章 <span>→</span></a></section>
+<section class="rail-card rail-note"><strong>资料核对提醒</strong><p>线路表现、产品配置、价格与促销可能随时间变化。涉及具体服务时，请以服务商官网及正式服务条款为准。</p></section>
+</aside>
+</div>
+<div class="post-bottom">
+<div class="post-disclaimer"><strong>内容说明</strong><p>本文用于服务器选购与网络技术知识参考。文中涉及的服务能力和技术表现应结合实际线路、测试环境及服务商说明判断。</p></div>
+<nav class="post-pagination" aria-label="文章导航">
+{% if page.previous.url %}<a href="{{ page.previous.url }}"><small>上一篇文章</small><strong>{{ page.previous.title | escape }}</strong><span>←</span></a>{% else %}<span class="pagination-empty"></span>{% endif %}
+{% if page.next.url %}<a class="pagination-next" href="{{ page.next.url }}"><small>下一篇文章</small><strong>{{ page.next.title | escape }}</strong><span>→</span></a>{% endif %}
+</nav>
+<section class="related-section">
+<div class="related-heading"><div><span class="rail-eyebrow">KEEP READING</span><h2>相关阅读</h2></div><a href="/news/">浏览全部文章 →</a></div>
+<div class="related-grid">
+{% assign related_count = 0 %}
+{% for related in site.posts %}
+{% if related.url != page.url and related.category == page.category and related_count < 3 %}
+<a class="related-card" href="{{ related.url }}"><span>{{ related.category | escape }}</span><strong>{{ related.title | escape }}</strong><small>{{ related.date | date: "%Y-%m-%d" }}　阅读文章 →</small></a>
+{% assign related_count = related_count | plus: 1 %}
+{% endif %}
+{% endfor %}
+{% if related_count == 0 %}
+{% for related in site.posts limit:3 %}
+{% if related.url != page.url %}<a class="related-card" href="{{ related.url }}"><span>{{ related.category | default: "服务器技术" | escape }}</span><strong>{{ related.title | escape }}</strong><small>{{ related.date | date: "%Y-%m-%d" }}　阅读文章 →</small></a>{% endif %}
+{% endfor %}
+{% endif %}
+</div>
+</section>
+</div>
+</main>
+{% include common/footer.html %}
+{% include common/scripts.html %}
+</body>
+</html>
