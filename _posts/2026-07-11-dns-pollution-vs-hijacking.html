@@ -1,5 +1,5 @@
 ---
-layout: null
+layout: post
 title: "如何判断DNS污染还是DNS劫持"
 description: "DNS相关问题是最容易被误判的一类故障，尤其是在访问国外网站、企业跨境专线、或者做服务器运维时，经常会听到“是不是DNS被劫持了”“是不是DNS污染了”这样的判断，但真正能说清两者区别的人并不多。"
 date: 2026-07-11
@@ -9,45 +9,7 @@ author: "DJVPS820 编辑部"
 permalink: /dns-pollution-and-dns-hijacking.html
 ---
 
-<!DOCTYPE html>
-<html lang="zh-CN">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>如何判断DNS污染还是DNS劫持</title>
-<meta name="description" content="DNS相关问题是最容易被误判的一类故障，尤其是在访问国外网站、企业跨境专线、或者做服务器运维时，经常会听到“是不是DNS被劫持了”“是不是DNS污染了”这样的判断，但真正能说清两者区别的人并不多。">
-<meta name="keywords" content="DNS污染,DNS劫持">
-  <link rel="stylesheet" href="./djvps820_files/bootstrap.min.css">
-  <link rel="stylesheet" href="./djvps820_files/all.min.css">
-  <link rel="stylesheet" href="./djvps820_files/animate.css">
-  <link rel="stylesheet" href="./djvps820_files/nice-select.css">
-  <link rel="stylesheet" href="./djvps820_files/owl.min.css">
-  <link rel="stylesheet" href="./djvps820_files/magnific-popup.css">
-  <link rel="stylesheet" href="./djvps820_files/flaticon.css">
-  <link rel="stylesheet" href="./djvps820_files/main.css">
-  <link rel="stylesheet" href="./djvps820_files/heplnewsstyle.css">
-  <link rel="icon" type="image/x-icon" href="https://djvps820.github.io/favicon.png">
-<link rel="stylesheet" href="/assets/css/site.css"><link rel="canonical" href="https://djvps820.github.io/dns-pollution-and-dns-hijacking.html">
-</head>
-
-</head>
-<body>
-
- <!--============= ScrollToTop Section Starts Here =============-->
-
-  <div class="overlay"></div>
-  <!--============= ScrollToTop Section Ends Here =============-->
-  {% include common/header.html %}
-{% include common/top-ads.html %}
-  <!--============= Banner Section Starts Here =============-->
-  <div class="hero-section style-three" style="background-color: #0052d9";> </div>
-  <!--============= Banner Section Ends Here =============-->
-
-<div class="page">
-
-    <!-- 左侧目录（不参与1200） -->
-    <aside class="toc">
+<aside class="post-toc">
         <div class="toc-title">目录</div>
         <a href="#s1">一、先把概念讲清楚：很多人分不清“污染”和“劫持”</a>
         <a href="#s2">二、第一步判断：看“解析结果是否一致”</a>
@@ -58,23 +20,7 @@ permalink: /dns-pollution-and-dns-hijacking.html
         <a href="#s7">七、第六步判断：抓包最终确认</a>
         <a href="#s8">八、快速结论判断逻辑</a>  
         <a href="#s9">九、真实情况：DNS问题通常不是单点问题</a>        
-    </aside>
-
-    <!-- 右侧内容区域（唯一1200） -->
-    <main class="main">
-
-        <!-- 面包屑（在标题上面） -->
-        <div class="breadcrumb">
-            <a href="https://djvps820.github.io/">首页</a> >> 如何判断DNS污染还是DNS劫持
-        </div>
-
-        <!-- 标题 -->
-        <h1 class="title">如何判断DNS污染还是DNS劫持</h1>
-
-        <div class="meta">作者：djvps820 ｜ 2026-06-29</div>
-
-        <!-- 内容 -->
-<article class="content">
+    </aside><div class="post-body"><article>
 
 <h2 id="s1">一、先把概念讲清楚：很多人分不清“污染”和“劫持”</h2>
 
@@ -172,25 +118,4 @@ Transaction ID是否匹配
 
 <p>本质上，DNS污染和DNS劫持只是两种不同干扰方式，核心在于通过解析对比、网络验证和抓包分析，把现象还原为真实机制。</p>
 
-</article>
-
-    </main>
-</div>
-<!-- FOOTER -->
-<!-- FOOTER -->
-{% include common/sidebar-ads.html %}
-{% include common/footer.html %}
-    <!--============= Footer Section Ends Here =============-->
-  <script src="./djvps820_files/jquery-3.3.1.min.js.下载"></script>
-  <script src="./djvps820_files/modernizr-3.6.0.min.js.下载"></script>
-  <script src="./djvps820_files/plugins.js.下载"></script>
-  <script src="./djvps820_files/bootstrap.min.js.下载"></script>
-  <script src="./djvps820_files/wow.min.js.下载"></script>
-  <script src="./djvps820_files/waypoints.js.下载"></script>
-  <script src="./djvps820_files/nice-select.js.下载"></script>
-  <script src="./djvps820_files/owl.min.js.下载"></script>
-  <script src="./djvps820_files/magnific-popup.min.js.下载"></script>
-  <script src="./djvps820_files/main.js.下载"></script>
-{% include common/scripts.html %}
-</body>
-</html>
+</article></div>
