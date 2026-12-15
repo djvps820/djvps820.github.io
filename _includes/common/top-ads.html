@@ -1,8 +1,17 @@
-{% comment %}Reserved inventory: five 1920x100 slots. Enable ads in _data/ad_slots.yml and add creatives to publish. Empty slots are intentionally not rendered.{% endcomment %}
+{% comment %}Five top banner inventory slots. Preview placeholders are shown until real creatives and destinations are supplied.{% endcomment %}
 {% if site.data.ad_slots.enabled %}
-<section class="top-ad-zone" aria-label="广告合作展示"><div class="ad-zone-inner">
-{% for slot in site.data.ad_slots.top %}{% if slot.enabled and slot.image %}
-<a class="ad-slot ad-top" href="{{ slot.url | default: '#' }}" rel="sponsored nofollow noopener" target="_blank" aria-label="{{ slot.alt | escape }}"><img src="{{ slot.image | relative_url }}" alt="{{ slot.alt | escape }}" width="1920" height="100" loading="lazy"></a>
-{% endif %}{% endfor %}
+<section class="top-ad-zone" aria-label="顶部广告合作展示"><div class="ad-zone-inner">
+{% for slot in site.data.ad_slots.top %}
+{% if slot.enabled %}
+{% if slot.image %}
+<a class="ad-slot ad-top" href="{{ slot.url | default: '/advertise.html' }}" rel="sponsored nofollow noopener" target="_blank" aria-label="{{ slot.alt | escape }}"><img src="{{ slot.image | relative_url }}" alt="{{ slot.alt | escape }}" width="1920" height="100" loading="lazy"></a>
+{% else %}
+<div class="ad-slot ad-top ad-preview ad-preview-tone-{{ forloop.index }}" role="note" aria-label="广告合作位 {{ forloop.index }}">
+<div class="ad-preview-copy"><strong>广告合作位 {{ forloop.index | prepend: '0' }}</strong><small>顶部横幅展示 · 建议尺寸 1920 × 100 px</small></div>
+<a class="ad-preview-link" href="/advertise.html">广告合作咨询 ↗</a>
+</div>
+{% endif %}
+{% endif %}
+{% endfor %}
 </div></section>
 {% endif %}
