@@ -3,12 +3,12 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>海外 IDC 服务商目录 - 按地区查找云服务器、VPS 与物理服务器商家｜DJVPS820</title>
-<meta name="description" content="集中查找海外 IDC 服务商，支持按商家名称、机房地区和服务器类型搜索筛选，并通过分页浏览商家档案。">
-<link rel="canonical" href="https://djvps820.github.io/idc/"><link rel="stylesheet" href="/assets/css/site.css"></head><body>
+<meta name="description" content="按机房地区、服务器类型查找海外 IDC 服务商，查看 VPS、云服务器和物理服务器资料、套餐配置与选购注意事项。"><meta property="og:type" content="website"><meta property="og:title" content="海外 IDC 服务商目录｜VPS、云服务器与物理服务器"><meta property="og:description" content="按地区和产品类型查找海外 IDC 服务商，进入档案查看产品资料与选购信息。">
+<link rel="canonical" href="https://djvps820.github.io/idc/"><link rel="stylesheet" href="/assets/css/site.css"><link rel="stylesheet" href="/assets/css/idc.css"><script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"海外 IDC 服务商目录","url":"https://djvps820.github.io/idc/","description":"按地区和产品类型查找海外 IDC 服务商。","mainEntity":{"@type":"ItemList","numberOfItems":{{ site.providers | size }},"itemListElement":[{% assign providers = site.providers | sort: "name" %}{% for provider in providers %}{% unless forloop.first %},{% endunless %}{"@type":"ListItem","position":{{ forloop.index }},"name":{{ provider.name | jsonify }},"url":"{{ provider.url | absolute_url }}"}{% endfor %}]}}</script></head><body>
 {% include common/header.html %}{% include common/top-ads.html %}
 <main>
-<section class="directory-hero"><div class="directory-hero-inner"><div class="eyebrow">IDC PROVIDER DIRECTORY</div><h1>海外 IDC 服务商</h1><p>把服务商资料集中在一个目录中。先按地区或产品类型缩小范围，再进入商家档案查看详细介绍。</p></div></section>
-<div class="listing-wrap">
+<section class="directory-hero idc-directory-hero"><div class="directory-hero-inner"><div class="eyebrow">IDC PROVIDER DIRECTORY</div><h1>海外 IDC 服务商</h1><p>把服务商资料集中在一个目录中。先按地区或产品类型缩小范围，再进入商家档案查看详细介绍。</p></div></section>
+<div class="listing-wrap idc-directory-wrap">
   <div class="directory-summary"><div><strong>{{ site.providers | size }}</strong><span>家已建立档案</span></div><p>目录持续整理中；商家收录不代表服务质量担保，套餐与库存以官网为准。</p></div>
   <div class="directory-toolbar directory-toolbar-wide">
     <input type="search" placeholder="搜索服务商名称或关键词…" aria-label="搜索服务商" data-directory-search>
