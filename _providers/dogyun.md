@@ -1,6 +1,7 @@
 ---
 name: "DogYun（狗云）"
 provider_id: "dogyun"
+permalink: /idc/dogyun.html
 description: "DogYun（狗云）产品资料整理：香港、韩国等地区的云服务器与物理服务器，涵盖 KC、EQ、MG-BGP、MG-GB、CLD、大盘及韩国经典云、弹性云系列。套餐价格和网络数据均注明资料时间，购买前请以服务商当前页面为准。"
 regions: ["香港", "韩国"]
 categories: ["云服务器", "物理服务器", "BGP线路", "大容量存储"]
