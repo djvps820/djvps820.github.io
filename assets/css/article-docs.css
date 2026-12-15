@@ -173,34 +173,3 @@ body.article-page,
   .article-page .post-reference-article{padding:12px 0 30px}
   .article-page .post-toc-details{border:1px solid #e7ebf0;background:#fff!important}
 }
-
-
-/* 2026-12-15 article reading layout: full-width, no left rail */
-.article-page .post-reference-layout{
- display:block!important;
- width:min(calc(100% - 64px),1560px)!important;
- max-width:1560px!important;
- margin:0 auto 56px!important;
-}
-.article-page .post-toc-panel{display:none!important}
-.article-page .post-reference-article{
- width:100%!important;
- max-width:none!important;
- margin:0!important;
- padding:28px 0 42px!important;
-}
-.article-page .post-reference-header,
-.article-page .post-reference-content,
-.article-page .article-pagination,
-.article-page .related-section{width:100%;max-width:none}
-.article-page .post-reference-content .post-body{max-width:1180px}
-.article-page .post-reference-content .post-body img{max-width:100%;height:auto}
-.article-page .post-reference-content .post-body table{display:block;width:100%;max-width:100%;overflow-x:auto}
-.article-page .related-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-@media(max-width:760px){
- .article-page .post-reference-layout{width:calc(100% - 32px)!important}
- .article-page .post-reference-article{padding:18px 0 30px!important}
- .article-page .post-reference-header h1{font-size:clamp(25px,6vw,32px);line-height:1.35}
- .article-page .post-reference-content .post-body{font-size:15px;line-height:1.85}
- .article-page .related-grid{grid-template-columns:1fr}
-}
