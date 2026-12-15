@@ -1,5 +1,5 @@
 title: "DJVPS820 - 海外IDC服务商与服务器配置目录"
-description: "查找海外 IDC 服务商、VPS、云服务器和物理服务器产品配置，阅读网络线路、服务器选购及运维技术文章。"
+description: "查找海外 IDC 服务商、VPS、云服务器和物理服务器信息，阅读网络线路、服务器选购及运维技术文章。"
 url: "https://djvps820.github.io"
 baseurl: ""
 lang: "zh-CN"
@@ -10,20 +10,12 @@ collections:
   providers:
     output: true
     permalink: /idc/:name/
-  products:
-    output: true
-    permalink: /products/:name/
 defaults:
   - scope:
       path: ""
       type: providers
     values:
       layout: provider
-  - scope:
-      path: ""
-      type: products
-    values:
-      layout: product
   - scope:
       path: "news"
     values:
