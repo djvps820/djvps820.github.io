@@ -12,7 +12,7 @@
 {% assign all_articles = site.pages | where: "layout", "post" %}
 {% include common/header.html %}{% include common/top-ads.html %}
 <main class="listing-wrap post-layout">
-<nav class="post-breadcrumb" aria-label="面包屑"><a href="/">首页</a><span>›</span><a href="/news/">资讯中心</a><span>›</span><span>{{ page.category_name | escape }}</span></nav>
+<nav class="post-breadcrumb" aria-label="面包屑导航"><a href="/">首页</a><a href="/news/">资讯中心</a></nav>
 <header class="post-header"><div class="eyebrow">NEWS CATEGORY</div><h1>{{ page.title | escape }}</h1><p class="post-description">{{ page.description | escape }}</p></header>
 <section class="news-feed">
 {% assign category_posts = all_articles | where: "category", page.category_name | sort: "date" | reverse %}
