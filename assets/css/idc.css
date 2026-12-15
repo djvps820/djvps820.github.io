@@ -232,3 +232,16 @@
 @media(max-width:850px){
   .dogyun-review-page .idc-review-toc{max-height:none;overflow:visible}
 }
+
+
+/* DogYun sidebar: keep the product directory in normal document flow.
+   This prevents the sticky TOC from covering the cards beneath it. */
+.dogyun-review-page .idc-review-toc{
+  position:static !important;
+  top:auto !important;
+  max-height:none !important;
+  height:auto !important;
+  overflow:visible !important;
+  overscroll-behavior:auto !important;
+  scrollbar-gutter:auto !important;
+}
