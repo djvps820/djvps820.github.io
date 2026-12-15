@@ -26,7 +26,6 @@
 <div class="idc-review-layout"><article class="idc-review-main">
 {% if page.provider_id == "dogyun" %}
 <section class="idc-review-section dogyun-reference-section"><h2>DogYun（狗云）产品系列、套餐价格与网络评测</h2><div class="idc-rich-content dogyun-reference-content">{{ content }}</div></section>
-<p class="idc-review-disclosure">资料说明：本页根据公开产品配置及历史测试信息重新整理，非 DogYun 官方页面，也非本站对全部型号的独立复测。产品价格、库存、线路和 IP 属性可能变化，请以购买时实际显示为准。本页提供指向 DogYun 官方产品页面的价格查询入口；所有站外官方链接均设置 rel="nofollow noopener"。表格中的历史金额仅供对照，当前优惠价、库存和最终结算金额以官网实时页面为准。</p>
 {% else %}
 
 <section class="idc-review-section" id="overview"><h2>服务商介绍与资料说明</h2><div class="idc-rich-content">{{ content }}</div></section>
@@ -45,7 +44,7 @@
 <a href="#overview">服务商介绍</a><a href="#locations">机房地区与产品</a><a href="#plans">套餐配置与价格</a><a href="#network">线路与实测数据</a><a href="#assessment">优缺点与购买建议</a><a href="#reviews">用户反馈与更新</a>
 {% endif %}
 </nav>
-<section class="idc-review-aside-card"><h2>服务商资料</h2><p>名称：{{ page.name | escape }}</p><p>地区：{{ page.regions | join: "、" }}</p><p>类型：{{ page.categories | join: "、" }}</p><p>更新：{{ page.updated | default: "待核对" }}</p><p>站外链接：已屏蔽</p></section>
+<section class="idc-review-aside-card"><h2>服务商资料</h2><p>名称：{{ page.name | escape }}</p><p>地区：{{ page.regions | join: "、" }}</p><p>类型：{{ page.categories | join: "、" }}</p><p>更新：{{ page.updated | default: "待核对" }}</p><p>官网链接：nofollow</p></section>
 <section class="idc-review-aside-card"><h2>继续浏览</h2><div class="idc-review-related"><a href="/idc/">全部 IDC 服务商</a><a href="/news/">服务器技术文章</a><a href="/regions/">按机房地区查找</a></div></section></aside></div></main>
 {% include common/sidebar-ads.html %}{% include common/footer.html %}{% include common/scripts.html %}
 </body></html>
