@@ -5,9 +5,9 @@
 .directory-toolbar input,.directory-toolbar select{min-height:42px;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);font:inherit}
 .directory-toolbar input{flex:1;min-width:220px}
 .filter-count{font-size:12px;color:var(--muted);align-self:center}
-.product-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-.product-card{border:1px solid var(--line);border-radius:12px;padding:18px;background:#fff}
-.product-card h2{font-size:17px;margin:4px 0 8px}.product-card p{font-size:13px;color:var(--muted)}
+
+
+
 .spec-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:16px 0}
 .spec-list div{padding:10px;background:var(--paper);border-radius:8px}.spec-list dt{font-size:10px;color:var(--muted)}.spec-list dd{margin:2px 0 0;font-size:13px;font-weight:700}
 .empty-state{padding:30px;border:1px dashed #cbd5e1;border-radius:12px;text-align:center;color:var(--muted)}
@@ -17,9 +17,9 @@
 .post-body table{display:block;max-width:100%;overflow-x:auto;border-collapse:collapse}.post-body th,.post-body td{padding:10px 12px;border:1px solid var(--line)}.post-body img{max-width:100%;height:auto;border-radius:8px}.post-body pre{overflow:auto;background:#101d30;color:#e7edf7;padding:18px;border-radius:8px}
 .profile-header{padding:32px;background:linear-gradient(120deg,#f3f7fc,#fff);border:1px solid var(--line);border-radius:14px;margin:24px 0}.profile-header h1{margin:8px 0;font-size:clamp(26px,4vw,36px)}
 .profile-meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:15px}.profile-meta span{font-size:12px;background:#eaf0f8;padding:5px 10px;border-radius:20px}
-@media(max-width:900px){.product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){.product-grid{grid-template-columns:1fr}.directory-toolbar input{min-width:100%}.post-body{font-size:15px}.post-body h2{font-size:22px}}
-.compare-choice{display:inline-flex;align-items:center;gap:7px;font-size:12px;color:var(--muted);margin:4px 0 10px}.compare-panel{margin:28px 0;padding:20px;border:1px solid var(--line);border-radius:12px;background:#fff}.compare-panel table{width:100%;border-collapse:collapse;display:block;overflow-x:auto}.compare-panel th,.compare-panel td{padding:10px 12px;border:1px solid var(--line);text-align:left;font-size:12px;white-space:nowrap}.compare-panel th{background:var(--paper)}.compare-panel[hidden]{display:none}
+@media(max-width:900px){}
+@media(max-width:600px){.directory-toolbar input{min-width:100%}.post-body{font-size:15px}.post-body h2{font-size:22px}}
+
 
 /* Navigation and archive redesign */
 .site-header-inner{gap:20px}.main-nav{gap:22px;flex:1;justify-content:center}.main-nav>a,.nav-group>a{white-space:nowrap}
