@@ -19,7 +19,7 @@
 <article class="news-feed-item"><time class="news-feed-date" datetime="{{ post.date | date_to_xmlschema }}"><strong>{{ post.date | date: "%d" }}</strong><span>{{ post.date | date: "%Y.%m" }}</span></time><div class="news-feed-content"><div class="news-feed-meta"><span>{{ page.category_name | escape }}</span><span>·</span><time>{{ post.date | date: "%Y-%m-%d" }}</time></div><h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2><p>{{ post.description | default: post.excerpt | strip_html | normalize_whitespace | truncate: 180 }}</p><a class="news-read-link" href="{{ post.url | relative_url }}">阅读全文 <span>→</span></a></div></article>
 {% else %}<p>该主题文章正在整理中，后续发布的相关文章会自动显示在这里。</p>{% endfor %}
 </section>
-<p class="notice">以上为该主题近期文章。需要浏览全部历史内容，可进入 <a href="/news/">新闻中心文章归档</a>，通过连续分页查找。</p>
+<p class="notice">以上为该主题近期文章。需要浏览全部历史内容，可进入 <a href="/news/">新闻中心文章归档</a>，按文章标题和发布时间浏览。</p>
 </main>
 {% include common/sidebar-ads.html %}{% include common/footer.html %}{% include common/scripts.html %}
 </body></html>

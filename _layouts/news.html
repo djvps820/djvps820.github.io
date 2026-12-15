@@ -22,7 +22,7 @@
       <div class="news-hub-stats">
         <div><strong>{{ all_articles.size }}</strong><span>篇已发布文章</span></div>
         <div><strong>3</strong><span>个内容主题</span></div>
-        <div><strong>全部</strong><span>篇 / 页</span></div>
+        <div><strong>全部</strong><span>文章展示</span></div>
       </div>
       <form class="news-global-search" action="https://www.google.com/search" method="get" target="_blank">
         <input type="hidden" name="sitesearch" value="djvps820.github.io">
@@ -34,7 +34,7 @@
   </section>
   <div class="news-hub-container">
     <section class="news-category-section">
-      <div class="news-section-heading"><div><span class="eyebrow">BROWSE BY TOPIC</span><h2>按主题查找内容</h2></div><span>分类会根据文章自动更新</span></div>
+      <div class="news-section-heading"><div><span class="eyebrow">BROWSE BY TOPIC</span><h2>按主题查找内容</h2></div><span>按主题查找相关技术文章</span></div>
       <div class="news-category-grid">
         {% assign category_names = "线路知识|服务器选购|系统运维" | split: "|" %}
         {% for category_name in category_names %}
