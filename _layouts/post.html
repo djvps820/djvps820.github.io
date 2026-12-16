@@ -24,14 +24,19 @@
 <body class="article-page">
 {% include common/header.html %}
 {% include common/top-ads.html %}
-{% assign all_articles = site.pages | where: "layout", "post" | sort: "date" %}
+{% assign all_articles = site.pages | where: "layout", "post" %}
+{% if page.show_in_news == false %}
+{% assign all_articles = all_articles | where: "show_in_news", false | sort: "date" %}
+{% else %}
+{% assign all_articles = all_articles | where_exp: "p", "p.show_in_news != false" | sort: "date" %}
+{% endif %}
 {% assign current_index = nil %}
 {% for item in all_articles %}{% if item.url == page.url %}{% assign current_index = forloop.index0 %}{% endif %}{% endfor %}
 {% assign previous_index = current_index | minus: 1 %}
 {% assign next_index = current_index | plus: 1 %}
 {% assign previous_article = all_articles[previous_index] %}
 {% assign next_article = all_articles[next_index] %}
-<nav class="breadcrumbs" aria-label="面包屑导航"><a href="/">首页</a><span aria-hidden="true">/</span><a href="/news/">资讯中心</a></nav>
+<nav class="breadcrumbs" aria-label="面包屑导航"><a href="/">首页</a><span aria-hidden="true">/</span>{% if page.show_in_news == false %}<a href="/heip.html">帮助中心</a>{% else %}<a href="/news/">资讯中心</a>{% endif %}</nav>
 <main class="post-reference-layout">
 <aside class="post-toc-panel" aria-label="文章目录">
 <details class="post-toc-details" open>
