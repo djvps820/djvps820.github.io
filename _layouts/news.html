@@ -12,7 +12,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":{{ page.title | jsonify }},"description":{{ page.description | jsonify }},"url":"{{ page.url | absolute_url }}","isPartOf":{"@type":"WebSite","name":"DJVPS820","url":"https://djvps820.github.io/"}}</script>
 </head>
 <body>
-{% assign all_articles = site.pages | where: "layout", "post" | sort: "date" | reverse %}
+{% assign all_articles = site.pages | where: "layout", "post" | where_exp: "p", "p.show_in_news != false" | sort: "date" | reverse %}
 {% include common/header.html %}{% include common/top-ads.html %}
 <main class="news-hub">
   <section class="news-hub-hero">
