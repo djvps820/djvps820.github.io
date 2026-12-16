@@ -103,7 +103,7 @@
         <a class="portal-more" href="/news/">进入内容中心 <span>→</span></a>
       </div>
       <div class="portal-article-grid">
-        {% assign latest_articles = site.pages | where_exp: "item", "item.layout == 'post' and item.show_in_news != false" | sort: "date" | reverse | slice: 0, 12 %}
+        {% assign latest_articles = site.pages | where_exp: "item", "item.layout == 'post'" | sort: "date" | reverse | slice: 0, 12 %}
         {% for article in latest_articles %}
         <a class="portal-article-card" href="{{ article.url | relative_url }}">
           <span class="article-label">{{ article.category | default: "服务器知识" }}</span>
