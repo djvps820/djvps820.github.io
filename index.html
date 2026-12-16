@@ -103,28 +103,18 @@
         <a class="portal-more" href="/news/">进入内容中心 <span>→</span></a>
       </div>
       <div class="portal-article-grid">
-        <a class="portal-article-card article-featured" href="/news/hong-kong-cmi-vs-cn2-gia.html"><span class="article-label">HONG KONG NETWORK</span><h3>香港CMI大带宽服务器和CN2 GIA服务器区别</h3><p>比较线路侧重点、带宽资源、晚高峰表现与适用业务。</p><span class="article-read">阅读文章　↗</span></a>
-        <a class="portal-article-card" href="/news/hong-kong-server-cmi-or-cn2-gia.html"><span class="article-label">SERVER BUYING GUIDE</span><h3>香港服务器选CMI还是CN2 GIA？线路选择指南</h3><p>从用户运营商、业务用途和测试方法判断适合的方案。</p><span class="article-read">阅读文章　↗</span></a>
-        <a class="portal-article-card article-featured" href="/20260707-1.html"><span class="article-label">NETWORK ROUTING</span><h3>CMI线路是什么？CMI线路与CN2线路区别对比</h3><p>从运营商网络和访问方向理解常见线路差异。</p><span class="article-read">阅读文章　↗</span></a>
-        <a class="portal-article-card" href="/20260708.html"><span class="article-label">NETWORK KNOWLEDGE</span><h3>AS9929、AS4837、CUVIP、CIA线路全面解析</h3><p>了解常见网络类型、路由方向与使用场景。</p><span class="article-read">阅读文章　↗</span></a>
-        <a class="portal-article-card" href="/dns-pollution-and-dns-hijacking.html"><span class="article-label">TROUBLESHOOTING</span><h3>如何判断 DNS 污染还是 DNS 劫持</h3><p>从解析结果和网络现象定位 DNS 问题。</p><span class="article-read">阅读文章　↗</span></a>
-        <a class="portal-article-card" href="/Several-Ways-to-Mount-NFS-Shares-on-Windows.html"><span class="article-label">WINDOWS SERVER</span><h3>Windows 挂载 NFS 共享的几种方式</h3><p>梳理系统组件、客户端与 WSL 等实现路径。</p><span class="article-read">阅读文章　↗</span></a>
-        <a class="portal-article-card" href="/20260709-2.html"><span class="article-label">LINUX GUIDE</span><h3>Ubuntu 修改 root 用户密码教程</h3><p>了解账户管理操作和基础安全注意事项。</p><span class="article-read">阅读文章　↗</span></a>
-        <a class="portal-article-card" href="/iepl-dedicated-lines-and-iplc-dedicated-lines.html"><span class="article-label">DEDICATED LINE</span><h3>IEPL 专线和 IPLC 专线有什么区别？</h3><p>结合组网方式与业务需求理解国际专线。</p><span class="article-read">阅读文章　↗</span></a>
-
-        <a class="portal-article-card" href="/overseas-cloud-server-selection.html"><span class="article-label">CLOUD SERVER</span><h3>海外云服务器怎么选？美国、日本、香港和新加坡区别</h3><p>按用户地区、线路和配置判断海外云服务器部署位置。</p><span class="article-read">阅读文章　↗</span></a>
-        <a class="portal-article-card" href="/tiktok-server-selection.html"><span class="article-label">CROSS-BORDER BUSINESS</span><h3>TikTok服务器怎么选择？美国、日本、新加坡哪个适合</h3><p>从业务地区、网站后台和平台规则理解服务器需求。</p><span class="article-read">阅读文章　↗</span></a>
-        <a class="portal-article-card" href="/japan-server-selection.html"><span class="article-label">JAPAN SERVER</span><h3>日本服务器租用怎么选？东京与大阪机房对比</h3><p>比较机房位置、网络线路和日本本地用户访问。</p><span class="article-read">阅读文章　↗</span></a>
-        <a class="portal-article-card" href="/iepl-explained.html"><span class="article-label">IEPL NETWORK</span><h3>IEPL是什么？国际以太网专线的原理与应用</h3><p>了解IEPL专线结构、服务等级和企业使用场景。</p><span class="article-read">阅读文章　↗</span></a>
-
-        <a class="portal-article-card" href="/iepl-node-meaning.html"><span class="article-label">NETWORK TERMINOLOGY</span><h3>IEPL节点是什么意思？入口节点与出口节点的区别</h3><p>理解专线网络中的入口、出口和节点交付位置。</p><span class="article-read">阅读文章　↗</span></a>
-        <a class="portal-article-card" href="/cmi-line-explained.html"><span class="article-label">CMI NETWORK</span><h3>CMI线路是什么？中国移动国际出口与BGP线路区别</h3><p>了解CMI网络资源、路由方向和线路测试方法。</p><span class="article-read">阅读文章　↗</span></a>
-        <a class="portal-article-card" href="/iepl-dedicated-line-guide.html"><span class="article-label">DEDICATED LINE</span><h3>IEPL专线和普通国际线路有什么区别？</h3><p>比较专线和公网的带宽、SLA、成本与稳定性。</p><span class="article-read">阅读文章　↗</span></a>
-        <a class="portal-article-card" href="/Several-Ways-to-Mount-NFS-Shares-on-Windows.html"><span class="article-label">WINDOWS SERVER</span><h3>Windows如何挂载NFS共享目录？</h3><p>从客户端安装、共享配置到权限和故障排查。</p><span class="article-read">阅读文章　↗</span></a>
+        {% assign latest_articles = site.pages | where_exp: "item", "item.layout == 'post' and item.show_in_news != false" | sort: "date" | reverse | slice: 0, 12 %}
+        {% for article in latest_articles %}
+        <a class="portal-article-card" href="{{ article.url | relative_url }}">
+          <span class="article-label">{{ article.category | default: "服务器知识" }}</span>
+          <h3>{{ article.title }}</h3>
+          <p>{{ article.description | default: article.excerpt | strip_html | strip_newlines | truncate: 88 }}</p>
+          <span class="article-read"><time datetime="{{ article.date | date_to_xmlschema }}">{{ article.date | date: "%Y年%m月%d日" }}</time>　阅读文章 ↗</span>
+        </a>
+        {% endfor %}
       </div>
     </div>
   </section>
-
   <section class="portal-partner-wrap">
     <div class="portal-partner">
       <div><span class="portal-overline">FOR IDC PROVIDERS</span><h2>让更多有需求的用户，<br>发现你的服务器产品。</h2><p>欢迎 IDC 服务商提交企业与产品资料，洽谈品牌展示、内容合作及广告投放。</p></div>
