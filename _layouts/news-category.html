@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="/assets/css/news-archive.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":{{ page.title | jsonify }},"description":{{ page.description | jsonify }},"url":"{{ page.url | absolute_url }}","isPartOf":{"@type":"WebSite","name":"DJVPS820","url":"https://djvps820.github.io/"}}</script>
 </head><body>
-{% assign all_articles = site.pages | where: "layout", "post" %}
+{% assign all_articles = site.pages | where: "layout", "post" | where_exp: "p", "p.show_in_news != false" %}
 {% include common/header.html %}{% include common/top-ads.html %}
 <main class="listing-wrap post-layout">
 <nav class="post-breadcrumb" aria-label="面包屑导航"><a href="/">首页</a><a href="/news/">资讯中心</a></nav>
