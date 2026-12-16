@@ -3,10 +3,21 @@ layout: null
 ---
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-{% assign static_pages = site.pages | where_exp: "p", "p.sitemap != false" %}
-{% for p in static_pages %}{% unless p.url contains "/assets/" or p.url contains "/404" or p.url contains "/google" %}
-<url><loc>{{ p.url | absolute_url | xml_escape }}</loc>{% if p.last_modified_at %}<lastmod>{{ p.last_modified_at | date_to_xmlschema }}</lastmod>{% endif %}</url>
-{% endunless %}{% endfor %}
-{% for p in site.posts %}<url><loc>{{ p.url | absolute_url | xml_escape }}</loc><lastmod>{{ p.date | date_to_xmlschema }}</lastmod></url>{% endfor %}
-{% for p in site.providers %}<url><loc>{{ p.url | absolute_url | xml_escape }}</loc></url>{% endfor %}
+{% assign sitemap_pages = site.pages | where_exp: "p", "p.sitemap != false" %}
+{% for p in sitemap_pages %}
+{% unless p.url == "/sitemap.xml" or p.url contains "/assets/" or p.url contains "/404" or p.url contains "/google" %}
+<url>
+  <loc>{{ p.url | absolute_url | xml_escape }}</loc>
+  {% assign page_date = p.date | default: p.last_modified_at %}
+  {% if page_date %}<lastmod>{{ page_date | date: "%Y-%m-%d" }}</lastmod>{% endif %}
+</url>
+{% endunless %}
+{% endfor %}
+{% for provider in site.providers %}
+<url>
+  <loc>{{ provider.url | absolute_url | xml_escape }}</loc>
+  {% assign provider_date = provider.date | default: provider.last_modified_at %}
+  {% if provider_date %}<lastmod>{{ provider_date | date: "%Y-%m-%d" }}</lastmod>{% endif %}
+</url>
+{% endfor %}
 </urlset>
