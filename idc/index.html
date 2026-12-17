@@ -11,6 +11,7 @@
 <meta property="og:title" content="海外 IDC 服务商测评与资料档案｜DJVPS820">
 <meta property="og:description" content="查看海外 VPS、云服务器和物理服务器服务商档案，了解历史测试记录、产品资料和选购注意事项。">
 <link rel="canonical" href="https://djvps820.github.io/idc/">
+<link rel="icon" href="/favicon.png">
 <link rel="stylesheet" href="/assets/css/site.css">
 <link rel="stylesheet" href="/assets/css/idc.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"海外 IDC 服务商测评与资料档案","url":"https://djvps820.github.io/idc/","description":"整理海外 IDC 服务商档案、产品资料与历史测试记录。","mainEntity":{"@type":"ItemList","numberOfItems":{{ site.providers | size }},"itemListElement":[{% assign providers = site.providers | sort: "name" %}{% for provider in providers %}{% unless forloop.first %},{% endunless %}{"@type":"ListItem","position":{{ forloop.index }},"name":{{ provider.name | jsonify }},"url":"{{ provider.url | absolute_url }}"}{% endfor %}]}}</script>
