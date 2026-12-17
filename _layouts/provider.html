@@ -4,6 +4,7 @@
 <title>{{ page.name | escape }}服务器套餐、线路与网络评测｜DJVPS820</title>
 <meta name="description" content="{{ page.description | default: page.excerpt | strip_html | normalize_whitespace | truncate: 155 | escape }}">
 <meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="{{ page.url | absolute_url }}">
+<link rel="icon" href="/favicon.png">
 <link rel="stylesheet" href="/assets/css/site.css"><link rel="stylesheet" href="/assets/css/idc.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":{{ page.name | jsonify }},"description":{{ page.description | jsonify }},"areaServed":{{ page.regions | jsonify }}{% if page.official_url and page.provider_id != "dogyun" %},"url":{{ page.official_url | jsonify }},"sameAs":[{{ page.official_url | jsonify }}]{% endif %}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"{{ '/' | absolute_url }}"},{"@type":"ListItem","position":2,"name":"IDC服务商目录","item":"{{ '/idc/' | absolute_url }}"},{"@type":"ListItem","position":3,"name":{{ page.name | jsonify }}}]}</script>
