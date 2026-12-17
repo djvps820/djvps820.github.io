@@ -1,5 +1,5 @@
 /* DJVPS820 article reading page — wide, flat help-center layout inspired by Aliyun Docs. */
-.article-page{min-height:100vh;background:#f3f5f7;color:#202b3c;font-family:Arial,Helvetica,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.75}
+.article-page{min-height:100vh;background:#f3f5f7}
 .article-page .breadcrumbs{display:flex;align-items:center;gap:10px;width:min(1440px,calc(100% - 64px));max-width:1440px;margin:20px auto 14px;padding:0;color:#929baa;font-size:13px;line-height:1.6}
 .article-page .breadcrumbs a{color:#596579;font-weight:500;text-decoration:none}
 .article-page .breadcrumbs a:hover{color:#1677ff}
