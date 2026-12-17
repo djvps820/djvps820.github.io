@@ -142,8 +142,7 @@ body.article-page,
 .article-page .post-reference-content .post-body article,
 .article-page .post-toc-panel,
 .article-page .post-toc-details,
-.article-page .related-section,
-.article-page .site-footer{
+.article-page .related-section{
   background:#fff!important;
 }
 .article-page{color:#263445}
@@ -168,7 +167,6 @@ body.article-page,
 .article-page .post-toc-list a.is-active{background:#f3f7fc}
 .article-page .related-card,
 .article-page .related-title-link{background:#fff!important}
-.article-page .site-footer{border-top:1px solid #edf0f3}
 @media(max-width:760px){
   .article-page .post-reference-layout{width:calc(100% - 32px)}
   .article-page .post-reference-article{padding:12px 0 30px}
