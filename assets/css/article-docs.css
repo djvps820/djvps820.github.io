@@ -1,9 +1,5 @@
 /* DJVPS820 article reading page — wide, flat help-center layout inspired by Aliyun Docs. */
 .article-page{min-height:100vh;background:#f3f5f7;color:#202b3c;font-family:Arial,Helvetica,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.75}
-.article-page .site-header{position:sticky;top:0;z-index:1000;background:#fff;border-bottom:1px solid #e6e9ed;box-shadow:0 2px 8px rgba(18,35,58,.035)}
-.article-page .site-header-inner{width:min(1440px,calc(100% - 64px));max-width:1440px;min-height:72px;margin:0 auto;padding:0;display:flex;align-items:center;justify-content:space-between;gap:28px}
-.article-page .brand-mark{width:42px;height:42px;border-radius:9px}
-.article-page .main-nav{gap:10px 24px}
 .article-page .breadcrumbs{display:flex;align-items:center;gap:10px;width:min(1440px,calc(100% - 64px));max-width:1440px;margin:20px auto 14px;padding:0;color:#929baa;font-size:13px;line-height:1.6}
 .article-page .breadcrumbs a{color:#596579;font-weight:500;text-decoration:none}
 .article-page .breadcrumbs a:hover{color:#1677ff}
@@ -69,7 +65,6 @@
  .article-page .related-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
 @media(max-width:760px){
- .article-page .site-header-inner{width:calc(100% - 32px);min-height:66px}
  .article-page .breadcrumbs{width:calc(100% - 32px);margin-top:14px;font-size:12px}
  .article-page .post-reference-layout{width:calc(100% - 32px);margin:0 auto 40px;display:flex;flex-direction:column;gap:18px}
  .article-page .post-toc-panel{position:static;width:100%;max-height:none;padding:0}
