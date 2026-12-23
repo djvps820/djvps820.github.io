@@ -9,12 +9,12 @@ tags: ["Ubuntu服务器重装后无法SSH连接", "Ubuntu SSH", "openssh-server"
 author: "DJVPS820 编辑部"
 permalink: /ubuntu-reinstall-ssh-connection-failed.html
 show_in_news: false
-image: "/img/ubuntu-reinstall-ssh-connection-failed.svg"
+image: "/img/ubuntu-reinstall-ssh-connection-failed-v2.svg"
 ---
 
 <div class="post-body"><article>
 <p>Ubuntu服务器重装系统后，控制台显示实例已经启动，但原来的SSH客户端却无法登录，这是非常常见的重装后问题。原因通常不是一个：新系统可能没有安装OpenSSH Server，安全组没有开放SSH端口，原有公钥没有写入新系统，SSH监听端口恢复成默认值，或者本地客户端保存的主机指纹与重装后的新指纹不一致。重装系统会改变操作系统盘中的配置和密钥，不能默认旧环境里的SSH设置会完整保留。排查时应先通过云控制台确认系统状态，再从网络、安全组、服务、账号和密钥逐项验证。</p>
-<figure class="post-figure"><img src="/img/ubuntu-reinstall-ssh-connection-failed.svg" width="800" height="600" loading="lazy" decoding="async" alt="Ubuntu服务器重装系统后SSH连接故障排查示意图"><figcaption>重装系统后应重新确认SSH服务、密钥、端口和安全组</figcaption></figure>
+<figure class="post-figure"><img src="/img/ubuntu-reinstall-ssh-connection-failed-v2.svg" width="800" height="600" loading="eager" decoding="async" alt="Ubuntu服务器重装系统后SSH连接故障排查示意图"><figcaption>重装系统后应重新确认SSH服务、密钥、端口和安全组</figcaption></figure>
 <h2>先确认重装后的实例信息有没有变化</h2>
 <p>重装系统后，第一步不是在本地反复输入密码，而是打开云服务商控制台，确认实例状态、操作系统、系统盘和公网IP。部分平台重装时保留公网IP，部分平台在释放或重建实例后可能分配新地址；如果使用弹性IP，还要确认它仍然绑定在当前实例上。连接旧IP时，即使SSH客户端配置完全正确，也可能连到错误服务器或一个已经不存在的地址。</p>
 <p>如果通过域名连接，检查DNS解析是否仍指向当前公网IP。DNS记录可能有缓存，旧地址也可能保留在本地hosts文件或SSH配置中。建议直接使用控制台显示的IP测试一次，再判断是否是域名解析问题。不要把服务器内网IP当成公网地址从外部网络直接连接，除非已经通过VPN、专线或跳板机进入对应网络。</p>
