@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+<title id="title">Ubuntu服务器重装后SSH连接排查</title>
+<desc id="desc">展示检查服务器IP、安全组、SSH服务、端口和密钥的步骤。</desc>
+<rect width="800" height="600" fill="#f4f6f8"/>
+<rect x="42" y="42" width="716" height="516" rx="24" fill="#ffffff" stroke="#d9e0e7" stroke-width="3"/>
+<rect x="42" y="42" width="716" height="92" rx="24" fill="#263746"/>
+<path d="M42 110h716v24H42z" fill="#263746"/>
+<circle cx="82" cy="88" r="9" fill="#e78b72"/><circle cx="112" cy="88" r="9" fill="#e8c36b"/><circle cx="142" cy="88" r="9" fill="#83b99b"/>
+<text x="400" y="96" font-family="Arial,sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#fff">Ubuntu SSH 连接故障排查</text>
+<text x="400" y="181" font-family="Arial,sans-serif" font-size="22" text-anchor="middle" fill="#536575">重装系统后，按顺序检查远程登录链路</text>
+<g font-family="Arial,sans-serif">
+<rect x="92" y="220" width="270" height="104" rx="16" fill="#e9f0f5" stroke="#b9cbd8" stroke-width="2"/>
+<circle cx="132" cy="272" r="22" fill="#45677f"/><text x="132" y="280" font-size="21" font-weight="700" text-anchor="middle" fill="#fff">1</text>
+<text x="174" y="263" font-size="23" font-weight="700" fill="#263746">实例信息</text><text x="174" y="294" font-size="17" fill="#536575">公网 IP · 运行状态</text>
+<rect x="438" y="220" width="270" height="104" rx="16" fill="#edf3eb" stroke="#c4d5bf" stroke-width="2"/>
+<circle cx="478" cy="272" r="22" fill="#64845d"/><text x="478" y="280" font-size="21" font-weight="700" text-anchor="middle" fill="#fff">2</text>
+<text x="520" y="263" font-size="23" font-weight="700" fill="#344b31">网络规则</text><text x="520" y="294" font-size="17" fill="#5d7058">安全组 · 防火墙 · SSH端口</text>
+<rect x="92" y="366" width="270" height="104" rx="16" fill="#f6eee8" stroke="#dfc8b8" stroke-width="2"/>
+<circle cx="132" cy="418" r="22" fill="#a16d4d"/><text x="132" y="426" font-size="21" font-weight="700" text-anchor="middle" fill="#fff">3</text>
+<text x="174" y="409" font-size="23" font-weight="700" fill="#65452f">SSH 服务</text><text x="174" y="440" font-size="17" fill="#80634f">openssh-server · sshd 状态</text>
+<rect x="438" y="366" width="270" height="104" rx="16" fill="#f0edf6" stroke="#cec4df" stroke-width="2"/>
+<circle cx="478" cy="418" r="22" fill="#75618e"/><text x="478" y="426" font-size="21" font-weight="700" text-anchor="middle" fill="#fff">4</text>
+<text x="520" y="409" font-size="23" font-weight="700" fill="#514367">账号与密钥</text><text x="520" y="440" font-size="17" fill="#6d6080">用户权限 · authorized_keys</text>
+<path d="M362 272h76M573 324v42M438 418h-76" stroke="#91a2ae" stroke-width="4" fill="none" stroke-linecap="round"/>
+<text x="400" y="518" font-size="18" text-anchor="middle" fill="#647482">先通过云控制台恢复管理，再从外部网络验证 SSH 登录</text>
+</g></svg>
