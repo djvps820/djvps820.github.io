@@ -1,0 +1,51 @@
+---
+layout: post
+title: "Linux服务器SSH连接不上是什么原因？如何排查？"
+description: "从网络连通性、SSH服务状态、端口监听、防火墙、安全组、密钥权限和系统资源等方面排查Linux服务器SSH无法连接的问题。"
+date: 2026-12-23
+last_modified_at: 2026-12-23
+category: "系统运维"
+tags: ["Linux服务器SSH连接不上", "SSH连接排查", "sshd服务", "Linux防火墙"]
+author: "DJVPS820 编辑部"
+permalink: /linux-ssh-connection-troubleshooting.html
+show_in_news: false
+image: "/img/linux-ssh-connection-troubleshooting.svg"
+---
+
+<div class="post-body"><article>
+<p>Linux服务器突然无法通过SSH登录，最容易让人着急的情况是：网站还在运行，业务端口也能访问，唯独22端口连接超时；或者刚才还能登录，过一会儿就提示连接被拒绝。SSH连接失败并不等于服务器已经宕机。问题可能出在本地网络、云平台安全组、服务器防火墙、sshd服务、监听端口、认证配置，也可能是磁盘写满或系统资源耗尽导致服务无法正常响应。排查时应先区分错误现象，再沿着网络路径从外向内检查，避免一上来就重启服务器或反复修改配置。</p>
+<figure class="post-figure"><img src="/img/linux-ssh-connection-troubleshooting.svg" width="800" height="600" loading="lazy" decoding="async" alt="Linux服务器SSH连接故障从网络到sshd服务的排查流程"><figcaption>SSH排查先判断连接阶段，再检查端口、服务与认证</figcaption></figure>
+<h2>先看报错信息，判断连接停在哪一步</h2>
+<p>SSH客户端给出的错误提示很有价值。若显示Connection timed out，通常表示客户端在等待连接建立时没有收到回应，优先检查目标IP、路由、安全组、网络ACL和服务器防火墙。若显示Connection refused，说明目标地址能够响应，但对应端口没有接受连接，常见原因是sshd没有运行、监听端口改变，或者防火墙主动拒绝连接。若提示Permission denied，网络连接通常已经建立，问题更多出在用户名、密码、公钥、密钥权限或认证策略。</p>
+<p>如果提示No route to host，需要检查本地路由、网关、云网络和目标地址是否可达；如果提示REMOTE HOST IDENTIFICATION HAS CHANGED，则可能是服务器重装后主机密钥发生变化，也可能存在地址指向变化。不要看到主机密钥警告就直接忽略，应先通过可信控制台确认目标服务器确实已经重装或更换，再更新本地known_hosts记录。</p>
+<p>建议在客户端执行详细模式连接：<code>ssh -vvv 用户名@服务器IP</code>。输出会显示解析地址、尝试连接的端口、密钥交换和认证过程。不要把包含用户名、内网地址或密钥路径的完整日志直接公开发布；排查时只截取相关错误行即可。也可以显式指定端口：<code>ssh -p 端口 用户名@服务器IP</code>，避免客户端仍然连接默认22端口。</p>
+<h2>从客户端确认IP、端口和本地网络</h2>
+<p>第一步确认连接的服务器IP是否正确。云服务器重装、重建实例、绑定弹性IP或更换网络后，公网地址可能发生变化。不要只依赖旧的SSH配置别名，应到云控制台核对实例当前公网IP、私网IP和绑定关系。若使用域名连接，还要检查A记录或AAAA记录是否指向预期地址，避免DNS缓存仍保留旧IP。</p>
+<p>第二步检查本地到目标端口是否可达。Linux或macOS客户端可以使用<code>nc -vz 服务器IP 22</code>，Windows PowerShell可以使用<code>Test-NetConnection 服务器IP -Port 22</code>。测试结果只说明当前客户端到目标端口的TCP连接情况，并不能证明SSH认证一定正常。如果端口探测超时，换一条网络（例如手机热点）进行对照，可以判断是否是本地办公网络、路由器或运营商出口限制。</p>
+<p>第三步确认SSH端口是否被改过。部分服务器为了降低自动扫描干扰，会把SSH监听端口从22改为其他端口。若只记得IP而忘记端口，可以查看以前保存的SSH配置、运维记录或云初始化脚本；不要无依据地对公网进行大范围端口扫描。连接端口必须以自己管理的服务器配置为准。</p>
+<h2>通过云控制台检查安全组和防火墙</h2>
+<p>云服务器的安全组通常位于实例操作系统之外。即使Linux内部的sshd运行正常，只要安全组没有允许客户端来源访问SSH端口，连接仍会超时。检查入站规则是否允许正确的TCP端口，来源地址是否包含当前公网出口IP，规则优先级和网络ACL是否会覆盖允许规则。若本地公网IP发生变化，原来仅允许固定地址的规则可能不再匹配。</p>
+<p>安全上不建议为了排查而长期把SSH端口开放给所有来源。可以临时添加当前可信公网IP的/32来源规则，确认连接后再收紧。若使用跳板机或VPN，应确保来源地址填写的是服务器实际看到的出口地址，而不是笔记本电脑的内网地址。部分企业网络会经过NAT或代理，出口地址需要从网络管理员处确认。</p>
+<p>如果能够通过云厂商的VNC、串口或救援控制台登录系统，可以继续检查操作系统防火墙。Ubuntu常见的UFW可用<code>sudo ufw status verbose</code>查看；使用firewalld的系统可用<code>sudo firewall-cmd --list-all</code>；基于nftables的系统可以查看<code>sudo nft list ruleset</code>。iptables环境可用<code>sudo iptables -S</code>查看规则。不同发行版和版本的默认防火墙并不相同，不要直接复制其他系统的清空规则命令。</p>
+<h2>确认sshd服务是否运行、是否监听正确端口</h2>
+<p>能够进入控制台后，先查看服务状态。Ubuntu和Debian通常使用<code>sudo systemctl status ssh</code>，部分发行版服务名为<code>sshd</code>，可以执行<code>sudo systemctl status sshd</code>。如果服务没有启动，先查看状态输出中的失败原因，再检查配置文件和日志，不要盲目连续重启。</p>
+<p>查看监听端口可使用<code>sudo ss -lntp | grep ssh</code>，或者根据端口查询：<code>sudo ss -lntp | grep ':22'</code>。如果没有任何结果，说明当前没有进程监听该端口，可能是服务未启动、配置端口不同或启动失败。如果监听地址只有127.0.0.1，外部连接无法直接进入；如果监听的是私网地址，也要确认公网映射或网络转发配置是否正确。</p>
+<p>检查配置前先备份：<code>sudo cp /etc/ssh/sshd_config /etc/ssh/sshd_config.bak</code>。用<code>sudo sshd -t</code>验证配置语法，若没有输出通常表示语法检查通过；如果报错，按提示修正文件。重点检查Port、ListenAddress、PermitRootLogin、PasswordAuthentication、PubkeyAuthentication和AllowUsers等配置。某些系统还会在<code>/etc/ssh/sshd_config.d/</code>目录加载额外配置，最终生效值不一定只来自主配置文件。</p>
+<p>修改配置后，建议先在当前控制台保留一个可用会话，再重启或重新加载SSH服务，并从另一个终端测试新连接。若直接关闭当前会话，配置写错可能导致自己无法再次登录。服务重启命令应以系统实际服务名为准，例如<code>sudo systemctl restart ssh</code>或<code>sudo systemctl restart sshd</code>。</p>
+<h2>网络正常但认证失败，重点检查账号和密钥</h2>
+<p>Permission denied通常不是端口问题。先确认用户名是否正确，云镜像的默认用户可能是ubuntu、debian、ec2-user、rocky或其他名称，不一定允许直接使用root登录。若服务商通过密钥初始化实例，密码登录可能默认关闭；若管理员修改过PermitRootLogin或PasswordAuthentication，原有登录方式也可能不再有效。</p>
+<p>使用公钥认证时，客户端要确认调用的是正确私钥。可以在SSH命令中指定<code>-i ~/.ssh/id_ed25519</code>，避免系统自动选择其他密钥。服务器端用户家目录、<code>.ssh</code>目录和<code>authorized_keys</code>文件权限必须符合OpenSSH要求，所有者也要正确。常见权限设置是家目录不允许被其他用户写入，.ssh目录使用700，authorized_keys使用600；但执行修改前应确认文件属于目标用户，不能把root用户的密钥权限套到其他账号。</p>
+<p>若系统提示Too many authentication failures，客户端可能自动尝试了过多密钥。可以使用<code>IdentitiesOnly=yes</code>限制只尝试指定密钥。若提示账户被锁定或认证次数过多，需要检查PAM策略、登录失败限制和安全防护软件日志。排查过程中不要把私钥内容发给任何人，也不要通过聊天工具传输私钥文件。</p>
+<h2>查看日志、磁盘和系统资源</h2>
+<p>如果SSH服务看起来正常，却仍然间歇性无法连接，应查看系统日志。使用systemd的系统可以执行<code>sudo journalctl -u ssh --since "30 minutes ago"</code>，服务名为sshd时相应调整；也可以查看<code>/var/log/auth.log</code>或<code>/var/log/secure</code>，具体取决于发行版。日志可能记录认证失败、连接被拒绝、配置错误和账户策略触发等线索。</p>
+<p>磁盘空间耗尽会导致日志、临时文件或用户数据无法写入，某些服务可能因此异常。可以运行<code>df -h</code>查看文件系统使用率，再用<code>df -i</code>检查inode是否耗尽。系统负载很高、内存不足或进程数达到限制，也可能导致新连接响应缓慢。可用<code>free -h</code>、<code>uptime</code>和<code>top</code>观察资源状态。若怀疑磁盘突然写满，可参考<a href="/linux-disk-space-full-find-files.html">Linux磁盘空间突然满了如何找到占用文件</a>，先定位增长目录，再安全清理。</p>
+<p>如果日志显示sshd被反复尝试登录，不要只通过改变端口解决全部问题。应使用密钥认证、限制允许登录的用户和来源地址、关闭不必要的密码登录，并确保系统安全更新到位。防火墙规则和登录防护工具也需要合理配置，避免把合法运维出口误封。</p>
+<h2>建议按这个顺序完成排查</h2>
+<p>可以把排查过程分成四层。第一层是外部网络：核对IP、域名、端口和本地出口，使用nc或Test-NetConnection判断TCP能否建立。第二层是云网络：检查安全组、网络ACL、弹性IP和路由配置。第三层是操作系统：通过控制台确认防火墙、sshd服务、监听地址和配置语法。第四层是身份与资源：检查用户名、密钥权限、认证日志、磁盘、内存和系统负载。</p>
+<p>每完成一层就记录结果，不要同时修改多项设置。若一次性关闭防火墙、开放所有端口、重置密码并重启服务，即使SSH恢复，也很难知道真正原因，更可能留下安全隐患。生产环境应优先使用云控制台或串口作为带外管理通道，确保网络配置错误时仍有恢复入口。</p>
+<p>如果SSH无法连接发生在系统重装之后，应额外确认新系统是否启用了SSH服务、云平台是否重新应用安全组、原密钥是否被写入新系统，以及本地known_hosts是否保存了旧主机指纹。相关情况可以继续参考<a href="/ubuntu-reinstall-ssh-connection-failed.html">Ubuntu服务器重装后无法SSH连接的处理方法</a>。如果确认是SSH服务配置错误，先通过控制台修复，再从外部验证，不要在没有备用管理通道时直接远程改动。</p>
+<h2>常见问题解答</h2>
+<h3>1、SSH连接超时和连接被拒绝有什么区别？</h3><p>超时通常表示TCP连接没有得到及时回应，优先检查网络路径、安全组和防火墙；连接被拒绝表示目标地址可达，但端口没有接受连接，重点检查sshd是否运行、监听端口是否正确以及防火墙拒绝规则。</p>
+<h3>2、SSH端口22能Ping通服务器，但还是登录不上怎么办？</h3><p>Ping通只能说明ICMP探测有响应，不能证明TCP 22端口可用。继续使用nc或Test-NetConnection测试端口，再通过ssh -vvv查看连接和认证停在哪一步。</p>
+<h3>3、没有SSH连接，如何修复服务器？</h3><p>优先使用云厂商提供的VNC、串口或救援控制台进入系统，检查安全组、防火墙、sshd配置和日志。修复后先从另一个终端验证新连接，再退出控制台会话。</p>
+</article></div>
