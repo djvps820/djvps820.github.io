@@ -5,7 +5,6 @@ description: "站内已有香港、日本、新加坡与洛杉矶服务器产品
 regions: ["香港", "日本", "新加坡", "美国"]
 categories: ["VPS", "云服务器"]
 official_url: ""
-affiliate_url: ""
 updated: "2026-12-14"
 legacy_url: "/gomami-vps-cloud-server.html"
 ---

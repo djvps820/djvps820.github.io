@@ -9,8 +9,7 @@
 <link rel="stylesheet" href="/assets/css/site.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":{{ page.region | append: "服务器与IDC服务商" | jsonify }},"url":"{{ page.url | absolute_url }}"}</script>
 </head><body>
-{% include common/header.html %}{% include common/top-ads.html %}
-<main class="listing-wrap">
+{% include common/header.html %}<main class="listing-wrap">
 <nav class="post-breadcrumb" aria-label="面包屑"><a href="/">首页</a><span>›</span><a href="/regions/">服务器地区</a><span>›</span><span>{{ page.region }}</span></nav>
 <div class="eyebrow">SERVER LOCATIONS</div><h1>{{ page.region }}服务器与IDC服务商</h1>
 <p>本页汇总本站已录入的{{ page.region }}机房相关服务商与服务器资料。不同商家的网络线路、机房位置、带宽计费和可售套餐可能存在差异，选购时应以具体产品页面和服务商最新说明为准。</p>
@@ -27,5 +26,5 @@
 <p>本站会在取得可核对的配置和官方资料后逐步补充具体套餐。当前尚未录入的产品参数不会用估算值代替。</p>
 <p class="notice">继续浏览：<a href="/idc/">全部海外 IDC 服务商</a> · <a href="/news/">服务器技术文章</a></p>
 </main>
-{% include common/sidebar-ads.html %}{% include common/footer.html %}{% include common/scripts.html %}
+{% include common/footer.html %}{% include common/scripts.html %}
 </body></html>

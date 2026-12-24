@@ -11,8 +11,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":{{ page.title | jsonify }},"description":{{ page.description | jsonify }},"url":"{{ page.url | absolute_url }}","isPartOf":{"@type":"WebSite","name":"DJVPS820","url":"https://djvps820.github.io/"}}</script>
 </head><body>
 {% assign all_articles = site.pages | where: "layout", "post" | where_exp: "p", "p.show_in_news != false" %}
-{% include common/header.html %}{% include common/top-ads.html %}
-<main class="listing-wrap post-layout">
+{% include common/header.html %}<main class="listing-wrap post-layout">
 <nav class="post-breadcrumb" aria-label="面包屑导航"><a href="/">首页</a><a href="/news/">资讯中心</a></nav>
 <header class="post-header"><div class="eyebrow">NEWS CATEGORY</div><h1>{{ page.title | escape }}</h1><p class="post-description">{{ page.description | escape }}</p></header>
 <section class="news-feed">
@@ -23,5 +22,5 @@
 </section>
 <p class="notice">以上为该主题近期文章。需要浏览全部历史内容，可进入 <a href="/news/">新闻中心文章归档</a>，按文章标题和发布时间浏览。</p>
 </main>
-{% include common/sidebar-ads.html %}{% include common/footer.html %}{% include common/scripts.html %}
+{% include common/footer.html %}{% include common/scripts.html %}
 </body></html>

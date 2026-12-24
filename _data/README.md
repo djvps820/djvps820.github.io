@@ -12,21 +12,19 @@
 - `summary`：客观简介，避免未经验证的绝对化宣传。
 - `profile_url`：站内介绍页。
 - `official_url`：商家官方网站。
-- `affiliate_url`：联盟推广链接；没有就留空。
 - `updated`：最近核对资料的日期，格式 YYYY-MM-DD。
 
-## SEO 与广告规范
+## SEO 与内容规范
 
 1. 每家服务商使用唯一档案页；不要为同一服务商创建重复内容。
 2. 页面标题、描述、H1、canonical、面包屑和内部链接应与页面主题一致。
 3. 标注价格核对日期、促销条件和参数来源；过期优惠应更新或移除。
-4. 付费广告与编辑测评明确区分；联盟链接使用 `rel="sponsored nofollow"`。
 5. 不要批量生成只有商家名称不同、没有独立信息价值的薄内容页面。
 6. 新增页面后同步更新 sitemap.xml，并检查 HTTP 状态、移动端布局和 Search Console 索引情况。
 
 ## 发布新闻与技术文章
 
-新增文章建议放在 `_posts/` 目录，文件名使用 `YYYY-MM-DD-英文短slug.md`。文章使用 `layout: post`，新闻页会自动读取 `site.posts` 并生成列表；文章模板会统一输出导航、广告位、页脚、canonical、Open Graph 和 Article JSON-LD。
+新增文章建议放在 `_posts/` 目录，文件名使用 `YYYY-MM-DD-英文短slug.md`。文章使用 `layout: post`，新闻页会自动读取 `site.posts` 并生成列表；文章模板会统一输出导航、页脚、canonical、Open Graph 和 Article JSON-LD。
 
 示例 Front Matter：
 
@@ -45,9 +43,7 @@ author: "DJVPS820 编辑部"
 
 ## 当前有效的扩展方式
 
-服务商资料放在 `_providers/`，一家公司一份 Markdown 文件；Jekyll 自动生成 `/idc/服务商slug/` 独立档案。新增商家时复制现有文件，修改唯一 `provider_id`、名称、描述、地区、类别、官网、联盟链接和核对日期。首页、IDC目录、地区目录和商家页自动读取该集合。
-
-广告位清单为 `_data/ad_slots.yml`。当前总开关为 `enabled: false`，五个顶部广告位（1920×100）和五个侧边广告位（200×100）保留配置，但不在页面渲染。投放时再启用总开关、对应广告位并配置图片、目标 URL、alt 文本；所有商业链接须标注 sponsored。
+服务商资料放在 `_providers/`，一家公司一份 Markdown 文件；Jekyll 自动生成 `/idc/服务商slug/` 独立档案。新增商家时复制现有文件，修改唯一 `provider_id`、名称、描述、地区、类别、官网和核对日期。首页、IDC目录、地区目录和商家页自动读取该集合。
 
 
 ## 大规模文章库与分页发布（2026-12）

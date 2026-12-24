@@ -6,7 +6,6 @@ description: "野草云服务器资料整理，涵盖香港 VPS、BGP 网络与�
 regions: ["香港", "美国"]
 categories: ["VPS", "云服务器", "物理服务器", "BGP网络"]
 official_url: "https://www.yecaoyun.com/"
-affiliate_url: "https://my.yecaoyun.com/aff.php?aff=5703"
 updated: "2026-12-15"
 ---
 

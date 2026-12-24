@@ -13,8 +13,7 @@
 </head>
 <body>
 {% assign all_articles = site.pages | where: "layout", "post" | where_exp: "p", "p.show_in_news != false" | sort: "date" | reverse %}
-{% include common/header.html %}{% include common/top-ads.html %}
-<main class="news-hub">
+{% include common/header.html %}<main class="news-hub">
   <section class="news-hub-hero">
     <div class="news-hub-hero-inner">
       <div class="eyebrow">DJVPS820 · SERVER KNOWLEDGE BASE</div>
@@ -75,5 +74,5 @@
     </div>
   </div>
 </main>
-{% include common/sidebar-ads.html %}{% include common/footer.html %}{% include common/scripts.html %}
+{% include common/footer.html %}{% include common/scripts.html %}
 </body></html>
