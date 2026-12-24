@@ -13,7 +13,7 @@ image: "/img/ubuntu-ssh-port-change-guide.svg"
 ---
 
 <div class="post-body"><article><p>Ubuntu 服务器默认通过 SSH 提供远程管理，常见端口是 TCP 22。出于端口规划、网络策略或减少自动化扫描噪声等原因，管理员有时会把 SSH 改到其他端口。这个操作看似只需要修改一行配置，实际却涉及 sshd 服务读取配置、防火墙放行、云平台安全组、监听状态和客户端连接参数。只改服务器配置而没有开放新端口，可能导致远程连接失败；先关闭旧端口再测试新端口，则可能把自己锁在服务器外面。</p>
-<p>比较稳妥的做法是保留当前 SSH 会话，在第二个终端完成配置和连接测试，确认新端口可以登录后再决定是否关闭旧端口。若服务器位于云平台或 IDC，还要提前确认是否有控制台、VNC、救援模式或带外管理入口。修改前记录原有配置和防火墙规则，并确认自己有权限调整云安全组。</p>
+<p>比较稳妥的做法是保留当前 SSH 会话，在第二个终端完成配置和连接测试，确认新端口可以登录后再决定是否关闭旧端口。若服务器位于云平台或 IDC，还要提前确认是否有控制台、VNC、救援模式或带外管理入口。修改前记录原有配置和防火墙规则，并确认自己有权限调整云安全组。若新端口测试后仍无法登录，可以参照<a href="/linux-ssh-connection-troubleshooting.html">Linux 服务器 SSH 连接故障排查</a>逐层定位网络、服务和认证问题；系统重装后遇到类似现象，也可查看<a href="/ubuntu-reinstall-ssh-connection-failed.html">Ubuntu 重装后 SSH 无法连接的处理方法</a>。</p>
 <figure class="article-figure"><img src="/img/ubuntu-ssh-port-change-guide.svg" alt="Ubuntu修改SSH端口并配置防火墙和连接测试流程图" width="800" height="600" loading="lazy"><figcaption>先放行新端口，再修改 sshd 配置，验证监听和远程登录后再收紧旧端口规则。</figcaption></figure>
 <h2>修改前先确认 Ubuntu 和 SSH 服务状态</h2>
 <p>登录服务器后先确认系统版本和 SSH 服务是否存在。Ubuntu 较新的版本通常使用 systemd 管理服务，服务名常见为 ssh。可用 systemctl status ssh 查看服务状态，用 ssh -V 查看客户端版本；服务端配置文件通常是 /etc/ssh/sshd_config，也可能通过该文件中的 Include 指令加载 /etc/ssh/sshd_config.d/ 目录里的配置片段。不要在不了解加载顺序的情况下同时修改多个文件。</p>
