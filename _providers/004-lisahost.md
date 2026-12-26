@@ -315,6 +315,7 @@ HiNet 系列与台湾静态原生 IP VPS 不同，它使用中华电信 HiNet �
 | 豪华版 | 4 核 | 4 GB | 80 GB | 20 TB | 300 Mbps | 可安装 Windows |
 | 不限流量 Lite | 2 核 | 2 GB | 40 GB | 不限 | 100 Mbps | 可安装 Windows |
 | 不限流量 Pro | 4 核 | 4 GB | 80 GB | 不限 | 200 Mbps | 可安装 Windows |
+| 入门版 | 1 核 | 1 GB | 10 GB | 1 TB | 100 Mbps | 可安装 Windows |
 
 
 ## 日本 ISP 静态住宅 IP VDS {#jp-isp}
@@ -392,6 +393,7 @@ HiNet 系列与台湾静态原生 IP VPS 不同，它使用中华电信 HiNet �
 | 进阶版 | 2 核 | 2 GB | 40 GB | 8 TB | 200 Mbps | IPv4 + IPv6 双栈｜可安装 Windows｜有快照或备份 |
 | 不限流量 Lite | 2 核 | 2 GB | 40 GB | 不限 | 50 Mbps | IPv4 + IPv6 双栈｜可安装 Windows｜有快照或备份 |
 | 豪华版 | 4 核 | 4 GB | 80 GB | 15 TB | 300 Mbps | IPv4 + IPv6 双栈｜可安装 Windows｜有快照或备份 |
+| 不限流量 Pro | 4 核 | 4 GB | 80 GB | 不限 | 100 Mbps | IPv4 + IPv6 双栈｜可安装 Windows｜有快照或备份 |
 
 历史参测记录评级 E4+（尚可），IPv4 去回程为电信 163 / 9929、移动 CMI / 9929、联通 9929 / 9929。2026 年 9 月更新称上游并非 NetLab，性能与 IP 质量整体尚可。此记录只代表当时测试型号，不是所有德国节点的统一路由。
 
