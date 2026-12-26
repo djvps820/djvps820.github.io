@@ -32,14 +32,14 @@
 
 </article><aside><nav class="idc-review-toc" aria-label="本页目录"><strong>产品目录</strong>
 {% if page.provider_id == "dogyun" %}
-<a href="#china">中国 / 香港机房</a><a href="#hongkong-kc">香港 KC 云服务器</a><a href="#hongkong-kc-baremetal">香港 KC 物理机</a><a href="#hongkong-eq">香港 EQ 系列</a><a href="#hongkong-mgbgp">香港 MG-BGP</a><a href="#hongkong-mggb">香港 MG-GB</a><a href="#hongkong-mg-baremetal">香港 MG 物理机</a><a href="#hongkong-cld">香港 CLD</a><a href="#hongkong-storage">香港大盘</a><a href="#korea">韩国机房</a><a href="#korea-classic">韩国经典云</a><a href="#korea-elastic">韩国弹性云</a><a href="#network-notes">线路与性能说明</a><a href="#buying-guide">选购建议</a>
+<a href="#china">中国 / 香港机房</a><a href="#hongkong-kc">香港 KC 云服务器</a><a href="#hongkong-kc-baremetal">香港 KC 物理机</a><a href="#hongkong-eq">香港 EQ 系列</a><a href="#hongkong-mgbgp">香港 MG-BGP</a><a href="#hongkong-mggb">香港 MG-GB</a><a href="#hongkong-mg-baremetal">香港 MG 物理机</a><a href="#hongkong-cld">香港 CLD</a><a href="#hongkong-storage">香港大盘</a><a href="#korea">韩国机房</a><a href="#korea-classic">韩国经典云</a><a href="#korea-elastic">韩国弹性云</a><a href="#network-notes">线路与性能说明</a><a href="#buying-guide">选购建议</a><a href="#deployment-notes">部署注意事项</a><a href="#faq">常见问题</a>
 {% elsif page.provider_id == "zgovps" %}
 <a href="#product-directory">产品目录与地区导航</a>
 <a href="#hongkong">香港 AMD VPS</a>
 <a href="#germany">德国 VPS</a><a href="#frankfurt">法兰克福 AMD VPS</a><a href="#berlin">柏林 AMD VPS 历史测试</a><a href="#falkenstein">Falkenstein Intel VPS</a>
 <a href="#japan">日本 VPS</a><a href="#tokyo">东京 Intel VPS</a><a href="#osaka-epyc">大阪 EPYC 9354P</a><a href="#osaka-ryzen">大阪 Ryzen 9 7950X</a>
 <a href="#united-states">美国洛杉矶 VPS</a><a href="#la-optimised">AMD Optimised CN2 GIA</a><a href="#la-isp">ISP 双 ISP IP</a><a href="#la-amd-intel">AMD/Intel VPS</a><a href="#la-intel">Intel Platinum 8452Y</a><a href="#la-ryzen">Ryzen 9 7950X</a><a href="#la-global">Global 国际网络</a><a href="#la-vds">AMD VDS</a><a href="#la-performance">AMD EPYC 7003 Performance</a>
-<a href="#network-types">线路类型区别</a><a href="#ip-address">双 ISP 与 IP 属性</a><a href="#hardware">CPU、NVMe 与带宽</a><a href="#selection">VPS 选购建议</a><a href="#checklist">购买前核对事项</a>
+<a href="#network-types">线路类型区别</a><a href="#ip-address">双 ISP 与 IP 属性</a><a href="#hardware">CPU、NVMe 与带宽</a><a href="#selection">VPS 选购建议</a><a href="#checklist">购买前核对事项</a><a href="#deployment-notes">部署注意事项</a><a href="#faq">常见问题</a>
 {% elsif page.provider_id == "bandwagon" %}
 <a href="#product-directory">产品目录与机房导航</a>
 <a href="#canada">加拿大温哥华</a><a href="#vancouver">CABC_6 CN2 GIA E-Commerce</a>
@@ -48,7 +48,7 @@
 <a href="#netherlands">荷兰阿姆斯特丹</a><a href="#amsterdam">EUNL_1 中国方向网络</a>
 <a href="#singapore">新加坡 SG_8 CN2 GIA Ultra</a>
 <a href="#united-states">美国 VPS</a><a href="#la-dc5">洛杉矶 DC5 SLA</a><a href="#la-dc6">洛杉矶 DC6 CN2 GIA</a><a href="#la-dc9">洛杉矶 DC9 CN2 GIA</a><a href="#new-york">纽约 USNY_8</a><a href="#dc99">洛杉矶 DC99 历史型号</a>
-<a href="#plan-types">Basic、E-Commerce、Ultra 与 SLA 区别</a><a href="#network-explained">CN2 GIA、CMIN2 与 9929 线路</a><a href="#hardware-transfer">硬件、带宽与流量说明</a><a href="#selection">搬瓦工 VPS 选购建议</a><a href="#checklist">购买前核对事项</a>
+<a href="#plan-types">Basic、E-Commerce、Ultra 与 SLA 区别</a><a href="#network-explained">CN2 GIA、CMIN2 与 9929 线路</a><a href="#hardware-transfer">硬件、带宽与流量说明</a><a href="#selection">搬瓦工 VPS 选购建议</a><a href="#checklist">购买前核对事项</a><a href="#deployment-notes">部署注意事项</a><a href="#faq">常见问题</a>
 {% elsif page.provider_id == "evoxt" %}
 <a href="#product-directory">产品目录与地区导航</a>
 <a href="#standard-plans">VM 标准 VPS 套餐配置</a>
@@ -56,15 +56,15 @@
 <a href="#americas">加拿大与南美</a><a href="#montreal">加拿大蒙特利尔</a><a href="#sao-paulo">巴西圣保罗</a>
 <a href="#asia">亚洲节点</a><a href="#hongkong-optimized">香港优化网络</a><a href="#malaysia-standard">马来西亚标准网络</a><a href="#malaysia-optimized">马来西亚优化网络</a><a href="#sydney">澳大利亚悉尼</a><a href="#seoul">韩国首尔</a><a href="#osaka-optimized">日本大阪优化网络</a><a href="#tokyo">日本东京</a><a href="#jakarta">印度尼西亚雅加达</a>
 <a href="#europe">欧洲节点</a><a href="#paris">法国巴黎</a><a href="#frankfurt">德国法兰克福</a><a href="#amsterdam">荷兰阿姆斯特丹</a><a href="#warsaw">波兰华沙</a><a href="#zurich">瑞士苏黎世</a><a href="#london">英国伦敦</a>
-<a href="#network-tests">网络线路与测试记录</a><a href="#hardware">硬件性能与磁盘 I/O</a><a href="#selection">不同地区 VPS 选购建议</a><a href="#checklist">购买前核对事项</a>
+<a href="#network-tests">网络线路与测试记录</a><a href="#hardware">硬件性能与磁盘 I/O</a><a href="#selection">不同地区 VPS 选购建议</a><a href="#checklist">购买前核对事项</a><a href="#deployment-notes">部署注意事项</a><a href="#faq">常见问题</a>
 {% elsif page.provider_id == "dmit" %}
 <a href="#product-directory">产品目录与地区导航</a>
 <a href="#hongkong">香港 VPS 套餐与线路</a><a href="#hk-tier1">香港 Tier 1 - AS3</a><a href="#hk-eyeball">香港 Eyeball - AS3</a><a href="#hk-premium">香港 Premium - AS3</a>
 <a href="#japan">日本东京 VPS 套餐与线路</a><a href="#tyo-premium">Tokyo Premium - AS3</a><a href="#tyo-tier1">Tokyo Tier 1 - AS3</a>
 <a href="#united-states">美国洛杉矶 VPS 套餐与线路</a><a href="#lax-an5-premium">洛杉矶 Premium - AN5</a><a href="#lax-an4-premium">洛杉矶 Premium - AN4</a><a href="#lax-an4-eyeball">洛杉矶 Eyeball - AN4</a><a href="#lax-as3-eyeball">洛杉矶 Eyeball - AS3</a><a href="#lax-an4-tier1">洛杉矶 Tier 1 - AN4</a>
-<a href="#line-types">Tier 1、Eyeball、Premium 线路区别</a><a href="#network-tests">网络测试与历史表现</a><a href="#selection">DMIT VPS 选购建议</a><a href="#provider-content">购买前核对事项</a>
+<a href="#line-types">Tier 1、Eyeball、Premium 线路区别</a><a href="#network-tests">网络测试与历史表现</a><a href="#selection">DMIT VPS 选购建议</a><a href="#provider-content">购买前核对事项</a><a href="#deployment-notes">部署注意事项</a><a href="#faq">常见问题</a>
 {% elsif page.provider_id == "bytevirt" %}
-<a href="#united-states">美国洛杉矶机房</a><a href="#la-cn2-gia">洛杉矶 CN2 GIA</a><a href="#la-elite">洛杉矶 Elite</a><a href="#la-signature">洛杉矶 Signature</a><a href="#la-premium">洛杉矶 Premium</a><a href="#us-standard">美国标准 KVM</a><a href="#hongkong">香港机房</a><a href="#hk-isp">香港 ISP VPS</a><a href="#hk-standard">香港标准 KVM</a><a href="#hk-lite">香港 Lite</a><a href="#taiwan">台湾机房</a><a href="#tw-lite">台湾 Lite</a><a href="#japan">日本机房</a><a href="#jp-optimized">日本 China Optimized</a><a href="#jp-isp">日本 ISP VPS</a><a href="#jp-dc1">日本 DC1</a><a href="#jp-dc3">日本 DC3</a><a href="#jp-lite">日本 Lite（历史型号）</a><a href="#singapore">新加坡机房</a><a href="#sg-optimized">新加坡优化系列</a><a href="#sg-standard">新加坡标准 KVM</a><a href="#turkey">土耳其机房</a><a href="#tr-standard">土耳其标准 KVM</a><a href="#network-notes">线路、IP 与性能说明</a><a href="#buying-guide">产品选购建议</a><a href="#source-notes">资料来源与更新说明</a>
+<a href="#united-states">美国洛杉矶机房</a><a href="#la-cn2-gia">洛杉矶 CN2 GIA</a><a href="#la-elite">洛杉矶 Elite</a><a href="#la-signature">洛杉矶 Signature</a><a href="#la-premium">洛杉矶 Premium</a><a href="#us-standard">美国标准 KVM</a><a href="#hongkong">香港机房</a><a href="#hk-isp">香港 ISP VPS</a><a href="#hk-standard">香港标准 KVM</a><a href="#hk-lite">香港 Lite</a><a href="#taiwan">台湾机房</a><a href="#tw-lite">台湾 Lite</a><a href="#japan">日本机房</a><a href="#jp-optimized">日本 China Optimized</a><a href="#jp-isp">日本 ISP VPS</a><a href="#jp-dc1">日本 DC1</a><a href="#jp-dc3">日本 DC3</a><a href="#jp-lite">日本 Lite（历史型号）</a><a href="#singapore">新加坡机房</a><a href="#sg-optimized">新加坡优化系列</a><a href="#sg-standard">新加坡标准 KVM</a><a href="#turkey">土耳其机房</a><a href="#tr-standard">土耳其标准 KVM</a><a href="#network-notes">线路、IP 与性能说明</a><a href="#buying-guide">产品选购建议</a><a href="#source-notes">资料来源与更新说明</a><a href="#deployment-notes">部署注意事项</a><a href="#faq">常见问题</a>
 {% elsif page.provider_id == "666clouds" %}
 <a href="#product-directory">产品目录与地区导航</a>
 <a href="#united-states">美国 VPS 产品</a><a href="#us-cn2gia">美国三网 CN2 GIA 大带宽</a><a href="#us-9929">美西双 ISP · 9929 优化</a><a href="#us-international">美西双 ISP · 国际带宽</a><a href="#us-ntt">美西双 ISP · NTT</a><a href="#us-4837-optimized">美国双向 AS4837 优化</a><a href="#us-gtt">美西双 ISP · GTT</a><a href="#us-cu4837">美西双 ISP · CU4837</a><a href="#us-att">美国 AT&T 家宽 IP</a>
@@ -74,7 +74,7 @@
 <a href="#united-kingdom">英国 VPS 产品</a><a href="#uk-optimized">英国三网双向优化</a><a href="#uk-dualisp">英国双 ISP</a>
 <a href="#japan">日本 VPS 产品</a><a href="#japan-softbank">日本软银 VPS</a>
 <a href="#hongkong">香港 VPS 产品</a><a href="#hongkong-cmi">香港 HK-CMI-150M</a><a href="#hongkong-normal">香港 HK-CMI-normal 历史产品</a>
-<a href="#ip-types">原生 IP 与双 ISP 区别</a><a href="#network-types">CN2 GIA、9929、4837 等线路说明</a><a href="#hardware-traffic">CPU、带宽与双向流量</a><a href="#selection">按地区和用途选购</a><a href="#checklist">购买前核对事项</a>
+<a href="#ip-types">原生 IP 与双 ISP 区别</a><a href="#network-types">CN2 GIA、9929、4837 等线路说明</a><a href="#hardware-traffic">CPU、带宽与双向流量</a><a href="#selection">按地区和用途选购</a><a href="#checklist">购买前核对事项</a><a href="#deployment-notes">部署注意事项</a><a href="#faq">常见问题</a>
 {% elsif page.provider_id == "lisahost" %}
 <a href="#product-directory">产品目录与地区导航</a>
 <a href="#us-9929">美国洛杉矶 9929 精品网络 VPS</a><a href="#us-4837">美国 4837 三网回程优化 VPS</a><a href="#us-9929-phase2">美国 9929 精品网络二期</a><a href="#us-chicago">美国芝加哥双 ISP 家宽 VPS</a><a href="#us-cera">美国 CERA CN2 GIA 高防 VPS</a><a href="#us-astound">美国 Astound 静态住宅 IP VDS</a><a href="#us-spectrum">美国北卡 Spectrum / Charter VDS</a><a href="#us-newyork">美国纽约双 ISP 家宽 VPS</a>
@@ -83,7 +83,17 @@
 <a href="#sg-native">新加坡原生 IP VPS</a>
 <a href="#jp-native">日本原生 IP 大带宽 VPS</a><a href="#jp-iij">日本 IIJ 双 ISP 静态住宅 IP VDS</a><a href="#jp-isp">日本 ISP 静态住宅 IP VDS</a>
 <a href="#kr-dualisp">韩国双 ISP 静态住宅 IP VPS</a><a href="#uk-dualisp">英国双 ISP 原生 IP VPS</a><a href="#de-dualisp">德国双 ISP 原生住宅 IP VDS</a><a href="#vn-dualisp">越南双 ISP 原生住宅 IP VPS</a>
-<a href="#network-types">CN2 GIA、9929、4837 与普通国际网络</a><a href="#ip-types">原生 IP、双 ISP 与住宅 IP</a><a href="#hardware-traffic">带宽、流量与产品配置</a><a href="#refund-policy">退款政策与试用限制</a><a href="#selection">按业务需求选择节点</a><a href="#checklist">购买前检查事项</a>
+<a href="#network-types">CN2 GIA、9929、4837 与普通国际网络</a><a href="#ip-types">原生 IP、双 ISP 与住宅 IP</a><a href="#hardware-traffic">带宽、流量与产品配置</a><a href="#refund-policy">退款政策与试用限制</a><a href="#selection">按业务需求选择节点</a><a href="#checklist">购买前检查事项</a><a href="#deployment-notes">部署注意事项</a><a href="#faq">常见问题</a>
+{% elsif page.provider_id == "gomami" %}
+<a href="#product-directory">产品目录与地区导航</a>
+<a href="#china">中国 / 香港机房</a><a href="#hkg-turin">香港 HKG Turin</a><a href="#hkg-pulse">香港 HKG Pulse</a><a href="#hkg-forge">香港 HKG Forge 物理服务器</a><a href="#hkg-peak">香港 HKG Peak 历史系列</a>
+<a href="#japan">日本节点</a><a href="#jpn-pulse">日本 JPN Pulse</a><a href="#singapore">新加坡节点</a><a href="#sin-pulse">新加坡 SIN Pulse</a>
+<a href="#united-states">美国洛杉矶</a><a href="#lax-pulse">美国 LAX Pulse</a><a href="#germany">德国法兰克福</a><a href="#fra-pulse">德国 FRA Pulse</a>
+<a href="#network-notes">线路、IP 与性能说明</a><a href="#buying-guide">地区与系列选型</a><a href="#provider-assessment">Pulse、Turin 与 Forge 区别</a><a href="#deployment-notes">部署注意事项</a><a href="#faq">常见问题</a><a href="#source-notes">资料来源与更新说明</a>
+{% elsif page.provider_id == "yecaoyun" %}
+<a href="#product-directory">产品目录与地区导航</a>
+<a href="#service-profile">产品资料与服务介绍</a><a href="#datacenter">支付方式与数据中心</a><a href="#hk-vps">香港 VPS 历史产品配置</a><a href="#hk-bgp-baremetal">香港 BGP 与独立服务器</a>
+<a href="#use-cases">适用场景</a><a href="#product-scope">历史资料使用边界</a><a href="#checklist">部署前核对事项</a><a href="#deployment-notes">部署注意事项</a><a href="#faq">常见问题</a><a href="#source-notes">资料来源与更新说明</a>
 {% else %}
 <a href="#provider-content">产品资料与套餐介绍</a>
 {% endif %}
