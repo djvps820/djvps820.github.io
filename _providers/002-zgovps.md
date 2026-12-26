@@ -43,7 +43,9 @@ ZgoCloud（也常以 ZgoVPS 的名称被用户搜索）主要提供海外 KVM VP
 
 从品牌当前公开的产品目录看，主要销售地区包括香港、东京、大阪、洛杉矶和德国法兰克福；客户端产品目录还列出 Falkenstein Intel VPS。DigVPS 历史档案另有 Berlin AMD VPS 等测试记录。地区、产品名称和上架状态会随时间调整，因此本文将当前品牌产品说明与历史测评记录分开整理，避免把旧产品当成仍在售的型号。
 
-ZgoCloud 官方资料目前强调第四代 AMD EPYC 与 Intel Xeon Scalable 平台、PCIe 5.0、DDR5 ECC、NVMe 存储、Equinix 等机房资源、冗余供电和 RAID 等基础设施。不同产品并不都使用同一代 CPU 或相同磁盘规格：例如香港 AMD VPS 的历史套餐使用 EPYC 7002 与 DDR4，而大阪 AMD Performance VPS 产品资料列出 EPYC 9354P、DDR5 ECC 和 PCIe 4.0 NVMe。选购时应以具体系列的硬件清单为准，不能把品牌首页的最新硬件介绍套用到全部旧型号。
+品牌资料显示，ZgoShop, Inc. 于 2021 年在美国特拉华州注册，ZgoCloud 自有网络 ASN 为 AS197767，并与 NTT、Orange、Cogent 等国际运营商互联。品牌当前介绍的机房覆盖香港、东京、大阪、洛杉矶和法兰克福；其基础设施说明还提到 Equinix 托管、1+1 冗余供电、RAID1 与异地恢复能力，并提供全天候工单支持。这些属于品牌公开的基础设施与服务说明，不等于每一台 VPS 都具有独立物理资源或可用性 SLA，具体服务保障仍需看对应产品条款。
+
+ZgoCloud 官方资料目前强调第四代 AMD EPYC 与 Intel Xeon Scalable 平台、PCIe 5.0、DDR5 ECC、NVMe 存储。不同产品并不都使用同一代 CPU 或相同磁盘规格：例如香港 AMD VPS 的历史套餐使用 EPYC 7002 与 DDR4，而大阪 AMD Performance VPS 产品资料列出 EPYC 9354P、DDR5 ECC 和 PCIe 4.0 NVMe。选购时应以具体系列的硬件清单为准，不能把品牌首页的最新硬件介绍套用到全部旧型号。
 
 ## 产品目录与地区导航 {#product-directory}
 
