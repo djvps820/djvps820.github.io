@@ -91,11 +91,23 @@ HongKong AMD VPS 是 ZgoCloud 较早推出的香港产品，历史套餐使用 A
 
 DE Berlin AMD VPS 在历史测评中采用 AMD EPYC 7002、NVMe SSD 和 9929 路由优化。测试型号 Specials - Starter，历史评级 E4+（尚可），IPv4 去回程为电信 163/9929、移动 CMI/9929、联通 9929/9929。
 
+| 套餐型号 | CPU | 内存 | 磁盘 | 流量（双向） | 带宽 | 备注 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Berlin AMD VPS Premium | 4 核 | 6 GB | 80 GB | 2 TB | 300 Mbps | 历史产品记录 |
+| Specials Starter（历史参测型号） | 待核实 | 待核实 | 待核实 | 待核实 | 待核实 | 参考资料未提供该测试档位的完整参数 |
+
+
 需要注意，品牌当前公开产品目录显示的是 Frankfurt AMD VPS，而不是 Berlin AMD VPS。这里保留 Berlin 资料是为了让旧测试结果有对应的历史档案，不代表 Berlin 节点当前仍可下单。选择德国服务器时，应先确认实际城市和机房，再对照具体套餐路由。
 
 ### Falkenstein Intel VPS {#falkenstein}
 
 Falkenstein Intel VPS 的产品介绍列出 Intel Xeon Gold 5412U、NVMe SSD 和国际网络，定位与 Frankfurt 中国优化系列不同。客户端目录明确提示该产品采用 International network，不针对中国大陆优化；如果主要访客在中国大陆，不应仅凭德国节点或 Intel CPU 选择它。
+
+| 套餐型号 | CPU | 内存 | 磁盘 | 流量（双向） | 带宽 | 备注 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Starter | 1 核 | 1 GB | 20 GB | 2 TB | 1 Gbps | 国际网络 |
+| Standard | 2 核 | 2 GB | 40 GB | 4 TB | 1 Gbps | 国际网络 |
+
 
 测试记录评级 E4（尚可），IPv4 去回程为电信 163/163、移动 CMI/CMI、联通 4837/4837。2025 年 4 月的历史测试认为 CPU 性能不错，磁盘 I/O 一般，IP 并非德国原生。
 
