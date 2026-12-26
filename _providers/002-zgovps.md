@@ -1,6 +1,9 @@
 ---
 name: "ZgoCloud（ZgoVPS）"
 provider_id: "zgovps"
+layout: provider
+published: true
+slug: zgovps
 permalink: /idc/zgovps.html
 description: "ZgoCloud（ZgoVPS）海外 VPS 与 VDS 产品档案，整理美国洛杉矶、香港、东京、大阪、德国法兰克福及 Falkenstein 等节点，涵盖 AMD EPYC、Ryzen 9、Intel Xeon、CN2 GIA、AS9929、CMIN2、IIJ 与国际网络产品。"
 regions: ["美国", "香港", "日本", "德国"]
