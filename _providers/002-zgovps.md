@@ -41,7 +41,6 @@ tests:
   - "Los Angeles AMD VDS Specials Standard，2024-06-08"
   - "Los Angeles AMD Performance VPS Specials Starter，2025-11-05"
 ---
-
 ZgoCloud（也常以 ZgoVPS 的名称被用户搜索）主要提供海外 KVM VPS 与 VDS，产品覆盖亚洲、北美和欧洲。与只销售单一线路的 VPS 商家不同，它把产品按机房、硬件平台和网络用途拆成多个系列：洛杉矶有中国优化、双 ISP IP、Intel 性能型、Ryzen 9 性能型、国际网络和 VDS；香港、东京、大阪则提供不同硬件与网络定位的节点；德国还包括法兰克福和 Falkenstein 等欧洲产品。
 
 从品牌当前公开的产品目录看，主要销售地区包括香港、东京、大阪、洛杉矶和德国法兰克福；客户端产品目录还列出 Falkenstein Intel VPS。DigVPS 历史档案另有 Berlin AMD VPS 等测试记录。地区、产品名称和上架状态会随时间调整，因此本文将当前品牌产品说明与历史测评记录分开整理，避免把旧产品当成仍在售的型号。
@@ -62,14 +61,14 @@ ZgoCloud 官方资料目前强调第四代 AMD EPYC 与 Intel Xeon Scalable 平�
 
 HongKong AMD VPS 是 ZgoCloud 较早推出的香港产品，历史套餐使用 AMD EPYC 7002 系列处理器、NVMe SSD 和 BGP 网络，产品说明将其定位为面向中国访问的优化 VPS。香港套餐的端口规格为 100 Mbps，月流量从 500 GB 到 2 TB，采用上传与下载合计计量。它的配置与带宽定位偏向轻量网站、远程管理和小型应用，不适合仅凭“香港机房”就预期获得高带宽下载体验。
 
-| 型号 | 价格 | CPU | 内存 | NVMe | 月流量（双向） | 带宽 |
-|---|---:|---:|---:|---:|---:|---:|
-| Specials - Starter | $52/年 | 1核 | 1 GB | 10 GB | 500 GB | 100 Mbps |
-| Starter | $18/季 | 1核 | 1 GB | 10 GB | 500 GB | 100 Mbps |
-| Specials - Standard | $96/年 | 2核 | 2 GB | 20 GB | 1 TB | 100 Mbps |
-| Standard | $32/季 | 2核 | 2 GB | 20 GB | 1 TB | 100 Mbps |
-| Pro | $45/季 | 3核 | 3 GB | 30 GB | 1.5 TB | 100 Mbps |
-| Premium | $58/季 | 4核 | 4 GB | 50 GB | 2 TB | 100 Mbps |
+| 型号 | CPU | 内存 | NVMe | 月流量（双向） | 带宽 |
+| --- | --- | --- | --- | --- | --- |
+| Specials - Starter | 1核 | 1 GB | 10 GB | 500 GB | 100 Mbps |
+| Starter | 1核 | 1 GB | 10 GB | 500 GB | 100 Mbps |
+| Specials - Standard | 2核 | 2 GB | 20 GB | 1 TB | 100 Mbps |
+| Standard | 2核 | 2 GB | 20 GB | 1 TB | 100 Mbps |
+| Pro | 3核 | 3 GB | 30 GB | 1.5 TB | 100 Mbps |
+| Premium | 4核 | 4 GB | 50 GB | 2 TB | 100 Mbps |
 
 历史参测型号为 Specials - Starter，评级 E4（尚可）。2025 年 8 月测试记录显示 IPv4 去回程为电信 CN2/163、移动 CMI/CMI、联通 4837/4837。电信去程走 CN2，而移动与联通主要走各自普通骨干路径。该测试说明香港节点的线路并非三网完全相同，判断访问质量时应分别测试电信、移动和联通。
 
@@ -79,18 +78,18 @@ HongKong AMD VPS 是 ZgoCloud 较早推出的香港产品，历史套餐使用 A
 
 品牌当前客户端产品目录列有 DE Frankfurt AMD VPS，产品说明为 AMD EPYC 7002、NVMe SSD 和 9929 Advanced Network Routing，定位为中国方向优化网络。套餐规格以 1 至 4 核为主，月流量采用双向计量。Starter 与 Standard 适合轻量业务，Pro、Premium 提供更多内存和磁盘空间。
 
-| 型号 | 价格 | CPU | 内存 | NVMe | 月流量（双向） | 带宽 |
-|---|---:|---:|---:|---:|---:|---:|
-| Starter | $18/季 | 1核 | 1 GB | 10 GB | 1 TB | 200 Mbps |
-| Standard | $32/季 | 2核 | 2 GB | 20 GB | 2 TB | 200 Mbps |
-| Pro | $45/季 | 3核 | 4 GB | 50 GB | 2 TB | 300 Mbps |
-| Premium | $58/季 | 4核 | 6 GB | 80 GB | 2 TB | 300 Mbps |
+| 型号 | CPU | 内存 | NVMe | 月流量（双向） | 带宽 |
+| --- | --- | --- | --- | --- | --- |
+| Starter | 1核 | 1 GB | 10 GB | 1 TB | 200 Mbps |
+| Standard | 2核 | 2 GB | 20 GB | 2 TB | 200 Mbps |
+| Pro | 3核 | 4 GB | 50 GB | 2 TB | 300 Mbps |
+| Premium | 4核 | 6 GB | 80 GB | 2 TB | 300 Mbps |
 
-客户端资料还列出年付 Specials 套餐，但促销款的上架和库存会变化，不应把历史年付价视为长期固定价格。历史测评中 Berlin AMD VPS 的 Starter 曾获得 E4+ 评级，IPv4 去回程为电信 163/9929、移动 CMI/9929、联通 9929/9929。该结果对应 Berlin 历史测试节点，不能直接替代当前 Frankfurt 产品的实时路由数据。
+历史测评中 Berlin AMD VPS 的 Starter 曾获得 E4+ 评级，IPv4 去回程为电信 163/9929、移动 CMI/9929、联通 9929/9929。该结果对应 Berlin 历史测试节点，不能直接替代当前 Frankfurt 产品的实时路由数据。
 
 ### Berlin AMD VPS：历史测试档案 {#berlin}
 
-DE Berlin AMD VPS 在历史测评中采用 AMD EPYC 7002、NVMe SSD 和 9929 路由优化。测试型号 Specials - Starter，历史评级 E4+（尚可），IPv4 去回程为电信 163/9929、移动 CMI/9929、联通 9929/9929。2026 年 7 月的记录认为其线路对联通用户较为合适，价格与配置有一定竞争力。
+DE Berlin AMD VPS 在历史测评中采用 AMD EPYC 7002、NVMe SSD 和 9929 路由优化。测试型号 Specials - Starter，历史评级 E4+（尚可），IPv4 去回程为电信 163/9929、移动 CMI/9929、联通 9929/9929。
 
 需要注意，品牌当前公开产品目录显示的是 Frankfurt AMD VPS，而不是 Berlin AMD VPS。这里保留 Berlin 资料是为了让旧测试结果有对应的历史档案，不代表 Berlin 节点当前仍可下单。选择德国服务器时，应先确认实际城市和机房，再对照具体套餐路由。
 
@@ -98,7 +97,7 @@ DE Berlin AMD VPS 在历史测评中采用 AMD EPYC 7002、NVMe SSD 和 9929 路
 
 Falkenstein Intel VPS 的产品介绍列出 Intel Xeon Gold 5412U、NVMe SSD 和国际网络，定位与 Frankfurt 中国优化系列不同。客户端目录明确提示该产品采用 International network，不针对中国大陆优化；如果主要访客在中国大陆，不应仅凭德国节点或 Intel CPU 选择它。
 
-历史资料中的 Starter 规格为 1 核、1 GB 内存、20 GB NVMe、2 TB 双向流量和 1 Gbps 端口，季度价格记录为 6 美元；Standard 为 2 核、2 GB 内存、40 GB NVMe、4 TB 双向流量，季度价格记录为 10 美元。另有 Black Friday 历史促销档位。测试记录评级 E4（尚可），IPv4 去回程为电信 163/163、移动 CMI/CMI、联通 4837/4837。2025 年 4 月的历史测试认为 CPU 性能不错，磁盘 I/O 一般，IP 并非德国原生。当前价格、库存和促销条件应重新核对。
+测试记录评级 E4（尚可），IPv4 去回程为电信 163/163、移动 CMI/CMI、联通 4837/4837。2025 年 4 月的历史测试认为 CPU 性能不错，磁盘 I/O 一般，IP 并非德国原生。
 
 ## 日本 VPS：东京 Intel 与大阪 AMD {#japan}
 
@@ -106,24 +105,24 @@ Falkenstein Intel VPS 的产品介绍列出 Intel Xeon Gold 5412U、NVMe SSD 和
 
 Tokyo Intel VPS 采用 Intel Xeon Gold 6248、NVMe SSD 和 BGP 网络，品牌产品说明定位为中国优化。历史套餐带宽为 100 Mbps，月流量从 500 GB 到 2 TB。与大阪高性能 AMD 产品相比，东京 Intel 更偏向基础配置和传统 VPS 使用场景。
 
-| 型号 | 价格 | CPU | 内存 | NVMe | 月流量（双向） | 带宽 |
-|---|---:|---:|---:|---:|---:|---:|
-| Starter | $16/季 | 1核 | 1 GB | 10 GB | 500 GB | 100 Mbps |
-| Standard | $30/季 | 2核 | 2 GB | 20 GB | 1 TB | 100 Mbps |
-| Pro | $45/季 | 3核 | 3 GB | 30 GB | 1.5 TB | 100 Mbps |
-| Premium | $58/季 | 4核 | 4 GB | 50 GB | 2 TB | 100 Mbps |
+| 型号 | CPU | 内存 | NVMe | 月流量（双向） | 带宽 |
+| --- | --- | --- | --- | --- | --- |
+| Starter | 1核 | 1 GB | 10 GB | 500 GB | 100 Mbps |
+| Standard | 2核 | 2 GB | 20 GB | 1 TB | 100 Mbps |
+| Pro | 3核 | 3 GB | 30 GB | 1.5 TB | 100 Mbps |
+| Premium | 4核 | 4 GB | 50 GB | 2 TB | 100 Mbps |
 
-历史参测型号 Specials - Starter，评级 E4+（尚可）。IPv4 去回程记录为电信 163/163、移动 CMI/CMI、联通 4837/10099。2026 年 2 月更新认为线路稳定性相对稳健，按当时价格具有一定性价比。东京产品的历史路由并非三网使用相同上游，建议按本地运营商测试实际体验。
+历史参测型号 Specials - Starter，评级 E4+（尚可）。IPv4 去回程记录为电信 163/163、移动 CMI/CMI、联通 4837/10099。东京产品的历史路由并非三网使用相同上游，建议按本地运营商测试实际体验。
 
 ### Osaka AMD Performance VPS：EPYC 9354P {#osaka-epyc}
 
 Osaka AMD Performance VPS 使用 AMD EPYC 9354P，产品资料列出 DDR5 ECC、PCIe 4.0 NVMe 和 IIJ 网络。官方产品说明特别注明 IIJ 网络不等于中国大陆优化线路，因此不宜把它当作 CN2 GIA 或三网精品回程产品。其硬件规格较新，适合关注 CPU、内存和 NVMe 性能，同时目标用户位于日本或国际网络的业务。
 
-| 型号 | 价格 | CPU | 内存 | NVMe | 月流量 | 带宽 |
-|---|---:|---:|---:|---:|---:|---:|
-| Starter | $12/季 | 1核 | 1 GB DDR5 ECC | 20 GB | 1 TB | 400 Mbps |
-| Standard | $17/季 | 2核 | 2 GB DDR5 ECC | 40 GB | 1 TB | 800 Mbps |
-| Pro | $24/季 | 3核 | 4 GB DDR5 ECC | 80 GB | 1 TB | 800 Mbps |
+| 型号 | CPU | 内存 | NVMe | 月流量 | 带宽 |
+| --- | --- | --- | --- | --- | --- |
+| Starter | 1核 | 1 GB DDR5 ECC | 20 GB | 1 TB | 400 Mbps |
+| Standard | 2核 | 2 GB DDR5 ECC | 40 GB | 1 TB | 800 Mbps |
+| Pro | 3核 | 4 GB DDR5 ECC | 80 GB | 1 TB | 800 Mbps |
 
 历史测试型号 Specials - Standard，评级 E4（尚可），IPv4 去回程为电信 IIJ/IIJ、移动 CMI/IIJ、联通 IIJ/IIJ。较早测试记录提到晚高峰出现过丢包，移动单线程速度表现较好，但联通上行曾有明显限速现象。旧测试时间较早，不能作为当前服务质量保证；日本节点应重点观察晚高峰延迟和持续吞吐。
 
@@ -131,12 +130,12 @@ Osaka AMD Performance VPS 使用 AMD EPYC 9354P，产品资料列出 DDR5 ECC、
 
 大阪 Ryzen9 系列采用 AMD Ryzen 9 7950X，搭配 NVMe 存储和 IIJ 网络。与 EPYC 9354P 产品相比，这款更强调高频桌面级处理器的单核性能，适合编译、轻量数据库、应用服务和对 CPU 响应速度敏感的任务。官方当前目录将其列为 IIJ 国际网络产品，并明确不针对中国大陆优化。
 
-| 型号 | 价格 | CPU | 内存 | NVMe | 月流量 | 带宽 |
-|---|---:|---:|---:|---:|---:|---:|
-| Specials - Lite | $28/年 | 1核 | 512 MB | 15 GB | 700 GB | 400 Mbps |
-| Specials - Starter | $38/年 | 1核 | 1 GB | 20 GB | 1 TB | 800 Mbps |
-| Starter | $16/季 | 1核 | 1 GB | 20 GB | 1 TB | 800 Mbps |
-| Standard | $28/季 | 2核 | 2 GB | 40 GB | 2 TB | 800 Mbps |
+| 型号 | CPU | 内存 | NVMe | 月流量 | 带宽 |
+| --- | --- | --- | --- | --- | --- |
+| Specials - Lite | 1核 | 512 MB | 15 GB | 700 GB | 400 Mbps |
+| Specials - Starter | 1核 | 1 GB | 20 GB | 1 TB | 800 Mbps |
+| Starter | 1核 | 1 GB | 20 GB | 1 TB | 800 Mbps |
+| Standard | 2核 | 2 GB | 40 GB | 2 TB | 800 Mbps |
 
 参测型号 Specials - Starter，历史评级 E4（尚可）。IPv4 去回程为电信 IIJ/IIJ、移动 CMI/IIJ、联通 IIJ/IIJ。2026 年 9 月更新认为 CPU 与磁盘性能依旧较强，整体状态平稳，但日本非精品线路面向中国大陆的优化效果有限。若目标用户主要在中国大陆，需要把晚高峰延迟、丢包和实时速率作为重点判断指标。
 
@@ -146,14 +145,14 @@ Osaka AMD Performance VPS 使用 AMD EPYC 9354P，产品资料列出 DDR5 ECC、
 
 该系列采用 AMD EPYC 7002、NVMe SSD，产品定位为 China Premium Optimised，网络组合包含电信 CN2 GIA、联通 9929 和移动 CMIN2。历史资料中套餐端口为 200 Mbps，入门型号为 1 核、1 GB 内存、10 GB NVMe、500 GB 双向流量。其卖点是三网分别采用精品网络方向，而不是单一运营商优化。
 
-| 型号 | 价格 | CPU | 内存 | NVMe | 月流量（双向） | 带宽 |
-|---|---:|---:|---:|---:|---:|---:|
-| Specials - Starter | $52/年 | 1核 | 1 GB | 10 GB | 500 GB | 200 Mbps |
-| Starter | $18/季 | 1核 | 1 GB | 10 GB | 500 GB | 200 Mbps |
-| Specials - Standard | $96/年 | 2核 | 2 GB | 20 GB | 1 TB | 200 Mbps |
-| Standard | $32/季 | 2核 | 2 GB | 20 GB | 1 TB | 200 Mbps |
-| Pro | $45/季 | 3核 | 3 GB | 30 GB | 1.5 TB | 200 Mbps |
-| Premium | $58/季 | 4核 | 4 GB | 50 GB | 2 TB | 200 Mbps |
+| 型号 | CPU | 内存 | NVMe | 月流量（双向） | 带宽 |
+| --- | --- | --- | --- | --- | --- |
+| Specials - Starter | 1核 | 1 GB | 10 GB | 500 GB | 200 Mbps |
+| Starter | 1核 | 1 GB | 10 GB | 500 GB | 200 Mbps |
+| Specials - Standard | 2核 | 2 GB | 20 GB | 1 TB | 200 Mbps |
+| Standard | 2核 | 2 GB | 20 GB | 1 TB | 200 Mbps |
+| Pro | 3核 | 3 GB | 30 GB | 1.5 TB | 200 Mbps |
+| Premium | 4核 | 4 GB | 50 GB | 2 TB | 200 Mbps |
 
 参测型号 Specials - Standard，历史评级 E3-（良好）。2026 年 3 月测试记录的 IPv4 去回程为电信 CN2/CN2、移动 CMIN2/CMIN2、联通 9929/9929。记录认为性能不错，三网各自有精品网络路径，但带宽端口相对保守。对于持续上传或大流量下载业务，200 Mbps 的端口规格需要纳入考虑。
 
@@ -161,14 +160,14 @@ Osaka AMD Performance VPS 使用 AMD EPYC 9354P，产品资料列出 DDR5 ECC、
 
 ISP VPS 是一个需要特别理解产品边界的系列。品牌说明中明确指出，双 ISP IP 属于数据中心托管地址，并非住宅宽带 IP；部分 IP 数据库可能将地址识别为双 ISP，也可能因用户使用情况出现定位到中国大陆的情况。品牌同时说明，从洛杉矶到中国方向使用 9929、CMIN2 等优质线路，但从中国到洛杉矶的反向路径并不做同样优化，以维持 ISP 属性。因此它不是典型的三网双向优化 VPS。
 
-| 型号 | 价格 | CPU | 内存 | NVMe | 月流量（双向） | 带宽 |
-|---|---:|---:|---:|---:|---:|---:|
-| Specials - Starter | $58/年 | 1核 | 1 GB | 10 GB | 500 GB | 100 Mbps |
-| Starter | $20/季 | 1核 | 1 GB | 10 GB | 500 GB | 100 Mbps |
-| Specials - Standard | $108/年 | 2核 | 2 GB | 20 GB | 1 TB | 100 Mbps |
-| Standard | $38/季 | 2核 | 2 GB | 20 GB | 1 TB | 100 Mbps |
-| Pro | $56/季 | 3核 | 3 GB | 30 GB | 1.5 TB | 200 Mbps |
-| Premium | $72/季 | 4核 | 4 GB | 50 GB | 2 TB | 200 Mbps |
+| 型号 | CPU | 内存 | NVMe | 月流量（双向） | 带宽 |
+| --- | --- | --- | --- | --- | --- |
+| Specials - Starter | 1核 | 1 GB | 10 GB | 500 GB | 100 Mbps |
+| Starter | 1核 | 1 GB | 10 GB | 500 GB | 100 Mbps |
+| Specials - Standard | 2核 | 2 GB | 20 GB | 1 TB | 100 Mbps |
+| Standard | 2核 | 2 GB | 20 GB | 1 TB | 100 Mbps |
+| Pro | 3核 | 3 GB | 30 GB | 1.5 TB | 200 Mbps |
+| Premium | 4核 | 4 GB | 50 GB | 2 TB | 200 Mbps |
 
 参测型号 Specials - Starter，历史评级 E4+（尚可）。IPv4 去回程为电信 163/9929、移动 CMI/CMIN2、联通 4837/9929。2026 年 5 月的记录认为 IP 质量表现较好，硬件性能尚可。购买前需要确认自己的用途是否真的需要双 ISP 属性，并接受去程和回程线路不对称、IP 数据库识别不一致以及相关退款限制。
 
@@ -176,16 +175,16 @@ ISP VPS 是一个需要特别理解产品边界的系列。品牌说明中明确
 
 该系列采用 AMD EPYC 7003 或 Intel Xeon Gold 平台，产品说明为 NVMe SSD、9929 与 CMIN2 中国优化网络。它的配置跨度比 AMD Optimised VPS 更大，套餐内存从 1 GB 到 8 GB，带宽从 200 Mbps 到 500 Mbps，适合对内存和计算资源有不同需求的建站、应用和开发环境。
 
-| 型号 | 价格 | CPU | 内存 | NVMe | 月流量（双向） | 带宽 |
-|---|---:|---:|---:|---:|---:|---:|
-| Specials - Lite | $25/年 | 1核 | 1 GB | 20 GB | 600 GB | 200 Mbps |
-| Specials - Starter | $36/年 | 1核 | 2 GB | 30 GB | 1 TB | 300 Mbps |
-| Specials - Standard | $66/年 | 2核 | 3 GB | 50 GB | 2 TB | 300 Mbps |
-| Starter | $18/季 | 1核 | 2 GB | 30 GB | 1 TB | 300 Mbps |
-| Standard | $32/季 | 2核 | 3 GB | 50 GB | 2 TB | 300 Mbps |
-| Pro | $45/季 | 3核 | 4 GB | 80 GB | 2 TB | 300 Mbps |
-| Premium | $58/季 | 4核 | 6 GB | 100 GB | 2 TB | 300 Mbps |
-| Ultra | $78/季 | 6核 | 8 GB | 120 GB | 2 TB | 500 Mbps |
+| 型号 | CPU | 内存 | NVMe | 月流量（双向） | 带宽 |
+| --- | --- | --- | --- | --- | --- |
+| Specials - Lite | 1核 | 1 GB | 20 GB | 600 GB | 200 Mbps |
+| Specials - Starter | 1核 | 2 GB | 30 GB | 1 TB | 300 Mbps |
+| Specials - Standard | 2核 | 3 GB | 50 GB | 2 TB | 300 Mbps |
+| Starter | 1核 | 2 GB | 30 GB | 1 TB | 300 Mbps |
+| Standard | 2核 | 3 GB | 50 GB | 2 TB | 300 Mbps |
+| Pro | 3核 | 4 GB | 80 GB | 2 TB | 300 Mbps |
+| Premium | 4核 | 6 GB | 100 GB | 2 TB | 300 Mbps |
+| Ultra | 6核 | 8 GB | 120 GB | 2 TB | 500 Mbps |
 
 历史测试型号 Specials - Starter，评级 E4（尚可），IPv4 去回程为电信 CN2/9929、移动 CMI/CMIN2、联通 4837/9929。记录显示 IP 解锁能力较好，电信单线程下载表现不错，但三网去程曾以普通骨干线路为主，高峰期体验和上行速度可能受到影响。
 
@@ -193,15 +192,15 @@ ISP VPS 是一个需要特别理解产品边界的系列。品牌说明中明确
 
 Intel Performance VPS 采用 Intel Xeon Platinum 8452Y，定位为高性能 Intel 计算节点，网络说明为 9929 与 CMIN2。与 AMD EPYC 7003 系列相比，该产品更适合对 Intel 平台有明确要求、希望使用较高单核或多核性能的用户。
 
-| 型号 | 价格 | CPU | 内存 | NVMe | 月流量（双向） | 带宽 |
-|---|---:|---:|---:|---:|---:|---:|
-| Specials - Lite | $30/年 | 1核 | 768 MB | 15 GB | 600 GB | 200 Mbps |
-| Specials - Starter | $42/年 | 1核 | 1 GB | 20 GB | 1 TB | 300 Mbps |
-| Starter | $16/季 | 1核 | 1 GB | 20 GB | 1 TB | 300 Mbps |
-| Standard | $24/季 | 2核 | 2 GB | 40 GB | 2 TB | 300 Mbps |
-| Pro | $32/季 | 3核 | 4 GB | 80 GB | 2 TB | 300 Mbps |
-| Premium | $40/季 | 4核 | 6 GB | 100 GB | 2 TB | 300 Mbps |
-| Ultra | $48/季 | 6核 | 8 GB | 120 GB | 2 TB | 500 Mbps |
+| 型号 | CPU | 内存 | NVMe | 月流量（双向） | 带宽 |
+| --- | --- | --- | --- | --- | --- |
+| Specials - Lite | 1核 | 768 MB | 15 GB | 600 GB | 200 Mbps |
+| Specials - Starter | 1核 | 1 GB | 20 GB | 1 TB | 300 Mbps |
+| Starter | 1核 | 1 GB | 20 GB | 1 TB | 300 Mbps |
+| Standard | 2核 | 2 GB | 40 GB | 2 TB | 300 Mbps |
+| Pro | 3核 | 4 GB | 80 GB | 2 TB | 300 Mbps |
+| Premium | 4核 | 6 GB | 100 GB | 2 TB | 300 Mbps |
+| Ultra | 6核 | 8 GB | 120 GB | 2 TB | 500 Mbps |
 
 参测型号 Specials - Starter，历史评级 E4（尚可）。2025 年 11 月更新记录显示移动回程恢复 CMIN2，联通回程调整为双程 9929；此前测试也曾发现去程路由出现变化，产品标注与实际路径不一定始终一致。对于网络敏感业务，不能只看产品系列名称，需要以实时路由为准。
 
@@ -209,30 +208,30 @@ Intel Performance VPS 采用 Intel Xeon Platinum 8452Y，定位为高性能 Inte
 
 Ryzen9 Performance VPS 使用 AMD Ryzen 9 7950X，搭配 NVMe 存储和 9929、CMIN2 网络。该系列面向希望使用高频 CPU 的应用，适合编译、轻量数据库、游戏服务端和对单核性能有要求的工作负载。
 
-| 型号 | 价格 | CPU | 内存 | NVMe | 月流量（双向） | 带宽 |
-|---|---:|---:|---:|---:|---:|---:|
-| Specials - Lite | $38.90/年 | 1核 | 512 MB | 15 GB | 500 GB | 200 Mbps |
-| Specials - Starter | $58.90/年 | 1核 | 1 GB | 25 GB | 1 TB | 500 Mbps |
-| Starter | $18/季 | 1核 | 1 GB | 25 GB | 1 TB | 500 Mbps |
-| Specials - Standard | $98.90/年 | 2核 | 2 GB | 40 GB | 2 TB | 500 Mbps |
-| Standard | $28/季 | 2核 | 2 GB | 40 GB | 1 TB | 500 Mbps |
+| 型号 | CPU | 内存 | NVMe | 月流量（双向） | 带宽 |
+| --- | --- | --- | --- | --- | --- |
+| Specials - Lite | 1核 | 512 MB | 15 GB | 500 GB | 200 Mbps |
+| Specials - Starter | 1核 | 1 GB | 25 GB | 1 TB | 500 Mbps |
+| Starter | 1核 | 1 GB | 25 GB | 1 TB | 500 Mbps |
+| Specials - Standard | 2核 | 2 GB | 40 GB | 2 TB | 500 Mbps |
+| Standard | 2核 | 2 GB | 40 GB | 1 TB | 500 Mbps |
 
 参测型号 Specials - Lite，历史评级 E4（尚可）。2026 年 1 月更新记录显示电信回程从 CN2 调整为 9929；更早测试中曾出现网络波动、延迟上升和短时断流反馈。历史记录还提到优化套餐补货并不稳定。对持续在线的生产环境，建议先确认实际库存、当前路由和晚高峰表现。
 
 ### Los Angeles Global VPS：国际网络 {#la-global}
 
-Global VPS 采用 AMD EPYC 7002 系列与 NVMe SSD，定位为国际网络，不以中国大陆优化为卖点。历史促销型号从 Lite、Basic、Starter、Standard 到 Pro，月流量最高记录达到 8 TB，端口为 1 Gbps。它更适合国际访客、开发测试和普通海外网站，不应与 CN2 GIA 或 9929/CMIN2 优化产品直接比较。
+Global VPS 采用 AMD EPYC 7002 系列与 NVMe SSD，定位为国际网络，不以中国大陆优化为卖点。它更适合国际访客、开发测试和普通海外网站，不应与 CN2 GIA 或 9929/CMIN2 优化产品直接比较。
 
-| 型号 | 价格 | CPU | 内存 | NVMe | 月流量（双向） | 带宽 |
-|---|---:|---:|---:|---:|---:|---:|
-| Specials - Lite | $9.90/年 | 1核 | 512 MB | 15 GB | 1 TB | 1 Gbps |
-| Specials - Basic | $12.90/年 | 1核 | 768 MB | 18 GB | 1.5 TB | 1 Gbps |
-| Specials - Starter | $15/年 | 1核 | 1 GB | 20 GB | 2 TB | 1 Gbps |
-| Specials - Standard | $25/年 | 2核 | 2 GB | 40 GB | 4 TB | 1 Gbps |
-| Starter | $8/季 | 1核 | 1 GB | 20 GB | 2 TB | 1 Gbps |
-| Standard | $12/季 | 2核 | 2 GB | 40 GB | 4 TB | 1 Gbps |
-| Pro | $20/季 | 3核 | 4 GB | 60 GB | 6 TB | 1 Gbps |
-| Premium | $28/季 | 4核 | 6 GB | 80 GB | 8 TB | 1 Gbps |
+| 型号 | CPU | 内存 | NVMe | 月流量（双向） | 带宽 |
+| --- | --- | --- | --- | --- | --- |
+| Specials - Lite | 1核 | 512 MB | 15 GB | 1 TB | 1 Gbps |
+| Specials - Basic | 1核 | 768 MB | 18 GB | 1.5 TB | 1 Gbps |
+| Specials - Starter | 1核 | 1 GB | 20 GB | 2 TB | 1 Gbps |
+| Specials - Standard | 2核 | 2 GB | 40 GB | 4 TB | 1 Gbps |
+| Starter | 1核 | 1 GB | 20 GB | 2 TB | 1 Gbps |
+| Standard | 2核 | 2 GB | 40 GB | 4 TB | 1 Gbps |
+| Pro | 3核 | 4 GB | 60 GB | 6 TB | 1 Gbps |
+| Premium | 4核 | 6 GB | 80 GB | 8 TB | 1 Gbps |
 
 历史参测型号 Specials - Standard，评级 E4（尚可），IPv4 去回程为电信 163/163、移动 CMI/CMI、联通 4837/4837。历史 IP 解锁结果曾有变化，说明流媒体和地区识别不能长期依赖单次测试。若业务需要特定国家的 IP 归属或平台解锁，应在部署前自行核对 IP 数据库和目标服务的识别结果。
 
@@ -240,16 +239,16 @@ Global VPS 采用 AMD EPYC 7002 系列与 NVMe SSD，定位为国际网络，不
 
 AMD VDS 使用 AMD EPYC 7003 系列、NVMe SSD 和国际网络，产品说明强调 Fair Use，并支持安装 Windows。与普通 VPS 相比，VDS 更适合需要较多 CPU、内存和磁盘资源的应用，但“独立资源”仍需结合实际宿主机策略和资源分配说明理解，不代表所有硬件完全独占。
 
-| 型号 | 价格 | CPU | 内存 | NVMe | 月流量（双向） | 带宽 |
-|---|---:|---:|---:|---:|---:|---:|
-| Specials - Starter | $66/年 | 2核 | 4 GB | 60 GB | 10 TB | 1 Gbps |
-| Specials - Standard | $96/年 | 4核 | 8 GB | 150 GB | 20 TB | 1 Gbps |
-| Starter | $24/季 | 2核 | 4 GB | 60 GB | 10 TB | 1 Gbps |
-| Standard | $32/季 | 4核 | 8 GB | 150 GB | 20 TB | 1 Gbps |
-| Specials - Pro | $166/年 | 8核 | 16 GB | 250 GB | 20 TB | 2 Gbps |
-| Pro | $52/季 | 8核 | 16 GB | 250 GB | 20 TB | 2 Gbps |
-| Specials - Premium | $258/年 | 12核 | 24 GB | 500 GB | 20 TB | 2 Gbps |
-| Premium | $76/季 | 12核 | 24 GB | 500 GB | 20 TB | 2 Gbps |
+| 型号 | CPU | 内存 | NVMe | 月流量（双向） | 带宽 |
+| --- | --- | --- | --- | --- | --- |
+| Specials - Starter | 2核 | 4 GB | 60 GB | 10 TB | 1 Gbps |
+| Specials - Standard | 4核 | 8 GB | 150 GB | 20 TB | 1 Gbps |
+| Starter | 2核 | 4 GB | 60 GB | 10 TB | 1 Gbps |
+| Standard | 4核 | 8 GB | 150 GB | 20 TB | 1 Gbps |
+| Specials - Pro | 8核 | 16 GB | 250 GB | 20 TB | 2 Gbps |
+| Pro | 8核 | 16 GB | 250 GB | 20 TB | 2 Gbps |
+| Specials - Premium | 12核 | 24 GB | 500 GB | 20 TB | 2 Gbps |
+| Premium | 12核 | 24 GB | 500 GB | 20 TB | 2 Gbps |
 
 历史参测型号 Specials - Standard，评级 E5（一般），IPv4 和 IPv6 去回程均记录为电信 163/163、移动 CMI/CMI、联通 4837/4837。历史评测指出该系列适合需要较长时间运行、资源需求更高的应用，但实际性能仍会受到宿主机邻居负载、Fair Use 规则和磁盘 I/O 的影响。
 
@@ -257,15 +256,15 @@ AMD VDS 使用 AMD EPYC 7003 系列、NVMe SSD 和国际网络，产品说明强
 
 AMD Performance VPS 采用 EPYC 7003 系列，网络定位为中国优化，产品资料强调 CMIN2。与 Los Angeles AMD Optimised VPS 相比，该系列硬件平台更新，套餐带宽可到 1 Gbps，但历史测试路由曾出现电信与联通回程调整。该系列适合关注 AMD EPYC 7003、资源规格和移动网络体验的用户。
 
-| 型号 | 价格 | CPU | 内存 | NVMe | 月流量（双向） | 带宽 |
-|---|---:|---:|---:|---:|---:|---:|
-| Specials - Lite | $35/年 | 1核 | 1 GB | 20 GB | 600 GB | 500 Mbps |
-| Specials - Starter | $52/年 | 1核 | 2 GB | 30 GB | 1 TB | 1 Gbps |
-| Starter | $22/季 | 1核 | 2 GB | 30 GB | 1 TB | 1 Gbps |
-| Standard | $32/季 | 2核 | 3 GB | 50 GB | 2 TB | 1 Gbps |
-| Pro | $38/季 | 3核 | 4 GB | 80 GB | 2 TB | 1 Gbps |
-| Premium | $46/季 | 4核 | 6 GB | 100 GB | 2 TB | 1 Gbps |
-| Ultra | $54/季 | 6核 | 8 GB | 120 GB | 2 TB | 1 Gbps |
+| 型号 | CPU | 内存 | NVMe | 月流量（双向） | 带宽 |
+| --- | --- | --- | --- | --- | --- |
+| Specials - Lite | 1核 | 1 GB | 20 GB | 600 GB | 500 Mbps |
+| Specials - Starter | 1核 | 2 GB | 30 GB | 1 TB | 1 Gbps |
+| Starter | 1核 | 2 GB | 30 GB | 1 TB | 1 Gbps |
+| Standard | 2核 | 3 GB | 50 GB | 2 TB | 1 Gbps |
+| Pro | 3核 | 4 GB | 80 GB | 2 TB | 1 Gbps |
+| Premium | 4核 | 6 GB | 100 GB | 2 TB | 1 Gbps |
+| Ultra | 6核 | 8 GB | 120 GB | 2 TB | 1 Gbps |
 
 参测型号 Specials - Starter，历史评级 E4+（尚可）。IPv4 去回程为电信 CN2/9929、移动 CMIN2/CMIN2、联通 9929/9929；IPv6 记录为电信 163/163、移动 CMIN2/CMI、联通 163/4837。2025 年 11 月的更新记录显示电信和联通 IPv4 回程调整为 9929，IPv6 回程也发生变化。旧数据反映的是当时的线路状态，部署前需要重新检查。
 
@@ -318,10 +317,16 @@ NVMe SSD 也不代表所有套餐的随机 I/O、持续写入和磁盘延迟相�
 5. **看清流量口径。** 多数套餐按 In+Out 统计，上传、下载都会占用配额；VDS 还需关注 Fair Use。
 6. **确认端口限制。** 香港产品历史端口为 100 Mbps，洛杉矶优化系列常见 200 至 500 Mbps，其他系列可能达到 1 Gbps 或更高。
 7. **核对 CPU 与内存。** EPYC、Ryzen 9、Xeon 不同代际差异较大，轻量网站和高并发数据库的资源需求也不同。
-8. **确认促销库存。** Specials、Black Friday 等促销型号可能不定期补货，历史价格不代表当前可购买价格。
-9. **了解退款规则。** 部分国际网络、IIJ 和 ISP IP 产品明确注明相关网络定位或 IP 属性原因不支持退款，购买前应阅读适用条款。
-10. **先做业务测试。** 生产环境上线前，验证 SSH、重启、磁盘性能、网络稳定性、备份恢复和服务支持流程。
+
+1. **了解退款规则。** 部分国际网络、IIJ 和 ISP IP 产品明确注明相关网络定位或 IP 属性原因不支持退款，购买前应阅读适用条款。
+2. **先做业务测试。** 生产环境上线前，验证 SSH、重启、磁盘性能、网络稳定性、备份恢复和服务支持流程。
 
 ZgoCloud（ZgoVPS）的产品特点是系列划分细，既有面向中国大陆方向的 CN2 GIA、9929、CMIN2 产品，也有日本 IIJ、德国国际网络、双 ISP IP 和 VDS。它的选择空间比较大，但不同产品之间的网络定位差别也很明显。真正需要比较的是具体机房、CPU 型号、月流量、端口上限和 IP 属性，而不是简单地把所有产品都归为“高配优化 VPS”。
 
-本页把品牌当前公开目录中的产品说明与历史测试记录分开呈现。价格和库存可能变化；历史路由与评级只对应记录中的型号和测试日期，不代表当前所有实例的实时状态。资料整理日期：2026-12-26。
+本页把品牌当前公开目录中的产品说明与历史测试记录分开呈现。资料整理日期：2026-12-26。
+
+## ZgoCloud 产品系列与 IP 类型的判断重点 {#provider-assessment}
+
+ZgoCloud 的产品跨度较大，既有面向中国大陆方向的 CN2 GIA、AS9929、CMIN2，也有日本 IIJ、国际网络、双 ISP IP 和 VDS。CPU 平台同样存在 AMD EPYC、Ryzen 与 Intel Xeon 等差异。比较时应把网络定位、处理器代际、磁盘类型、流量口径和 IP 属性放在同一张核对清单中，不能把“优化 VPS”“双 ISP”或“高性能”当成统一规格。
+
+双 ISP 地址通常描述网络运营商或地址归属特征，不等于家庭宽带接入；原生 IP、广播 IP 和数据库中的地理定位也不是同一个概念。若业务依赖平台风控、地区识别或特定运营商入口，应先取得实际 IP 后交叉检测，并确认更换 IP 的规则。历史 Berlin 测试、已调整线路和当前产品目录要分开理解，不能把历史存在过的节点当作当前可用节点。
