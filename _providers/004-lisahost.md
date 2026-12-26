@@ -14,6 +14,7 @@ plans:
   - "美国 CERA CN2 GIA 高防 VPS"
   - "美国洛杉矶 Astound 静态住宅 IP VDS"
   - "美国北卡 Spectrum / Charter 静态住宅 IP VDS"
+  - "美国西雅图 Atlas Networks 静态住宅 IP VDS"
   - "美国纽约双 ISP 家宽 VPS"
   - "香港三网 CMI / CU2 / CN2 VPS"
   - "香港 HGC 双 ISP 静态住宅 IP VPS"
@@ -38,6 +39,7 @@ tests:
   - "美国 CERA CN2 高防进阶版，2025-07-10"
   - "美国 Astound 静态住宅 IP VDS，2026-07-02"
   - "美国北卡 Spectrum / Charter VDS，2026-11-13"
+  - "美国西雅图 Atlas Networks 静态住宅 IP VDS，2025-05-15"
   - "香港三网精品网络进阶版，2026-05-31"
   - "香港 HGC 双 ISP 精简版，2026-11-01"
   - "台湾原生 IP VPS 进阶版，2025-07-12"
@@ -58,7 +60,7 @@ LisaHost（丽萨主机）是一家以海外 VPS、VDS、原生 IP 和双 ISP �
 
 ## 产品目录与地区导航 {#product-directory}
 
-- **美国**：[洛杉矶 9929 精品网络](#us-9929)、[洛杉矶 4837 三网回程优化](#us-4837)、[9929 二期](#us-9929-phase2)、[芝加哥双 ISP](#us-chicago)、[CERA CN2 GIA 高防](#us-cera)、[CN2 GIA 试用 VPS（配置待核实）](#us-cn2-trial)、[Astound 静态住宅 VDS](#us-astound)、[北卡 Spectrum / Charter VDS](#us-spectrum)、[纽约双 ISP](#us-newyork)
+- **美国**：[洛杉矶 9929 精品网络](#us-9929)、[洛杉矶 4837 三网回程优化](#us-4837)、[9929 二期](#us-9929-phase2)、[芝加哥双 ISP](#us-chicago)、[CERA CN2 GIA 高防](#us-cera)、[CN2 GIA 试用 VPS（配置待核实）](#us-cn2-trial)、[西雅图 Atlas Networks 静态住宅 VDS](#us-seattle-atlas)、[Astound 静态住宅 VDS](#us-astound)、[北卡 Spectrum / Charter VDS](#us-spectrum)、[纽约双 ISP](#us-newyork)
 - **香港**：[三网 CMI / CU2 / CN2](#hk-triple)、[HGC 双 ISP](#hk-hgc)、[iCable 双 ISP](#hk-icable)
 - **台湾**：[台湾原生 IP VPS](#tw-native)、[HiNet 动态住宅 IP VDS](#tw-hinet)
 - **新加坡**：[新加坡原生 IP VPS](#sg-native)
@@ -175,6 +177,21 @@ CERA 系列主要面向需要美国 CN2 GIA 线路并关注 DDoS 防护的用户
 
 
 2026 年 11 月参测进阶版评级 E3-（良好），测试记录显示 ASN 为 Charter，IP 资源较少见，整体质量评价较好，但并非所有 IP 数据库都会将其明确标记为家宽。若业务对 ASN、IP 类型有明确要求，购买前需要核实具体分配地址，而不能只依据产品名称。
+
+## 美国西雅图 Atlas Networks 静态住宅 IP VDS {#us-seattle-atlas}
+
+该产品在参考资料中标注为美国华盛顿州西雅图 Atlas Networks 静态住宅 IP VDS，产品说明提到家庭宽带网络环境、IPv6 地址配置和 Windows 系统支持。它与洛杉矶 Astound、北卡 Spectrum / Charter 不是同一接入网络，不能将某一地区的 IP 属性或线路测试套用到其他地区。
+
+| 套餐档位 | CPU | 内存 | 磁盘 | 月流量（双向） | 带宽 |
+| --- | --- | --- | --- | --- | --- |
+| 入门版 | 1 核 | 1 GB | 10 GB | 1 TB | 100 Mbps |
+| 基础版 | 1 核 | 1 GB | 20 GB | 3 TB | 100 Mbps |
+| 进阶版 | 2 核 | 2 GB | 40 GB | 6 TB | 200 Mbps |
+| 不限流量 100 Mbps 版 | 2 核 | 2 GB | 40 GB | 不限 | 100 Mbps |
+| 不限流量 200 Mbps 版 | 4 核 | 4 GB | 80 GB | 不限 | 200 Mbps |
+| 豪华版 | 4 核 | 4 GB | 80 GB | 20 TB | 300 Mbps |
+
+历史参测型号为西雅图 Atlas Networks 静态住宅 IP VDS 入门版，资料日期为 2025-05-15，历史评级 E4+（尚可）。IPv4 去回程记录为电信 163/163、移动 CMI/CMI、联通 4837/4837。历史评级只对应当时测试型号，当前 IP 识别、接入属性和路由仍应在实际开通后复核。
 
 ## 美国纽约双 ISP 家宽 VPS {#us-newyork}
 
