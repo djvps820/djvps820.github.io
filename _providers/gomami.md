@@ -5,7 +5,6 @@ permalink: /idc/gomami.html
 description: "GoMami（狗妈）香港、日本、新加坡、美国洛杉矶及德国法兰克福 VPS 与物理服务器资料，整理 Pulse、Turin、Forge 等系列套餐配置、价格和历史线路测试。"
 regions: ["香港", "日本", "新加坡", "美国", "德国"]
 categories: ["VPS", "云服务器", "物理服务器", "优化线路", "CN2线路", "CMI线路", "9929线路"]
-official_url: ""
 updated: "2026-12-26"
 legacy_url: "/gomami-vps-cloud-server.html"
 plans:
