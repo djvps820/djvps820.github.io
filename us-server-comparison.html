@@ -19,6 +19,7 @@ sitemap: true
   <link rel="icon" type="image/x-icon" href="https://djvps820.github.io/favicon.png">
 {% include common/legacy-vendor-styles.html %}
 <link rel="stylesheet" href="/assets/css/site.css"><link rel="canonical" href="https://djvps820.github.io/us-server-comparison.html">
+<style>#us-server-breadcrumb li a::after{content:none;display:none}</style>
 </head>
 
 <body>
@@ -33,8 +34,8 @@ sitemap: true
       <div class="cate-header cl-white">
         <h1 class="cate-title">美国服务器哪家好？10家美国 VPS 线路与配置对比</h1>
         <div class="banner-content cl-white">
-          <ul class="breadcrumb mb-0">
-            <li><a href="https://djvps820.github.io">首页</a></li>
+          <ul class="breadcrumb mb-0" id="us-server-breadcrumb">
+            <li><a href="https://djvps820.github.io">首页</a><span aria-hidden="true" style="display:inline-block;margin:0 10px;font:normal 18px/1 Arial,sans-serif;color:inherit">›</span></li>
             <li>
               <a href="https://djvps820.github.io/uscloud.html" title="美国云服务器" alt="美国云服务器">美国云服务器</a>
             </li>
