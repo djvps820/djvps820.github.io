@@ -10,41 +10,6 @@ last_modified_at: "2026-12-27"
 plans: ["HKPro Nano","HKPro Mini","HKPro Starter","HKPro Growth","HKPro Scale","HKPro Max","HKS Mini","HKS Starter","HKS Growth","HKS Scale","HKS Max","HKS Max D100M","HKS Max D300M","HKLite Mini","HKLite Starter","HKLite Growth","HKLite Scale","HKLite Max","HKLite Max D100M","HKLite Max D300M","HKLite Max D500M","HKLite Max D1000M","USLite Nano","USLite Mini","USLite Starter","USLite Growth","USLite Scale","USLite Max","LAXPre Nano","LAXPre Mini","LAXPre Starter","LAXPre Growth","LAXPre Scale","LAXPre Max","LAXPre.DC2 Nano","LAXPre.DC2 Mini","LAXPre.DC2 Starter","LAXPre.DC2 Growth","LAXPre.DC2 Scale","LAXPre.DC2 Max","LAX ISP Nano","LAX ISP Mini","LAX ISP Starter","LAX ISP Max","LAX ISP Max D300M","LAX ISP Max D500M","LAX ISP Max D1000M","LAX ISP Growth","DEP Mini","DEP Starter","DEP Growth","DEP Scale","DEP Max","DEPro Max D100M","DEPro Max D300M","DEPro Mini","DEPro Starter","DEPro Growth","DEPro Scale","DEPro Max","JPS Mini","JPS Starter","JPS Growth","JPS Scale","JPS Max","JPPlus Mini","JPPlus Starter","JPPlus Growth","JPPlus Scale","JPPlus Max","JPPlus Max D100M","JPPlus Max D300M","JP INF Mini","JP INF Starter","JP INF Growth","JP INF Scale","JP INF Max","UKLite Nano","UKLite Mini","UKLite Starter","UKLite Growth","UKLite Scale","UKLite Max","UKISP Nano","UKISP Mini","UKISP Starter","UKISP Max","UKISP Max D300M","UKISP Max D500M","UKISP Max D1000M","UKISP.LC Mini","UKISP.LC Starter","UKISP.LC Growth","UKISP.LC Scale","UKISP.LC Max","SGLite Nano","SGLite Mini","SGLite Starter","SGLite Growth","SGLite Scale","SGLite Max","SGLite Max D100M","SGLite Max D300M","SGS Mini","SGS Starter","SGS Growth","SGS Scale","SGS Max","SGS Max D300M","FRL Mini","KR ISP Nano","KR ISP Mini","KR ISP Starter","KR ISP Max","TWS Nano","TWS Mini","TWS Starter","TWS Growth","TWS Scale","TWS Max"]
 panstar_nav: [{"title":"PanstarCloud（派大星）产品与机房概况","id":"profile"},{"title":"香港","id":"region-1"},{"title":"香港 HK Pro 三网优化","id":"hk-pro"},{"title":"香港 HK Standard 移动方向","id":"hk-standard"},{"title":"香港 HK Lite 国际线路","id":"hk-lite"},{"title":"美国","id":"region-2"},{"title":"美国 US Lite 国际线路","id":"us-lite"},{"title":"洛杉矶 LAX Premium DC1","id":"dc1"},{"title":"洛杉矶 LAX Premium DC2","id":"dc2"},{"title":"洛杉矶 LAX ISP 双 ISP","id":"lax-isp"},{"title":"洛杉矶 LAX Pro","id":"lax-pro"},{"title":"洛杉矶 LAX Lite","id":"lax-lite"},{"title":"德国","id":"region-3"},{"title":"法兰克福 DE Pro","id":"de-pro"},{"title":"法兰克福 DE Premium","id":"de-premium"},{"title":"日本","id":"region-4"},{"title":"东京 JP Standard","id":"jp-standard"},{"title":"东京 JP Plus","id":"jp-plus"},{"title":"东京 JP INF 高主频服务器","id":"jp-inf"},{"title":"东京 JP Sony 住宅网络","id":"jp-sony"},{"title":"英国","id":"region-5"},{"title":"伦敦 UK Lite","id":"uk-lite"},{"title":"伦敦 UK ISP 双 ISP","id":"uk-isp"},{"title":"伦敦 UKISP.LC 系列","id":"uk-lc"},{"title":"新加坡","id":"region-6"},{"title":"新加坡 SG Lite","id":"sg-lite"},{"title":"新加坡 SG Standard","id":"sg-standard"},{"title":"法国","id":"region-7"},{"title":"巴黎 FR Lite","id":"fr-lite"},{"title":"韩国","id":"region-8"},{"title":"首尔 KR ISP","id":"kr-isp"},{"title":"台湾","id":"region-9"},{"title":"台北 TW Standard","id":"tw-standard"},{"title":"Lite、Standard、Pro 和 Premium 有什么区别","id":"plan-types"},{"title":"CN2 GIA、9929、CMIN2 与国际线路怎么看","id":"network-explained"},{"title":"CPU、存储、带宽和双向流量怎么算","id":"hardware-transfer"},{"title":"PanstarCloud VPS 怎么选","id":"selection"},{"title":"套餐费用、续费与退款核对","id":"checklist"},{"title":"不同机房与产品版本的判断重点","id":"assessment"},{"title":"部署和迁移前的检查","id":"deployment-notes"},{"title":"PanstarCloud 派大星常见问题","id":"faq"}]
 ---
-## 产品目录与机房导航 {#product-directory}
-
-- [PanstarCloud（派大星）产品与机房概况](#profile)
-- [香港 HK Pro 三网优化](#hk-pro)
-- [香港 HK Standard 移动方向](#hk-standard)
-- [香港 HK Lite 国际线路](#hk-lite)
-- [美国 US Lite 国际线路](#us-lite)
-- [洛杉矶 LAX Premium DC1](#dc1)
-- [洛杉矶 LAX Premium DC2](#dc2)
-- [洛杉矶 LAX ISP 双 ISP](#lax-isp)
-- [洛杉矶 LAX Pro](#lax-pro)
-- [洛杉矶 LAX Lite](#lax-lite)
-- [法兰克福 DE Pro](#de-pro)
-- [法兰克福 DE Premium](#de-premium)
-- [东京 JP Standard](#jp-standard)
-- [东京 JP Plus](#jp-plus)
-- [东京 JP INF 高主频服务器](#jp-inf)
-- [东京 JP Sony 住宅网络](#jp-sony)
-- [伦敦 UK Lite](#uk-lite)
-- [伦敦 UK ISP 双 ISP](#uk-isp)
-- [伦敦 UKISP.LC 系列](#uk-lc)
-- [新加坡 SG Lite](#sg-lite)
-- [新加坡 SG Standard](#sg-standard)
-- [巴黎 FR Lite](#fr-lite)
-- [首尔 KR ISP](#kr-isp)
-- [台北 TW Standard](#tw-standard)
-- [Lite、Standard、Pro 和 Premium 有什么区别](#plan-types)
-- [CN2 GIA、9929、CMIN2 与国际线路怎么看](#network-explained)
-- [CPU、存储、带宽和双向流量怎么算](#hardware-transfer)
-- [PanstarCloud VPS 怎么选](#selection)
-- [套餐费用、续费与退款核对](#checklist)
-- [不同机房与产品版本的判断重点](#assessment)
-- [部署和迁移前的检查](#deployment-notes)
-- [PanstarCloud 派大星常见问题](#faq)
-
 ## PanstarCloud（派大星）产品与机房概况 {#profile}
 
 PanstarCloud 的云服务器分布在亚洲、北美和欧洲。查香港 VPS 时，HK Pro、HK Standard 和 HK Lite 的区别主要在线路与流量；查美国 VPS 时，还要分清洛杉矶 Premium 的 DC1、DC2 和双 ISP 产品。下文按机房列出型号，保留历史测试和不同批次的配置。

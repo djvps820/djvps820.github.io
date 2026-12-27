@@ -95,10 +95,8 @@
 <a href="#service-profile">产品资料与服务介绍</a><a href="#datacenter">支付方式与数据中心</a><a href="#hk-vps">香港 VPS 历史产品配置</a><a href="#hk-bgp-baremetal">香港 BGP 与独立服务器</a>
 <a href="#use-cases">适用场景</a><a href="#product-scope">历史资料使用边界</a><a href="#checklist">部署前核对事项</a><a href="#deployment-notes">部署注意事项</a><a href="#faq">常见问题</a><a href="#source-notes">资料来源与更新说明</a>
 {% elsif page.provider_id == "panstar" %}
-<a href="#product-directory">产品目录与机房导航</a>
 {% for section in page.panstar_nav %}<a href="#{{ section.id }}">{{ section.title | escape }}</a>{% endfor %}
 {% elsif page.provider_id == "usvps24" %}
-<a href="#product-directory">产品目录与机房导航</a>
 {% for section in page.usvps_nav %}<a href="#{{ section.id }}">{{ section.title | escape }}</a>{% endfor %}
 {% elsif page.provider_id == "wepc" %}
 <a href="#product-directory">产品目录与地区导航</a><a href="#service-profile">WePC（车库云）产品资料与测试说明</a>
