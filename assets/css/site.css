@@ -419,7 +419,6 @@
  .home-page .portal-visual{transform:scale(.88);margin:0 -25px}
  .home-page .portal-region-grid,.home-page .portal-type-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
  .home-page .portal-provider-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
- .home-page .portal-provider-card:last-child{display:none}
 }
 @media(max-width:720px){
  .home-page .portal-hero-inner{grid-template-columns:1fr;padding:49px 20px 36px;gap:20px}
