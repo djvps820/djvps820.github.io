@@ -79,7 +79,7 @@
         </label>
       </div>
 
-      <div class="idc-directory-results" data-directory-list data-page-size="12">
+      <div class="idc-directory-results" data-directory-list data-page-size="100">
         {% assign providers = site.providers | sort: "name" %}
         {% for provider in providers %}
         <article class="idc-provider-entry paged-item"
