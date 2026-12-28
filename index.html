@@ -81,8 +81,11 @@
       <div><span class="portal-overline">IDC PROVIDER DIRECTORY</span><h2>服务商资料精选</h2><p>集中查看已整理的商家背景、服务地区和产品资料；具体套餐与库存请以官网为准。</p></div>
       <a class="portal-more" href="/idc/">浏览全部服务商 <span>→</span></a>
     </div>
+    {% assign zoro_featured = site.providers | where: "provider_id", "zorocloud" %}
+    {% assign other_featured = site.providers | where_exp: "provider", "provider.provider_id != 'zorocloud'" %}
+    {% assign featured_providers = zoro_featured | concat: other_featured | slice: 0, 12 %}
     <div class="portal-provider-grid">
-      {% for provider in site.providers limit:12 %}
+      {% for provider in featured_providers %}
       <article class="portal-provider-card">
         <div class="provider-card-top"><span class="provider-monogram">{{ provider.name | slice: 0 }}</span><span class="provider-region">{{ provider.regions | join: " / " }}</span><span class="provider-open">资料已收录</span></div>
         <h3>{{ provider.name }}</h3>
