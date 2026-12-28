@@ -89,7 +89,7 @@
           data-region="{{ provider.regions | join: ',' | downcase | escape }}"
           data-category="{{ provider.categories | join: ',' | downcase | escape }}"
           data-updated="{{ provider.updated | default: '1900-01-01' }}"
-          data-tested="{% if provider.provider_id == 'dogyun' %}1{% else %}0{% endif %}">
+          data-tested="{% if provider.tests or provider.provider_id == 'dogyun' %}1{% else %}0{% endif %}">
           <div class="idc-provider-entry-number">
             <span>NO.</span><strong>{{ forloop.index | prepend: '0' | slice: -2, 2 }}</strong>
           </div>
