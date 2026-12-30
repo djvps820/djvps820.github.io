@@ -434,6 +434,7 @@ sitemap: true
 <b>GigsGigsCloud 选购建议　</b>有明确上线日期的项目，先确认防护生效日期和无法按期交付时的处理办法。只拿到硬件开通通知时，保留旧机房作为回退选择。</p>
             <p style="margin-top: 0px; margin-bottom: 1em;"><img class="alignnone wp-image-2565 size-large" src="djvps820_files/img/jp-ggc.webp" alt="GigsGigsCloud官网首页截图" loading="lazy" width="900" height="600" layer-index="6" style="height: auto; width: 900px; aspect-ratio: 900/600; object-fit: contain; max-width: 100%; display: block; margin: 0px auto; border-radius: 2px;"> </p>            <h4 style="margin:22px 0 10px;font-size:18px;line-height:1.5;font-weight:600;color:#1e73be">GigsGigsCloud 日本独服配置与防护</h4><div style="overflow-x:auto"><table class="table table-bordered"><thead><tr><th scope="col">机房</th><th scope="col">内存</th><th scope="col">CPU</th><th scope="col">硬盘</th><th scope="col">业务带宽</th><th scope="col">DDoS 防护</th></tr></thead><tbody><tr><td>东京</td><td>16GB</td><td>E3-1230 v2</td><td>480GB SSD</td><td>10Mbps</td><td>原计划 10G，曾延期</td></tr></tbody></table></div></div></div>
         <p style="margin-top: 0px; margin-bottom: -5em"></p>
+        <p style="margin-top: 0px; margin-bottom: -5em"></p>
         <div id="7" style="padding-top: 100px"></div>
         <div class="panel panel-info" style="
               margin-bottom: 20px;
@@ -449,13 +450,13 @@ sitemap: true
                 border-right-color: rgb(77, 157, 224);
                 border-left-color: rgb(77, 157, 224);
               ">
-            <h3 class="panel-title" style="margin: 0px">DreamCloud 日本高防 VPS｜大防护数值之外，先看产品是否仍在正常交付</h3>
+            <h3 class="panel-title" style="margin: 0px">DreamCloud（AS211392 / GCLOUD）日本高防｜VPS 与物理机怎么区分</h3>
           </div>
           <div class="panel-body" style="padding: 15px">
-            <p style="margin-top: 0px; margin-bottom: 1em">DreamCloud 曾推出 LiteCore Japan Anti-DDoS VPS，产品定位与前面几家物理服务器不同：它是 KVM 虚拟化实例，不是整台物理机独占。历史测试样本采用 E5-2687W v4 平台，常见规格为 2 vCPU、2GB 内存、50GB SSD、2TB 双向流量和 50Mbps 端口。对于以网站、接口和轻量业务为主的用户，虚拟化方案可以降低部署门槛；如果业务持续占用 CPU、需要稳定的单核性能，必须先确认宿主机资源隔离与长期负载策略。</p>
-            <p style="margin-top: 0px; margin-bottom: 1em">这款产品历史宣传的防护规模为国际方向 2Tbps 以上、大陆方向 100Gbps 以上，网络描述包含国际 NTT 出口、Cloudflare Magic Transit 入站清洗，以及中国方向三网接入和 AS4837 回程。真正需要问清的不是上游总容量有多大，而是分配给单个公网 IP 的清洗策略、TCP/UDP 是否都覆盖、清洗触发后源站端口是否保持开放，以及攻击结束后地址是否需要更换。</p>
-            <p style="margin-top: 0px; margin-bottom: 1em">这组数据尤其要注意时效。DigVPS 已在 2026 年 5 月暂停展示 DreamCloud 产品，给出的原因是工单长期没有响应，且测评产品与商家当时的规格、售价无法对应。因此下方只保留历史测试配置，不能将其理解为当前可购买套餐，更不应把旧的防护数字当作今天仍有效的 SLA。正在迁移业务的用户，不宜在未取得书面交付承诺前把生产站直接切过去。</p>
-            <p style="margin-top: 0px; margin-bottom: 1em">如果只是评估这类日本高防 VPS 的技术路线，可以重点观察清洗前后的实际带宽、丢包和 TCP 重传。50Mbps 端口即使配有很大的上游防护容量，正常下载速度仍受端口限制；若网站要分发安装包或视频文件，应该把静态内容交给 CDN 或对象存储，避免把高防能力误当成大带宽。</p>
+            <p style="margin-top: 0px; margin-bottom: 1em">DreamCloud 在 DigVPS 商户目录中以 AS211392 收录，目前公开品牌页面使用 GCLOUD Network 名称，产品覆盖日本高防 VPS 与东京高防物理机。两种形态不要混在一起比较：VPS 适合希望快速部署、资源需求相对明确的项目；物理机则更适合需要独立硬件、较大内存和固定公网地址数量的业务。</p>
+            <p style="margin-top: 0px; margin-bottom: 1em">日本高防 VPS 公开配置为 8 vCPU、16GB DDR5、200GB SSD 和 100Mbps 中国优化线路；东京高防物理机 A2 列出的硬件为双路 E5-2687W v4、128GB DDR4、2TB SSD，并包含 5 个 IPv4 地址。物理机的业务带宽和月流量没有在公开产品摘要中明确列出，不能根据处理器和 IP 数量推断，实际交付前要逐项确认。</p>
+            <p style="margin-top: 0px; margin-bottom: 1em">网络防护页面列出海外 2Tbps 以上防护容量、中国方向 500Gbps 以上清洗能力，并说明 Cloudflare Magic Transit 与中国三网清洗协同。这里描述的是网络层面的总体能力，不是每台服务器、每个 IP 都能无条件获得相同的保底防护。尤其是游戏业务，应确认 UDP、非标准端口、长连接和清洗切换期间的会话保持策略；网站业务则要问清 HTTP/HTTPS 请求过滤是否另有规则。</p>
+            <p style="margin-top: 0px; margin-bottom: 1em">还要留意服务状态。DigVPS 曾因工单长期无响应、测评产品与当时规格不一致而暂停展示该商户产品。虽然当前公开品牌页面列有日本高防 VPS 和物理机，但这不等于 DigVPS 的旧测评已经恢复，也不能替代下单前的实际沟通。建议先取得最新规格单、单 IP 防护范围、业务端口、流量计量方式和故障响应承诺，再决定是否迁移生产业务。</p>
             <div class="row justify-content-center mb-30-none">
               <div class="col-lg-6 col-md-6">
                 <div class="popular-item">
@@ -463,7 +464,7 @@ sitemap: true
                     <i class="flaticon-check"></i>
                   </div>
                   <div class="popular-content">
-                    <span class="info">配置一览</span><p>3 组历史 VPS 配置</p>
+                    <span class="info">配置一览</span><p>2 种日本高防形态</p>
                   </div>
                 </div>
                 <div class="popular-item">
@@ -471,7 +472,7 @@ sitemap: true
                     <i class="flaticon-file"></i>
                   </div>
                   <div class="popular-content">
-                    <span class="info">数据中心</span><p>日本东京</p>
+                    <span class="info">数据中心</span><p>东京</p>
                   </div>
                 </div>
               </div>
@@ -482,24 +483,24 @@ sitemap: true
                       <img src="./djvps820_files/client02.png" style="width: 63%" alt="knowledge">
                     </div>
                     <div class="content">
-                      <ul class="nulla-list"><li>KVM 高防 VPS</li><li>历史 2Tbps+ 国际防护</li><li>历史 100Gbps+ 大陆防护</li><li>当前交付状态需核实</li></ul>
-                      <p>注意&nbsp; <u>历史方案</u>&nbsp; <u>暂停展示</u></p>
-                      <div class="ratings"><span class="info">DreamCloud · LiteCore Japan</span></div>
+                      <ul class="nulla-list"><li>日本高防 VPS</li><li>东京高防物理机</li><li>三网清洗协同</li><li>单 IP 防护范围待核</li></ul>
+                      <p>注意&nbsp; <u>网络总容量不等于单机保底</u>&nbsp; <u>确认端口与流量</u></p>
+                      <div class="ratings"><span class="info">DreamCloud / GCLOUD · AS211392</span></div>
                     </div>
                   </div>
                 </div>
               </div>
             </div>
-            <p><b>DreamCloud 选型建议　</b>这款产品更适合作为历史高防 VPS 技术方案参考。由于测评平台已暂停展示其产品，当前不宜将它列为可直接下单的推荐项；如后续重新开放，应先重新核对 CPU 平台、磁盘、月流量、端口速率、单 IP 防护范围、工单响应与退款条款。</p>
-            <h4 style="margin:22px 0 10px;font-size:18px;line-height:1.5;font-weight:600;color:#1e73be">DreamCloud 日本 LiteCore 高防 VPS 历史配置</h4>
-            <div style="overflow-x:auto"><table class="table table-bordered"><thead><tr><th scope="col">历史型号</th><th scope="col">CPU</th><th scope="col">内存</th><th scope="col">硬盘</th><th scope="col">月流量</th><th scope="col">业务端口</th><th scope="col">DDoS 防护</th></tr></thead><tbody>
-            <tr><td>Beta-2C2G</td><td>2 vCPU</td><td>2GB DDR4</td><td>50GB Mix</td><td>2TB 双向</td><td>50Mbps</td><td>国际 2Tbps+；大陆 100Gbps+</td></tr>
-            <tr><td>Beta-2C4G</td><td>2 vCPU</td><td>4GB DDR4</td><td>60GB Mix</td><td>3TB 双向</td><td>50Mbps</td><td>国际 2Tbps+；大陆 100Gbps+</td></tr>
-            <tr><td>Beta-4C6G</td><td>4 vCPU</td><td>6GB DDR4</td><td>100GB Mix</td><td>4TB 双向</td><td>50Mbps</td><td>国际 2Tbps+；大陆 100Gbps+</td></tr>
+            <p style="margin-top: 0px; margin-bottom: 1em;"><img class="alignnone wp-image-2565 size-large" src="https://as211392.com/assets/guard.webp" alt="DreamCloud GCLOUD 日本高防服务器官网产品图" loading="lazy" width="900" height="600" layer-index="7" style="height: auto; width: 900px; aspect-ratio: 900/600; object-fit: contain; max-width: 100%; display: block; margin: 0px auto; border-radius: 2px;"></p>
+            <p><b>DreamCloud / GCLOUD 选购建议　</b>如果业务需要物理机，先确认 A2 的实际业务端口、月流量、IP 是否全部接入清洗，以及防护是否有单地址阈值；如果选 VPS，则应关注 vCPU 是否共享、CPU 长期占用限制和清洗切换时的网络表现。无论选择哪种形态，都应把服务状态、工单响应和故障处理方式写入交付约定。</p>
+            <h4 style="margin:22px 0 10px;font-size:18px;line-height:1.5;font-weight:600;color:#1e73be">DreamCloud / GCLOUD 日本高防服务器配置</h4>
+            <div style="overflow-x:auto"><table class="table table-bordered"><thead><tr><th scope="col">产品形态</th><th scope="col">CPU</th><th scope="col">内存</th><th scope="col">硬盘</th><th scope="col">业务带宽</th><th scope="col">月流量</th><th scope="col">DDoS 防护</th></tr></thead><tbody>
+            <tr><td>日本高防 VPS</td><td>8 vCPU</td><td>16GB DDR5</td><td>200GB SSD</td><td>100Mbps</td><td>未公布</td><td>海外网络 2Tbps+；中国方向 500Gbps+（网络总容量，非单机保底）</td></tr>
+            <tr><td>东京高防物理机 A2</td><td>双路 E5-2687W v4</td><td>128GB DDR4</td><td>2TB SSD</td><td>需确认</td><td>需确认</td><td>海外网络 2Tbps+；中国方向 500Gbps+（单 IP 范围需确认）</td></tr>
             </tbody></table></div>
           </div>
         </div>
-<p id="dhf-152"></p><p style="margin-top:1.4em;margin-bottom:1.4em"><span style="font-size:20px"><b>日本高防服务器 10G、40G、100G 怎么选？</b></span></p><p>用机房提供的清洗前流量作参考。如果近期多次峰值在 30Gbps 左右，10G 明显不足，比较 40G 和 100G 时还要问清包量限制、持续防护时间和超限处置。若只看到网页报错，没有网络流量突增，先检查应用日志。</p><p style="margin-top:1.4em;margin-bottom:1.4em"><span style="font-size:20px"><b>日本游戏服务器选 CN2 还是软银？</b></span></p><p>先按玩家所在地和接入运营商分组，分别记录晚高峰进房间、对局和重连的表现。再问清进入清洗后是否保持同一路径、能否继续传输 UDP。平时延迟低的线路，切换期间也可能出现抖动。</p><p style="margin-top:1.4em;margin-bottom:1.4em"><span style="font-size:20px"><b>有 DDoS 防护还需要防 CC 吗？</b></span></p><p>需要看应用本身。商品搜索、登录和验证码发送可能只消耗少量带宽，却占用大量数据库连接或短信额度。向服务商确认是否包含网站层的请求过滤、误拦截处理和 HTTPS 支持。</p><p style="margin-top:1.4em;margin-bottom:1.4em"><span style="font-size:20px"><b>东京高防服务器进黑洞多久能恢复？</b></span></p><p>不同线路的封堵规则不同。报修时先确认受影响的是一个地址还是整段网络，再问下一次复查时间、重复超限是否延长封堵。恢复后按登录、下单、回调、对账的顺序验收，避免只凭首页可访问就结束排查。</p><p style="margin-top:1.4em;margin-bottom:1.4em"><span style="font-size:20px"><b>DreamCloud 日本高防 VPS 现在还能按历史配置购买吗？</b></span></p><p>不能仅凭旧测评判断当前可售。DigVPS 已暂停展示该商户产品，历史 LiteCore 配置和防护数字只适合技术参考；重新考虑时，应先确认服务商恢复响应、规格重新核对，并取得单 IP 防护与交付条款。</p>
+<p id="dhf-152"></p><p style="margin-top:1.4em;margin-bottom:1.4em"><span style="font-size:20px"><b>日本高防服务器 10G、40G、100G 怎么选？</b></span></p><p>用机房提供的清洗前流量作参考。如果近期多次峰值在 30Gbps 左右，10G 明显不足，比较 40G 和 100G 时还要问清包量限制、持续防护时间和超限处置。若只看到网页报错，没有网络流量突增，先检查应用日志。</p><p style="margin-top:1.4em;margin-bottom:1.4em"><span style="font-size:20px"><b>日本游戏服务器选 CN2 还是软银？</b></span></p><p>先按玩家所在地和接入运营商分组，分别记录晚高峰进房间、对局和重连的表现。再问清进入清洗后是否保持同一路径、能否继续传输 UDP。平时延迟低的线路，切换期间也可能出现抖动。</p><p style="margin-top:1.4em;margin-bottom:1.4em"><span style="font-size:20px"><b>有 DDoS 防护还需要防 CC 吗？</b></span></p><p>需要看应用本身。商品搜索、登录和验证码发送可能只消耗少量带宽，却占用大量数据库连接或短信额度。向服务商确认是否包含网站层的请求过滤、误拦截处理和 HTTPS 支持。</p><p style="margin-top:1.4em;margin-bottom:1.4em"><span style="font-size:20px"><b>东京高防服务器进黑洞多久能恢复？</b></span></p><p>不同线路的封堵规则不同。报修时先确认受影响的是一个地址还是整段网络，再问下一次复查时间、重复超限是否延长封堵。恢复后按登录、下单、回调、对账的顺序验收，避免只凭首页可访问就结束排查。</p><p style="margin-top:1.4em;margin-bottom:1.4em"><span style="font-size:20px"><b>DreamCloud 日本高防服务器的 2Tbps+ 防护是否每台机器都能独享？</b></span></p><p>不能这样理解。2Tbps+ 海外防护和中国方向 500Gbps+ 清洗描述的是网络总体能力，不代表每个 IP 都有相同的独享保底额度。签约前应明确单 IP 阈值、覆盖协议、清洗触发条件和超限处理方式。</p>
 </div></div></section>
 <section class="knowledge-section padding-bottom">
     <div class="container">
