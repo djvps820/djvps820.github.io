@@ -39,15 +39,18 @@ sitemap: true
 <div class="panel panel-info" style="margin-bottom:20px;border:1px solid rgb(77,157,224);border-radius:0;box-shadow:rgba(0,0,0,.05) 0 1px 1px">
 <div class="panel-heading" style="padding:10px 15px;border-bottom:1px solid rgb(77,157,224)"><h3 class="panel-title" style="margin:0">ZoroCloud｜日本东京 BGP 与住宅 ISP 产品</h3></div>
 <div class="panel-body" style="padding:15px">
-<p>如果业务需要日本节点，同时又关注 IP 的网络属性，ZoroCloud 的日本产品值得单独看。其日本产品线中有 BGP 云主机，也有标注住宅 ISP 的方案。两者的用途并不相同：常规网站、接口服务和测试环境通常先看计算资源与网络连通性；对外呈现特定日本网络属性的业务，则必须在开通后核实实际分配 IP，不能只凭套餐名称认定为住宅地址。</p>
-<p>DigVPS 收录的日本 BGP 产品包含 GLBB 相关线路描述，产品配置以入门型为主。对国内用户而言，购买前应确认电信、联通、移动三网的去程和回程，而不是把“BGP”直接理解为三网精品优化。住宅 ISP 系列也要确认 IP 是否独享、是否可更换，以及重装系统后地址是否保持。</p>
-<h4 style="margin:20px 0 10px;font-size:18px">日本 BGP / 住宅 ISP 代表配置</h4>
-<div class="jp-cloud-table"><table class="table table-bordered"><thead><tr><th>产品系列</th><th>CPU</th><th>内存</th><th>存储</th><th>流量</th><th>端口</th></tr></thead><tbody>
-<tr><td>日本 BGP（基础档）</td><td>1核</td><td>1GB</td><td>20GB</td><td>1TB 双向</td><td>200Mbps</td></tr>
-<tr><td>日本 BGP（扩展档）</td><td>按产品规格</td><td>按产品规格</td><td>按产品规格</td><td>按产品规格</td><td>按产品规格</td></tr>
+<p>ZoroCloud 的日本产品中有 CN2 GIA 云服务器系列，产品名按 Plus、Pro、Max、Ultra、Elite 分档。与普通国际 BGP 不同，这组产品的线路卖点集中在中国大陆方向的回程优化，适合把国内访问体验放在优先位置的建站和应用业务。需要注意，线路名称不能替代实际测试；不同运营商、不同地区和不同时段的表现仍可能有差异。</p>
+<p>这组配置从 1 核 1GB 起步，向上扩展到 8 核 16GB，流量额度和带宽也逐档增加。若运行轻量网站或接口服务，先评估 1GB / 2GB 档的内存余量；如果还要运行数据库、缓存或多个容器，建议把 4GB 及以上作为比较起点。套餐支持自定义配置，并标注可安装 Windows，实际系统镜像与授权条件应在开通前确认。</p>
+<h4 style="margin:20px 0 10px;font-size:18px">日本 CN2 GIA 云服务器</h4>
+<div class="jp-cloud-table"><table class="table table-bordered"><thead><tr><th>型号</th><th>CPU</th><th>内存</th><th>存储</th><th>流量</th><th>端口</th></tr></thead><tbody>
+<tr><td>JP-CN2-Plus</td><td>1核</td><td>1GB</td><td>20GB</td><td>200GB 双向</td><td>5Mbps</td></tr>
+<tr><td>JP-CN2-Pro</td><td>2核</td><td>2GB</td><td>40GB</td><td>500GB 双向</td><td>10Mbps</td></tr>
+<tr><td>JP-CN2-Max</td><td>4核</td><td>4GB</td><td>80GB</td><td>1TB 双向</td><td>10Mbps</td></tr>
+<tr><td>JP-CN2-Ultra</td><td>4核</td><td>8GB</td><td>120GB</td><td>2TB 双向</td><td>12Mbps</td></tr>
+<tr><td>JP-CN2-Elite</td><td>8核</td><td>16GB</td><td>160GB</td><td>3TB 双向</td><td>15Mbps</td></tr>
 </tbody></table></div>
-<p><b>选购时要问清：</b>住宅 ISP 与普通数据中心 BGP 是否为不同资源池；IPv4 是否独立分配；流量是否双向累计；是否提供反向解析和快照。对建站用户，优先确认稳定性与备份能力，不要仅为 IP 标签牺牲磁盘和内存。</p>
-<div class="jp-cloud-note">适合关注日本 IP 属性、需要东京节点或希望比较常规 BGP 与住宅 ISP 资源的用户。住宅属性、媒体解锁和数据库定位应以实际分配 IP 检测为准。</div>
+<p><b>选购时要问清：</b>带宽是固定保障还是端口峰值；流量是否按进出总量累计；是否可以升级配置；快照、备份和重装系统是否另有条件。该系列端口数值相对保守，若业务需要持续传输大文件，务必先测算实际吞吐是否够用。</p>
+<div class="jp-cloud-note">适合优先考虑中国大陆回程路径、希望选择日本 CN2 GIA 云主机的用户。它并不是大带宽下载型配置，选型时应把线路质量与端口上限一起看。</div>
 </div></div>
 
 <div id="2" style="padding-top:100px"></div>
