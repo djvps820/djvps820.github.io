@@ -82,8 +82,9 @@
       <a class="portal-more" href="/idc/">浏览全部服务商 <span>→</span></a>
     </div>
     {% assign zoro_featured = site.providers | where: "provider_id", "zorocloud" %}
-    {% assign other_featured = site.providers | where_exp: "provider", "provider.provider_id != 'zorocloud'" %}
-    {% assign featured_providers = zoro_featured | concat: other_featured | slice: 0, 12 %}
+    {% assign vmiss_featured = site.providers | where: "provider_id", "vmiss" %}
+    {% assign other_featured = site.providers | where_exp: "provider", "provider.provider_id != 'zorocloud' and provider.provider_id != 'vmiss'" %}
+    {% assign featured_providers = zoro_featured | concat: vmiss_featured | concat: other_featured | slice: 0, 12 %}
     <div class="portal-provider-grid">
       {% for provider in featured_providers %}
       <article class="portal-provider-card">
