@@ -1,0 +1,248 @@
+---
+permalink: /germany-cloud-server-comparison.html
+last_modified_at: 2026-12-31
+sitemap: true
+---
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+<title>德国云服务器哪家好？法兰克福 VPS 线路与配置实测对比</title>
+<meta name="description" content="德国云服务器和德国 VPS 怎么选？整理法兰克福 KVM、9929 优化线路、普通国际 BGP 等产品，对比 CPU、内存、SSD、月流量和端口带宽，分析外贸建站、欧洲业务及跨境访问的适用场景。">
+<meta name="keywords" content="德国云服务器,德国VPS,德国VPS推荐,德国服务器,法兰克福VPS,德国KVM VPS,德国9929 VPS,德国云主机">
+<link rel="icon" type="image/x-icon" href="https://djvps820.github.io/favicon.png">
+{% include common/legacy-vendor-styles.html %}
+<link rel="stylesheet" href="/assets/css/site.css">
+<link rel="canonical" href="https://djvps820.github.io/germany-cloud-server-comparison.html">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:title" content="德国云服务器哪家好？法兰克福 VPS 线路与配置对比">
+<meta property="og:description" content="从法兰克福机房、CPU与内存、磁盘、流量计费和回国路由等角度，分析德国云服务器与VPS的实际选购差异。">
+<meta property="og:url" content="https://djvps820.github.io/germany-cloud-server-comparison.html">
+<style>
+#de-cloud-breadcrumb li a::after{content:none;display:none}
+.category-single-wrapper .panel-body .table{min-width:760px}
+.category-single-wrapper .panel-body .table th{white-space:nowrap}
+.category-single-wrapper .panel-body .table td{word-break:normal;overflow-wrap:normal}
+.category-single-wrapper .popular-thumb .flaticon-check::before{content:"✓";font-family:Arial,"Segoe UI Symbol",sans-serif}
+.category-single-wrapper .popular-thumb .flaticon-file::before{content:"≡";font-family:Arial,sans-serif}
+.category-single-wrapper .nulla-list li::before{content:"›";font-family:Arial,sans-serif}
+.de-cloud-shot{height:auto;width:900px;max-width:100%;aspect-ratio:3/2;object-fit:cover;display:block;margin:0 auto;border-radius:2px}
+</style>
+</head>
+<body>
+<div class="overlay"></div>
+{% include common/header.html %}
+<div class="hero-section style-three" style="background-color:#0052d9">
+ <div class="container"><div class="cate-header cl-white">
+  <h1 class="cate-title">德国云服务器哪家好？法兰克福 VPS 线路与配置对比</h1>
+  <div class="banner-content cl-white"><ul class="breadcrumb mb-0" id="de-cloud-breadcrumb">
+   <li><a href="https://djvps820.github.io">首页</a><span aria-hidden="true" style="display:inline-block;margin:0 10px;font:normal 18px/1 Arial,sans-serif;color:inherit">›</span></li>
+   <li><a href="/germany-server-comparison.html" title="德国服务器">德国服务器</a></li>
+  </ul></div>
+ </div></div>
+</div>
+<section class="category-section padding-bottom mt--160 pos-rel">
+<div class="container"><div class="category-single-wrapper">
+<p style="margin-top:0;margin-bottom:1em">德国云服务器并不只是把机房位置选成德国这么简单。面向法兰克福、柏林、慕尼黑等欧洲用户的网站，首先要考虑欧洲本地访问和服务器资源是否匹配；如果国内团队还要频繁登录后台，就得把中国大陆方向的去程、回程和晚高峰表现单独拿出来看。德国 VPS 的 CPU、内存和硬盘决定应用能否稳定运行，网络线路则影响用户打开页面、上传资料和远程维护时的实际体验。</p>
+<p style="margin-top:0;margin-bottom:1em">这篇专题从 DigVPS 收录的德国 VPS 产品中挑选了七个具有不同定位的服务商，重点覆盖法兰克福 KVM 云主机、德国 9929 回程优化、CN2 GIA、普通国际 BGP 和高端 CPU 方案。下方配置表只列硬件、端口和流量，不展示价格或优惠码。不同商家的流量统计口径并不统一，表格保留产品标注的双向流量或对应说明；实际购买前仍应确认库存、IP 类型、退款限制和超额处理规则。</p>
+<p style="margin-top:0;margin-bottom:1em">需要注意，德国云服务器专题与德国独立服务器专题是两类内容：这里讨论的是虚拟化 VPS / 云服务器，不把整机 CPU、物理硬盘数量或 RAID 阵列容量混进来。若业务必须使用整台物理机器，可另看德国服务器专题。</p>
+
+<div id="1" style="padding-top:100px"></div>
+<div class="panel panel-info" style="margin-bottom:20px;border:1px solid rgb(77,157,224);border-radius:0;box-shadow:rgba(0,0,0,.05) 0 1px 1px">
+<div class="panel-heading" style="padding:10px 15px;border-bottom:1px solid rgb(77,157,224)"><h3 class="panel-title" style="margin:0">AkkoCloud 德国法兰克福 VPS｜CN2 GIA 三网回程</h3></div>
+<div class="panel-body" style="padding:15px">
+<p style="margin-top:0;margin-bottom:1em">AkkoCloud 的德国节点主打法兰克福 CN2 GIA 线路，定位与普通国际 BGP 德国 VPS 不同。对国内运营人员来说，远程登录、更新网站、同步数据库和上传商品图片，都会受到回程路由与高峰期拥塞的影响。商家对线路的介绍强调三网回程 GIA，并说明电信、联通去程走 GIA，移动去程为直连。这里应把它理解为产品线路说明，而不是对每个地区、每家运营商在所有时段都能达到相同速度的保证。</p>
+<p style="margin-top:0;margin-bottom:1em">该系列使用 KVM 虚拟化，套餐从 1 核小规格延伸到多核配置，磁盘以 SSD 为主。轻量方案适合测试环境、企业展示站或低并发服务；当网站启用较多插件、运行数据库或同时处理后台任务时，建议优先考虑 2GB 以上内存。流量为双向统计，页面有大量图片、文件下载或定时备份时，不能只按访问人数估算。</p>
+<h4 style="margin:20px 0 10px;font-size:18px;line-height:1.5">CN2 GIA 德国节点适合什么业务？</h4>
+<p style="margin:0 0 1em">如果主要访客在德国及周边欧洲国家，普通国际网络也可能足够，关键是欧洲本地互联和服务器资源；如果国内员工每天都要维护站点，优化回程线路的价值会更明显。购买前建议分别用电信、联通和移动网络测试 SSH、后台登录与文件上传，不要只测 ICMP 延迟。AkkoCloud 的产品说明明确提示 IP 不保证为原生 IP，并对 IP 属性相关退款设有限制，因此需要德国本地化地址的业务应先确认分配 IP 的登记信息。</p>
+<div class="row justify-content-center mb-30-none">
+<div class="col-lg-6 col-md-6"><div class="popular-item"><div class="popular-thumb"><i class="flaticon-check"></i></div><div class="popular-content"><span class="info">配置一览</span><p>法兰克福 KVM-CN2 系列，6 档</p></div></div><div class="popular-item"><div class="popular-thumb"><i class="flaticon-file"></i></div><div class="popular-content"><span class="info">数据中心</span><p>德国法兰克福（Frankfurt）</p></div></div></div>
+<div class="col-lg-6 col-md-6"><div class="knowledge-single"><div class="client-author quote-item"><div class="thumb"><img src="./djvps820_files/client02.png" style="width:63%" alt="服务器配置说明"></div><div class="content"><ul class="nulla-list"><li>KVM 虚拟化</li><li>CN2 GIA 线路标注</li><li>SSD 系统盘</li><li>双向流量统计</li></ul><p>注意&nbsp;<u>IP 非保证原生</u>&nbsp;<u>退款限制需先确认</u></p><div class="ratings"><span class="info">AkkoCloud · 国内维护场景</span></div></div></div></div></div>
+</div>
+<p><b>AkkoCloud 选购建议　</b>需要优化国内管理体验时，可把它列入候选；如果业务依赖德国原生 IP、流媒体解锁或特定城市识别，不要仅凭“德国 CN2 GIA”判断 IP 属性。</p>
+<p style="margin:0 0 1em"><img class="de-cloud-shot" src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fwww.akkocloud.com%2F?vpw=900&vph=600&w=1200&requeue=true" alt="AkkoCloud 官方网站首页截图" loading="lazy" width="900" height="600"></p>
+<h4 style="margin:22px 0 10px;font-size:18px;line-height:1.5;font-weight:600;color:#1e73be">德国法兰克福 KVM-CN2 配置（6档）</h4><div style="overflow-x:auto"><table class="table table-bordered"><thead><tr><th>型号</th><th>CPU</th><th>内存</th><th>SSD</th><th>端口带宽</th><th>月流量</th></tr></thead><tbody>
+<tr><td>A2 mini</td><td>1 核</td><td>1GB</td><td>10GB</td><td>1Gbps</td><td>800GB 双向</td></tr>
+<tr><td>B1 mini</td><td>1 核</td><td>1GB</td><td>20GB</td><td>1Gbps</td><td>1.2TB 双向</td></tr>
+<tr><td>B1</td><td>1 核</td><td>2GB</td><td>20GB</td><td>1Gbps</td><td>1.5TB 双向</td></tr>
+<tr><td>B2</td><td>1 核</td><td>2GB</td><td>30GB</td><td>1Gbps</td><td>3TB 双向</td></tr>
+<tr><td>C1</td><td>1 核</td><td>2GB</td><td>30GB</td><td>1Gbps</td><td>4TB 双向</td></tr>
+<tr><td>D1</td><td>2 核</td><td>4GB</td><td>40GB</td><td>1Gbps</td><td>6TB 双向</td></tr>
+</tbody></table></div>
+</div></div>
+
+<div id="2" style="padding-top:100px"></div>
+<div class="panel panel-info" style="margin-bottom:20px;border:1px solid rgb(77,157,224);border-radius:0;box-shadow:rgba(0,0,0,.05) 0 1px 1px">
+<div class="panel-heading" style="padding:10px 15px;border-bottom:1px solid rgb(77,157,224)"><h3 class="panel-title" style="margin:0">BageVM 德国 VPS｜7950X、DDR5 与高端国际带宽</h3></div>
+<div class="panel-body" style="padding:15px">
+<p style="margin-top:0;margin-bottom:1em">BageVM 的德国 VPS 以 AMD Ryzen 9 7950X、DDR5 内存和 NVMe SSD 为产品卖点，网络介绍列出 Cogent、NTT、GTT 与 Lumen 等国际网络。法兰克福是欧洲重要的网络交换枢纽，适合承载面向欧洲用户的网站、API、开发环境和轻量业务节点。与专门强调中国大陆优化的套餐不同，这组产品明确标注不保证中国大陆优化，因此不能把端口标称的 5Gbps 或 10Gbps 当作国内用户一定能跑到的下载速度。</p>
+<p style="margin-top:0;margin-bottom:1em">这组德国 VPS 的入门规格为 1 核 1GB，随后增加到 1 核 2GB、2 核 2GB 和 3 核 4GB。流量按进出双向统计，端口随档位从 1Gbps 提高到 3Gbps。若应用面向欧洲访客，建议关注高峰时的 CPU 使用率、磁盘 IO 和本地网络表现；若国内团队需要远程维护，则应另外测试跨境 SSH 和面板访问。</p>
+<h4 style="margin:20px 0 10px;font-size:18px;line-height:1.5">大端口不代表持续下载速度</h4>
+<p style="margin:0 0 1em">5Gbps、10Gbps 表示网络端口规格，不代表每台 VPS 在任何时间都能独占端口全部容量。共享节点、上游拥塞、流量策略和目标站点限速都会影响实际速度。BageVM 的德国产品也有端口 22 出站和 SMTP 端口限制提示，准备通过 SSH 远程连接或发送邮件的用户，应在部署前核对规则，避免业务上线后才发现端口策略不匹配。</p>
+<div class="row justify-content-center mb-30-none"><div class="col-lg-6 col-md-6"><div class="popular-item"><div class="popular-thumb"><i class="flaticon-check"></i></div><div class="popular-content"><span class="info">配置一览</span><p>Germany Servers，4 档</p></div></div><div class="popular-item"><div class="popular-thumb"><i class="flaticon-file"></i></div><div class="popular-content"><span class="info">数据中心</span><p>德国法兰克福（Frankfurt）</p></div></div></div><div class="col-lg-6 col-md-6"><div class="knowledge-single"><div class="client-author quote-item"><div class="thumb"><img src="./djvps820_files/client02.png" style="width:63%" alt="服务器配置说明"></div><div class="content"><ul class="nulla-list"><li>AMD Ryzen 9 7950X</li><li>DDR5 与 NVMe SSD</li><li>Cogent / NTT / GTT / Lumen</li><li>多档大流量方案</li></ul><p>注意&nbsp;<u>不承诺大陆优化</u>&nbsp;<u>核对端口限制</u></p><div class="ratings"><span class="info">BageVM · 欧洲用户业务</span></div></div></div></div></div></div>
+<p><b>BageVM 选购建议　</b>面向欧洲访客、需要较大月流量或高端 CPU 的应用可以重点比较；如果网站的主要用户在中国大陆，不应只看端口数字，先做三网路由和下载测试更稳妥。</p>
+<p style="margin:0 0 1em"><img class="de-cloud-shot" src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fwww.bagevm.com%2F?vpw=900&vph=600&w=1200&requeue=true" alt="BageVM 官方网站首页截图" loading="lazy" width="900" height="600"></p>
+<h4 style="margin:22px 0 10px;font-size:18px;line-height:1.5;font-weight:600;color:#1e73be">Germany Servers 配置（4档）</h4><div style="overflow-x:auto"><table class="table table-bordered"><thead><tr><th>型号</th><th>CPU</th><th>内存</th><th>NVMe SSD</th><th>端口带宽</th><th>月流量</th></tr></thead><tbody>
+<tr><td>Germany - TINY</td><td>1 vCPU</td><td>1GB DDR5</td><td>20GB</td><td>1Gbps</td><td>4TB 双向</td></tr>
+<tr><td>Germany - STARTER</td><td>1 vCPU</td><td>2GB DDR5</td><td>30GB</td><td>2Gbps</td><td>8TB 双向</td></tr>
+<tr><td>Germany - MEDIUM</td><td>2 vCPU</td><td>2GB DDR5</td><td>40GB</td><td>2Gbps</td><td>12TB 双向</td></tr>
+<tr><td>Germany - LARGE</td><td>3 vCPU</td><td>4GB DDR5</td><td>50GB</td><td>3Gbps</td><td>20TB 双向</td></tr>
+</tbody></table></div>
+</div></div>
+
+<div id="3" style="padding-top:100px"></div>
+<div class="panel panel-info" style="margin-bottom:20px;border:1px solid rgb(77,157,224);border-radius:0;box-shadow:rgba(0,0,0,.05) 0 1px 1px">
+<div class="panel-heading" style="padding:10px 15px;border-bottom:1px solid rgb(77,157,224)"><h3 class="panel-title" style="margin:0">Evoxt 德国法兰克福 VPS｜轻量部署与快照备份</h3></div>
+<div class="panel-body" style="padding:15px">
+<p style="margin-top:0;margin-bottom:1em">Evoxt 在法兰克福提供多个规格的虚拟服务器，产品线覆盖从 512MB 内存的小型实例到多核、大内存配置。入门档可以用于 Linux 学习、个人项目、轻量代理或临时测试；运行 WordPress、数据库和后台任务时，建议不要只看 CPU 核数，512MB 或 1GB 内存很容易被系统缓存、PHP 进程和数据库共同占满。</p>
+<p style="margin-top:0;margin-bottom:1em">DigVPS 收录的法兰克福系列标注 1Gbps 端口，流量为进出双向统计，并列出自定义配置、Windows 安装及快照或备份等选项。Evoxt 官方介绍将法兰克福定位为连接 DE-CIX 与多家 Tier 1 网络的欧洲节点，适合覆盖德国及周边市场。需要注意，官方的网络覆盖说明并不等于中国大陆方向的专线优化；国内维护团队应以实际分配 IP 的路由和晚高峰测速为准。</p>
+<h4 style="margin:20px 0 10px;font-size:18px;line-height:1.5">快照能不能代替独立备份？</h4>
+<p style="margin:0 0 1em">不能。快照适合在系统升级、调整配置前保存某一时点的状态，出现误操作时可快速回滚；但如果快照和 VPS 位于同一存储或同一账户体系，仍可能受到账户异常、节点故障或误删除的影响。网站数据库、用户上传文件和配置文件，最好定期同步到独立位置，并实际演练恢复过程。</p>
+<div class="row justify-content-center mb-30-none"><div class="col-lg-6 col-md-6"><div class="popular-item"><div class="popular-thumb"><i class="flaticon-check"></i></div><div class="popular-content"><span class="info">配置一览</span><p>Frankfurt VM 系列，8 档以上</p></div></div><div class="popular-item"><div class="popular-thumb"><i class="flaticon-file"></i></div><div class="popular-content"><span class="info">数据中心</span><p>德国法兰克福（Frankfurt）</p></div></div></div><div class="col-lg-6 col-md-6"><div class="knowledge-single"><div class="client-author quote-item"><div class="thumb"><img src="./djvps820_files/client02.png" style="width:63%" alt="服务器配置说明"></div><div class="content"><ul class="nulla-list"><li>1Gbps 端口标注</li><li>双向流量计量</li><li>可选 Windows</li><li>快照或备份选项</li></ul><p>注意&nbsp;<u>入门内存较小</u>&nbsp;<u>先核对备份保留规则</u></p><div class="ratings"><span class="info">Evoxt · 轻量云主机</span></div></div></div></div></div></div>
+<p><b>Evoxt 选购建议　</b>测试环境、个人项目和中小型网站可按实际负载选择；准备长期运行数据库时，建议从 2GB 或 4GB 内存档起步，并确认备份是否额外计费、快照保留多久。</p>
+<p style="margin:0 0 1em"><img class="de-cloud-shot" src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fevoxt.com%2F?vpw=900&vph=600&w=1200&requeue=true" alt="Evoxt 官方网站首页截图" loading="lazy" width="900" height="600"></p>
+<h4 style="margin:22px 0 10px;font-size:18px;line-height:1.5;font-weight:600;color:#1e73be">法兰克福 VPS 配置（DigVPS 收录档位）</h4><div style="overflow-x:auto"><table class="table table-bordered"><thead><tr><th>型号</th><th>CPU</th><th>内存</th><th>存储</th><th>端口带宽</th><th>月流量</th></tr></thead><tbody>
+<tr><td>VM-0.5</td><td>1 vCore</td><td>512MB</td><td>5GB</td><td>1Gbps</td><td>500GB 双向</td></tr>
+<tr><td>VM-0.75</td><td>1 vCore</td><td>1GB</td><td>10GB</td><td>1Gbps</td><td>750GB 双向</td></tr>
+<tr><td>VM-1</td><td>1 vCore</td><td>2GB</td><td>20GB</td><td>1Gbps</td><td>1TB 双向</td></tr>
+<tr><td>VM-1.5</td><td>2 vCore</td><td>2GB</td><td>20GB</td><td>1Gbps</td><td>1.5TB 双向</td></tr>
+<tr><td>VM-2</td><td>2 vCore</td><td>4GB</td><td>30GB</td><td>1Gbps</td><td>2TB 双向</td></tr>
+<tr><td>VM-3</td><td>4 vCore</td><td>4GB</td><td>30GB</td><td>1Gbps</td><td>3TB 双向</td></tr>
+</tbody></table></div>
+</div></div>
+
+<div id="4" style="padding-top:100px"></div>
+<div class="panel panel-info" style="margin-bottom:20px;border:1px solid rgb(77,157,224);border-radius:0;box-shadow:rgba(0,0,0,.05) 0 1px 1px">
+<div class="panel-heading" style="padding:10px 15px;border-bottom:1px solid rgb(77,157,224)"><h3 class="panel-title" style="margin:0">NovixLink 德国法兰克福 VPS｜AS9929 回程优化与 RAID10</h3></div>
+<div class="panel-body" style="padding:15px">
+<p style="margin-top:0;margin-bottom:1em">NovixLink 的德国 VPS 明确定位为法兰克福 IDC 机房 IP、中国大陆方向优化回程。其产品公告介绍，大陆去程使用 BGP 骨干网络，回程接入中国联通 CUII AS9929，面向电信、联通和移动提供优化回程；产品采用 SSD 存储和 RAID10，并接入 Tier-1 全球骨干网络。这个组合更适合需要国内与欧洲之间双向访问的业务，例如国内后台团队维护欧洲站点、跨境应用接口或欧洲节点之间的数据交换。</p>
+<p style="margin-top:0;margin-bottom:1em">与只强调大端口的德国 VPS 相比，NovixLink 的卖点是路由策略与存储冗余。DigVPS 收录的配置从 768MB 内存、10GB SSD 起步，逐步增加到 4GB 内存、40GB SSD，带宽为 100–200Mbps，流量按双向计算。由于产品使用广播 IDC IP，官方也明确不保证流媒体解锁，并不接受以 IP 质量为理由的退款。需要特定流媒体、原生 IP 或住宅属性的项目，不宜把它当成默认选择。</p>
+<h4 style="margin:20px 0 10px;font-size:18px;line-height:1.5">RAID10 对 VPS 用户意味着什么？</h4>
+<p style="margin:0 0 1em">RAID10 是底层存储的冗余与性能方案之一，能降低单块物理盘故障造成的服务中断风险，但不能替代异地备份，也不能保证用户误删数据后一定能恢复。选择这类德国云服务器时，仍要确认快照功能、备份周期、保留时间以及数据恢复是否收费。小型网站至少应保留数据库和上传目录的独立副本。</p>
+<div class="row justify-content-center mb-30-none"><div class="col-lg-6 col-md-6"><div class="popular-item"><div class="popular-thumb"><i class="flaticon-check"></i></div><div class="popular-content"><span class="info">配置一览</span><p>FRA-IDC VPS，4 档</p></div></div><div class="popular-item"><div class="popular-thumb"><i class="flaticon-file"></i></div><div class="popular-content"><span class="info">数据中心</span><p>德国法兰克福（Frankfurt）</p></div></div></div><div class="col-lg-6 col-md-6"><div class="knowledge-single"><div class="client-author quote-item"><div class="thumb"><img src="./djvps820_files/client02.png" style="width:63%" alt="服务器配置说明"></div><div class="content"><ul class="nulla-list"><li>大陆 BGP 去程</li><li>AS9929 优化回程</li><li>SSD 与 RAID10</li><li>广播 IDC IPv4</li></ul><p>注意&nbsp;<u>不承诺流媒体解锁</u>&nbsp;<u>IP 质量退款有限制</u></p><div class="ratings"><span class="info">NovixLink · 跨境连接</span></div></div></div></div></div></div>
+<p><b>NovixLink 选购建议　</b>国内与欧洲之间有持续访问需求、希望使用 AS9929 回程的用户可以关注；如果业务更看重德国本地访问，应同时测试欧洲不同运营商的路由，而不是只依据回国线路作判断。</p>
+<p style="margin:0 0 1em"><img class="de-cloud-shot" src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fnovixlink.com%2F?vpw=900&vph=600&w=1200&requeue=true" alt="NovixLink 官方网站首页截图" loading="lazy" width="900" height="600"></p>
+<h4 style="margin:22px 0 10px;font-size:18px;line-height:1.5;font-weight:600;color:#1e73be">FRA-IDC VPS 配置（4档）</h4><div style="overflow-x:auto"><table class="table table-bordered"><thead><tr><th>型号</th><th>CPU</th><th>内存</th><th>SSD（RAID10）</th><th>带宽</th><th>月流量</th></tr></thead><tbody>
+<tr><td>FRA-IDC Lite</td><td>1 核</td><td>768MB</td><td>10GB</td><td>100Mbps</td><td>500GB 双向</td></tr>
+<tr><td>FRA-IDC Basic</td><td>1 核</td><td>1GB</td><td>10GB</td><td>125Mbps</td><td>1TB 双向</td></tr>
+<tr><td>FRA-IDC Pro</td><td>2 核</td><td>2GB</td><td>30GB</td><td>150Mbps</td><td>2TB 双向</td></tr>
+<tr><td>FRA-IDC Ultra</td><td>4 核</td><td>4GB</td><td>40GB</td><td>200Mbps</td><td>4TB 双向</td></tr>
+</tbody></table></div>
+</div></div>
+
+<div id="5" style="padding-top:100px"></div>
+<div class="panel panel-info" style="margin-bottom:20px;border:1px solid rgb(77,157,224);border-radius:0;box-shadow:rgba(0,0,0,.05) 0 1px 1px">
+<div class="panel-heading" style="padding:10px 15px;border-bottom:1px solid rgb(77,157,224)"><h3 class="panel-title" style="margin:0">YT.NET 德国法兰克福 VPS｜AMD EPYC 与 AS9929</h3></div>
+<div class="panel-body" style="padding:15px">
+<p style="margin-top:0;margin-bottom:1em">YT.NET 的德国云服务器系列以法兰克福为节点，DigVPS 收录的产品介绍标注 AMD EPYC 7K62 处理器与大陆精品线路，三档配置从 1 核 1GB 到 4 核 4GB。对需要在德国部署 API、企业展示站或跨境业务后台的用户来说，这类规格比较容易按项目规模分配：轻量站点可先用入门档，数据库与多个服务进程共存时则更适合中高档。</p>
+<p style="margin-top:0;margin-bottom:1em">YT.NET 官方网站将业务定位为服务器运维、软件开发、跨境加速和技术支持，同时提供标准 VPS、独立服务器及定制服务器等产品。德国法兰克福产品的测评记录显示，样本节点的去回程路径包含 AS9929，但不同运营商方向并不完全一致。实际体验要结合当前 IP、网络运营商和测试时间判断，不能将单次路由结果理解为所有用户的固定路径。</p>
+<h4 style="margin:20px 0 10px;font-size:18px;line-height:1.5">选德国 9929 VPS，先确认去程和回程</h4>
+<p style="margin:0 0 1em">“9929 线路”可能只描述某一方向，甚至只覆盖部分运营商。建议从国内电信、联通、移动分别执行 MTR，记录去程与回程，再测试 SSH 交互、网站后台和实际文件传输。YT.NET 的配置流量为双向统计，备份下载、网站图片和用户上传都要纳入月度预算。</p>
+<div class="row justify-content-center mb-30-none"><div class="col-lg-6 col-md-6"><div class="popular-item"><div class="popular-thumb"><i class="flaticon-check"></i></div><div class="popular-content"><span class="info">配置一览</span><p>DE.FRA 系列，3 档</p></div></div><div class="popular-item"><div class="popular-thumb"><i class="flaticon-file"></i></div><div class="popular-content"><span class="info">数据中心</span><p>德国法兰克福（Frankfurt）</p></div></div></div><div class="col-lg-6 col-md-6"><div class="knowledge-single"><div class="client-author quote-item"><div class="thumb"><img src="./djvps820_files/client02.png" style="width:63%" alt="服务器配置说明"></div><div class="content"><ul class="nulla-list"><li>AMD EPYC 7K62</li><li>德国法兰克福节点</li><li>产品标注大陆精品线路</li><li>300–400Mbps 端口</li></ul><p>注意&nbsp;<u>线路按运营商区分</u>&nbsp;<u>流量双向计量</u></p><div class="ratings"><span class="info">YT.NET · 跨境业务部署</span></div></div></div></div></div></div>
+<p><b>YT.NET 选购建议　</b>如果国内员工和欧洲访客都需要访问同一套业务，建议把国内三网与欧洲本地访问列入验收清单。网站主要面向欧洲用户时，CPU、内存和本地互联同样重要，不必为了线路标签牺牲应用资源。</p>
+<p style="margin:0 0 1em"><img class="de-cloud-shot" src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fwww.yt.net%2F?vpw=900&vph=600&w=1200&requeue=true" alt="YT.NET 官方网站首页截图" loading="lazy" width="900" height="600"></p>
+<h4 style="margin:22px 0 10px;font-size:18px;line-height:1.5;font-weight:600;color:#1e73be">德国法兰克福 DE.FRA 配置（3档）</h4><div style="overflow-x:auto"><table class="table table-bordered"><thead><tr><th>型号</th><th>CPU</th><th>内存</th><th>SSD</th><th>端口带宽</th><th>月流量</th></tr></thead><tbody>
+<tr><td>DE.FRA.A</td><td>1 核</td><td>1GB</td><td>10GB</td><td>300Mbps</td><td>500GB 双向</td></tr>
+<tr><td>DE.FRA.B</td><td>2 核</td><td>2GB</td><td>20GB</td><td>350Mbps</td><td>1TB 双向</td></tr>
+<tr><td>DE.FRA.C</td><td>4 核</td><td>4GB</td><td>50GB</td><td>400Mbps</td><td>2TB 双向</td></tr>
+</tbody></table></div>
+</div></div>
+
+<div id="6" style="padding-top:100px"></div>
+<div class="panel panel-info" style="margin-bottom:20px;border:1px solid rgb(77,157,224);border-radius:0;box-shadow:rgba(0,0,0,.05) 0 1px 1px">
+<div class="panel-heading" style="padding:10px 15px;border-bottom:1px solid rgb(77,157,224)"><h3 class="panel-title" style="margin:0">YUNYOO 云悠德国 VPS｜EPYC 7K62 与法兰克福 9929</h3></div>
+<div class="panel-body" style="padding:15px">
+<p style="margin-top:0;margin-bottom:1em">YUNYOO 的德国节点位于法兰克福，C.Std 系列使用 EPYC 7002 系列处理器，产品介绍标注 9929 回国优化线路，并采用流量计费方式。与只提供极小系统盘的入门 VPS 相比，这个系列从 10GB 存储起步，后续档位增加到 30GB；同时提供 Windows 安装和快照或备份选项，适合需要图形化系统测试、运行小型业务程序或搭建网站的用户。</p>
+<p style="margin-top:0;margin-bottom:1em">DigVPS 收录的配置从 1 核 1GB、200Mbps 端口开始，较高档位提升到 8 核 8GB 和 300Mbps。需要留意的是，产品的流量按进出双向统计，且不同型号的流量额度不同。Windows 系统通常比精简 Linux 系统占用更多内存，1GB 档不适合长期运行多个服务；若要安装 Windows 并同时部署数据库，建议从 4GB 内存规格起评估。</p>
+<h4 style="margin:20px 0 10px;font-size:18px;line-height:1.5">德国 9929 线路是否适合所有用户？</h4>
+<p style="margin:0 0 1em">不一定。9929 优化更关注特定运营商到中国大陆的路径，对德国本地用户的访问速度并不能仅凭线路名称判断。YUNYOO 也有普通线路或不同上游的其他地区产品，不能把其他节点的体验直接套用到法兰克福。部署前应使用实际分配的德国 IP，分别测试国内三网、德国本地和目标欧洲国家的访问表现。</p>
+<div class="row justify-content-center mb-30-none"><div class="col-lg-6 col-md-6"><div class="popular-item"><div class="popular-thumb"><i class="flaticon-check"></i></div><div class="popular-content"><span class="info">配置一览</span><p>法兰克福 C.Std 系列，5 档</p></div></div><div class="popular-item"><div class="popular-thumb"><i class="flaticon-file"></i></div><div class="popular-content"><span class="info">数据中心</span><p>德国法兰克福（Frankfurt）</p></div></div></div><div class="col-lg-6 col-md-6"><div class="knowledge-single"><div class="client-author quote-item"><div class="thumb"><img src="./djvps820_files/client02.png" style="width:63%" alt="服务器配置说明"></div><div class="content"><ul class="nulla-list"><li>EPYC 7002 系列</li><li>9929 回国优化线路</li><li>可安装 Windows</li><li>支持快照或备份选项</li></ul><p>注意&nbsp;<u>双向流量计量</u>&nbsp;<u>Windows 建议更高内存</u></p><div class="ratings"><span class="info">YUNYOO · Windows 与网站部署</span></div></div></div></div></div></div>
+<p><b>YUNYOO 选购建议　</b>需要 Windows 镜像或较灵活的配置选择时，可以比较中高档；如果只是部署静态网站，先确认是否真的需要 Windows，Linux 通常更节省内存。</p>
+<p style="margin:0 0 1em"><img class="de-cloud-shot" src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fwww.yunyoo.cc%2F?vpw=900&vph=600&w=1200&requeue=true" alt="YUNYOO 官方网站首页截图" loading="lazy" width="900" height="600"></p>
+<h4 style="margin:22px 0 10px;font-size:18px;line-height:1.5;font-weight:600;color:#1e73be">法兰克福 C.Std 配置（5档）</h4><div style="overflow-x:auto"><table class="table table-bordered"><thead><tr><th>型号</th><th>CPU</th><th>内存</th><th>SSD</th><th>端口带宽</th><th>月流量</th></tr></thead><tbody>
+<tr><td>C.Std - Mini</td><td>1 核</td><td>1GB</td><td>10GB</td><td>200Mbps</td><td>400GB 双向</td></tr>
+<tr><td>C.Std - Basic</td><td>2 核</td><td>1GB</td><td>20GB</td><td>200Mbps</td><td>600GB 双向</td></tr>
+<tr><td>C.Std - Plus</td><td>2 核</td><td>2GB</td><td>30GB</td><td>200Mbps</td><td>800GB 双向</td></tr>
+<tr><td>C.Std - Pro</td><td>4 核</td><td>4GB</td><td>30GB</td><td>300Mbps</td><td>1.2TB 双向</td></tr>
+<tr><td>C.Std - Pro</td><td>8 核</td><td>8GB</td><td>30GB</td><td>300Mbps</td><td>2TB 双向</td></tr>
+</tbody></table></div>
+</div></div>
+
+<div id="7" style="padding-top:100px"></div>
+<div class="panel panel-info" style="margin-bottom:20px;border:1px solid rgb(77,157,224);border-radius:0;box-shadow:rgba(0,0,0,.05) 0 1px 1px">
+<div class="panel-heading" style="padding:10px 15px;border-bottom:1px solid rgb(77,157,224)"><h3 class="panel-title" style="margin:0">AkileCloud 德国 VPS｜DE 9929 与 DEBGP 双节点</h3></div>
+<div class="panel-body" style="padding:15px">
+<p style="margin-top:0;margin-bottom:1em">AkileCloud 的德国云服务器分成 DE 9929 和 DEBGP Base 两类节点。前者面向中国大陆优化，后者更接近普通 BGP 国际网络，适合的用户并不一样。需要国内团队访问德国服务器时，可以重点测试 DE 9929 的回程表现；网站访客主要在德国和欧洲时，则应同时观察欧洲本地互联、节点负载和实际路由，不要只根据“9929”或“BGP”标签下结论。</p>
+<p style="margin-top:0;margin-bottom:1em">官方德国 VPS 页面列出两个节点、多个配置，端口规格覆盖 100Mbps 至 2Gbps。DE 9929 系列既有按流量计费的入门配置，也有标注不限流量的独享端口档位；DEBGP Base 则提供较高端口和不同流量组合。这里特别要区分“端口带宽”和“独享带宽”：端口上限不等于整段时间都能持续跑满，标注独享的方案也应确认适用范围与公平使用规则。</p>
+<h4 style="margin:20px 0 10px;font-size:18px;line-height:1.5">德国 VPS 的 IP 是否属于原生地址？</h4>
+<p style="margin:0 0 1em">德国节点不自动等于德国原生 IP，更不等于住宅 IP。若网站、广告平台或支付系统需要识别德国地区，建议检查 IP 的注册国家、ASN、地理数据库定位和目标平台的实际识别结果。AkileCloud 当前德国节点页面未将这些方案标记为原生或住宅 IP，因此不宜把它们当作住宅网络用途来购买。</p>
+<div class="row justify-content-center mb-30-none"><div class="col-lg-6 col-md-6"><div class="popular-item"><div class="popular-thumb"><i class="flaticon-check"></i></div><div class="popular-content"><span class="info">配置一览</span><p>DE 9929 与 DEBGP Base，多档</p></div></div><div class="popular-item"><div class="popular-thumb"><i class="flaticon-file"></i></div><div class="popular-content"><span class="info">数据中心</span><p>德国节点（法兰克福区域产品）</p></div></div></div><div class="col-lg-6 col-md-6"><div class="knowledge-single"><div class="client-author quote-item"><div class="thumb"><img src="./djvps820_files/client02.png" style="width:63%" alt="服务器配置说明"></div><div class="content"><ul class="nulla-list"><li>DE 9929 优化节点</li><li>DEBGP Base 节点</li><li>100Mbps–2Gbps 端口规格</li><li>流量版与不限流量版</li></ul><p>注意&nbsp;<u>不标注原生住宅 IP</u>&nbsp;<u>核实流量策略</u></p><div class="ratings"><span class="info">AkileCloud · 双线路选择</span></div></div></div></div></div></div>
+<p><b>AkileCloud 选购建议　</b>先确定需要大陆优化还是欧洲本地网络，再对照具体节点选配置。不要把 DE 9929 与 DEBGP Base 混为同一条线路，也不要仅凭端口数值推断实际下载速度。</p>
+<p style="margin:0 0 1em"><img class="de-cloud-shot" src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fakile.ai%2F?vpw=900&vph=600&w=1200&requeue=true" alt="AkileCloud 官方网站首页截图" loading="lazy" width="900" height="600"></p>
+<h4 style="margin:22px 0 10px;font-size:18px;line-height:1.5;font-weight:600;color:#1e73be">德国 DE 9929 节点配置</h4><div style="overflow-x:auto"><table class="table table-bordered"><thead><tr><th>型号</th><th>CPU</th><th>内存</th><th>存储</th><th>端口带宽</th><th>月流量</th></tr></thead><tbody>
+<tr><td>DE9929-Starter</td><td>1 vCPU</td><td>1GB</td><td>10GB</td><td>500Mbps</td><td>1TB</td></tr>
+<tr><td>DE9929-Standard</td><td>1 vCPU</td><td>1GB</td><td>20GB</td><td>500Mbps</td><td>2TB</td></tr>
+<tr><td>DE9929-Pro</td><td>2 vCPU</td><td>2GB</td><td>20GB</td><td>500Mbps</td><td>4TB</td></tr>
+<tr><td>DE9929-Max</td><td>4 vCPU</td><td>4GB</td><td>20GB</td><td>500Mbps</td><td>8TB</td></tr>
+<tr><td>DE9929-100M 独享</td><td>4 vCPU</td><td>4GB</td><td>20GB</td><td>100Mbps 独享</td><td>不限量</td></tr>
+<tr><td>DE9929-300M 独享</td><td>4 vCPU</td><td>8GB</td><td>40GB</td><td>300Mbps 独享</td><td>不限量</td></tr>
+<tr><td>DE9929-1000M 独享</td><td>4 vCPU</td><td>8GB</td><td>40GB</td><td>1Gbps 独享</td><td>不限量</td></tr>
+<tr><td>DE9929-2000M 独享</td><td>8 vCPU</td><td>8GB</td><td>40GB</td><td>2Gbps 独享</td><td>不限量</td></tr>
+</tbody></table></div>
+<h4 style="margin:22px 0 10px;font-size:18px;line-height:1.5;font-weight:600;color:#1e73be">德国 DEBGP Base 节点配置</h4><div style="overflow-x:auto"><table class="table table-bordered"><thead><tr><th>型号</th><th>CPU</th><th>内存</th><th>存储</th><th>端口带宽</th><th>月流量</th></tr></thead><tbody>
+<tr><td>DEBase-Lite</td><td>1 vCPU</td><td>1GB</td><td>10GB</td><td>2Gbps</td><td>3TB</td></tr>
+<tr><td>DEBase-Standard</td><td>1 vCPU</td><td>2GB</td><td>10GB</td><td>2Gbps</td><td>6TB</td></tr>
+<tr><td>DEBase-UNLIMITED-500M</td><td>1 vCPU</td><td>2GB</td><td>10GB</td><td>500Mbps</td><td>不限量</td></tr>
+<tr><td>DEBase-UNLIMITED-1000M</td><td>1 vCPU</td><td>3GB</td><td>20GB</td><td>1Gbps</td><td>不限量</td></tr>
+</tbody></table></div>
+</div></div>
+
+<p id="dhf-152"></p>
+<p style="margin-top:1.4em;margin-bottom:1.4em"><span style="font-size:20px"><b>德国 VPS 应该选法兰克福还是其他欧洲机房？</b></span></p>
+<p>如果访客集中在德国，法兰克福是值得优先测试的网络枢纽，但具体城市仍应结合目标用户分布、上游网络和业务服务器之间的调用关系决定。欧洲用户分布在多个国家时，可以从德国、荷兰、法国等节点各部署测试实例，用同一组页面和 API 请求比较完整响应时间。不要只用一次 Ping 决定机房。</p>
+<p style="margin-top:1.4em;margin-bottom:1.4em"><span style="font-size:20px"><b>德国云服务器适合国内用户建站吗？</b></span></p>
+<p>可以，但要看主要访客在哪里。若客户集中在德国和欧洲，德国 VPS 能减少用户到源站的地理距离；如果主要流量来自中国大陆，跨境链路可能成为瓶颈，应先确认三网路由、晚高峰丢包和页面加载时间。国内访问体验不能单靠机房位置推断。</p>
+<p style="margin-top:1.4em;margin-bottom:1.4em"><span style="font-size:20px"><b>德国 VPS 的 9929、CN2 GIA 和普通 BGP 有什么区别？</b></span></p>
+<p>它们描述的是不同网络路径或产品定位。CN2 GIA、AS9929 常用于说明面向中国大陆的优化网络，但必须进一步确认具体运营商的去程和回程；普通国际 BGP 更侧重全球互联，可能更适合欧洲本地或国际访问。线路名称不是速度保证，实际 IP 的路由测试更有参考价值。</p>
+<p style="margin-top:1.4em;margin-bottom:1.4em"><span style="font-size:20px"><b>德国 VPS 需要多大内存？</b></span></p>
+<p>静态网站、轻量 API 或测试环境可以从 1GB–2GB 开始；WordPress、数据库和多个后台服务同时运行，建议从 4GB 起评估；有较多并发请求、缓存或任务队列时，还要观察实际内存峰值和 Swap 使用。CPU 核数增加不一定能解决内存不足。</p>
+<p style="margin-top:1.4em;margin-bottom:1.4em"><span style="font-size:20px"><b>德国云服务器的月流量怎么算？</b></span></p>
+<p>先确认套餐按出站、双向还是峰值计费。本文列出的双向流量需要把上传和下载一起计算，网站图片、用户上传、备份同步、系统更新和远程下载都会占用额度。以 1TB 双向流量为例，平均每天约 34GB 的进出总量就会接近月限额，流量较大的站点应预留余量。</p>
+<p style="margin-top:1.4em;margin-bottom:1.4em"><span style="font-size:20px"><b>德国 VPS 的 IP 一定是德国原生 IP 吗？</b></span></p>
+<p>不一定。机房位于德国、IP 注册国家为德国、IP 数据库识别为德国以及平台认定为原生 IP，是不同概念。需要德国地区识别的业务，建议检查 ASN、注册信息和多个 IP 数据库，并在目标平台上验证；不要把广播 IP 或 IDC 地址当成住宅 IP。</p>
+<p style="margin-top:1.4em;margin-bottom:1.4em"><span style="font-size:20px"><b>德国云服务器需要购买备份吗？</b></span></p>
+<p>只要服务器上有网站文件、订单、数据库或用户资料，就应该规划独立备份。快照适合快速回滚，但不能代替异地副本。购买前确认备份频率、保留周期、恢复方式和费用，并定期做一次真实恢复测试。</p>
+</div></div></section>
+
+<section class="knowledge-section padding-bottom"><div class="container"><div class="section-header"><h2 class="title">相关文章</h2></div><div class="row justify-content-center mb-30-none">
+<div class="col-lg-6 col-md-10"><div class="knowledge-item"><div class="knowledge-thumb"><img src="./djvps820_files/know1.png" alt="德国服务器机房与网络选择"></div><div class="knowledge-content"><h4 class="title"><a href="/germany-server-comparison.html">德国服务器租用与独立服务器配置对比</a></h4><p>需要整台物理服务器时，进一步比较机房位置、硬盘组合和带宽计费方式。</p></div></div></div>
+<div class="col-lg-6 col-md-10"><div class="knowledge-item"><div class="knowledge-thumb"><img src="./djvps820_files/know2.png" alt="美国云服务器"></div><div class="knowledge-content"><h4 class="title"><a href="/us-server-comparison.html">美国 VPS 与云服务器线路配置对比</a></h4><p>把美国机房的网络线路、月流量与德国节点放在相同业务场景下比较。</p></div></div></div>
+<div class="col-lg-6 col-md-10"><div class="knowledge-item"><div class="knowledge-thumb"><img src="./djvps820_files/know3.png" alt="海外服务器访问速度"></div><div class="knowledge-content"><h4 class="title"><a href="/overseas-server-website-bandwidth-concurrent-users-calculation.html">海外服务器部署网站需要多大带宽？</a></h4><p>根据访客数、文件体积和并发下载估算业务带宽。</p></div></div></div>
+<div class="col-lg-6 col-md-10"><div class="knowledge-item"><div class="knowledge-thumb"><img src="./djvps820_files/know4.png" alt="服务器IP属性"></div><div class="knowledge-content"><h4 class="title"><a href="/origin-ip-detection-methods.html">原生 IP 怎么检测？服务器 IP 归属判断</a></h4><p>区分机房位置、IP 注册国家和平台定位结果，减少地区识别误判。</p></div></div></div>
+</div></div></section>
+
+<div class="have-questions-section mb--70--145"><div class="container"><div class="have-question-wrapper"><div class="row"><div class="col-lg-12"><div class="have-question-content">
+<h2 class="title">德国云服务器怎么选</h2><p>先确认访客主要来自德国、欧洲还是中国大陆，再按业务需要选择普通国际网络、9929 回程或 CN2 GIA。配置方面先估算内存和磁盘，再核对双向流量、备份策略与 IP 属性。</p>
+<div class="col-lg-12 col-md-6"><span class="popular-item"><div class="popular-content"><a href="/germany-server-comparison.html" class="info">德国独立服务器</a> <a href="/us-server-comparison.html" class="info">美国云服务器</a> <a href="/jpcloud.html" class="info">日本云服务器</a> <a href="/hongkongcloud.html" class="info">香港云服务器</a></div></span></div>
+</div></div></div></div></div></div>
+
+<div class="dianshi-global" id="" name=""><div class="tpm1-anchor-widget--simple is-fixed is-def-hidden is-center" style="top:0"><div class="tpm1-anchor-widget--simple__inner">
+<div class="tpm1-anchor-widget--simple__hd">德国云服务器</div><div class="tpm1-anchor-widget--simple__bd" style="max-height:65vh;overflow-y:auto"><ul class="tpm1-anchor-widget--simple__list">
+<li class="tpm1-anchor-widget--simple__item"><a href="#1" class="tpm1-anchor-widget--simple__item-link">AkkoCloud<br><span style="font-weight:700;color:#ff0000">（CN2 GIA）</span></a></li>
+<li class="tpm1-anchor-widget--simple__item"><a href="#2" class="tpm1-anchor-widget--simple__item-link">BageVM<br><span style="font-weight:700;color:#ff0000">（7950X / DDR5）</span></a></li>
+<li class="tpm1-anchor-widget--simple__item"><a href="#3" class="tpm1-anchor-widget--simple__item-link">Evoxt<br><span style="font-weight:700;color:#ff0000">（法兰克福 VPS）</span></a></li>
+<li class="tpm1-anchor-widget--simple__item"><a href="#4" class="tpm1-anchor-widget--simple__item-link">NovixLink<br><span style="font-weight:700;color:#ff0000">（AS9929 回程）</span></a></li>
+<li class="tpm1-anchor-widget--simple__item"><a href="#5" class="tpm1-anchor-widget--simple__item-link">YT.NET<br><span style="font-weight:700;color:#ff0000">（EPYC / 9929）</span></a></li>
+<li class="tpm1-anchor-widget--simple__item"><a href="#6" class="tpm1-anchor-widget--simple__item-link">YUNYOO<br><span style="font-weight:700;color:#ff0000">（EPYC 7K62）</span></a></li>
+<li class="tpm1-anchor-widget--simple__item"><a href="#7" class="tpm1-anchor-widget--simple__item-link">AkileCloud<br><span style="font-weight:700;color:#ff0000">（9929 / BGP）</span></a></li>
+<li class="tpm1-anchor-widget--simple__item"><a href="#dhf-152" class="tpm1-anchor-widget--simple__item-link">常见问题</a></li>
+</ul></div><div class="tpm1-anchor-widget--simple__btn"></div></div></div></div>
+
+{% include common/footer.html %}
+{% include common/legacy-vendor-scripts.html %}
+{% include common/scripts.html %}
+</body>
+</html>
