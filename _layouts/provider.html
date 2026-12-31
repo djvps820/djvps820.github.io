@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="zh-CN"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{{ page.name | escape }}服务器套餐、线路与网络评测｜DJVPS820</title>
+<title>{% if page.provider_id == "vmiss" %}VMISS 海外节点与独立服务器产品资料｜DJVPS820{% else %}{{ page.name | escape }}服务器套餐、线路与网络评测｜DJVPS820{% endif %}</title>
 <meta name="description" content="{{ page.description | default: page.excerpt | strip_html | normalize_whitespace | truncate: 155 | escape }}">
 <meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="{{ page.url | absolute_url }}">
 <link rel="icon" href="/favicon.png">
@@ -11,7 +11,7 @@
 </head><body>
 {% include common/header.html %}<main class="idc-review-shell idc-provider-page{% if page.provider_id == "dogyun" %} dogyun-review-page{% endif %}">
 <div class="idc-review-topline"><nav class="idc-breadcrumb" aria-label="面包屑"><a href="/">首页</a><span>/</span><a href="/idc/">IDC 服务商</a><span>/</span><span aria-current="page">{{ page.name | escape }}</span></nav><span class="provider-updated">资料更新：{{ page.updated | default: "待核对" }}</span></div>
-<header class="idc-review-hero"><div class="eyebrow">IDC PROVIDER REVIEW · DJVPS820</div><h1>{{ page.name | escape }}服务器套餐、机房地区与线路资料</h1><p>{{ page.description | escape }}</p>
+<header class="idc-review-hero"><div class="eyebrow">IDC PROVIDER REVIEW · DJVPS820</div><h1>{% if page.provider_id == "vmiss" %}VMISS 海外 VPS 节点与独立服务器产品资料{% else %}{{ page.name | escape }}服务器套餐、机房地区与线路资料{% endif %}</h1><p>{{ page.description | escape }}</p>
 <div class="idc-review-meta">{% for region in page.regions %}<span>{{ region }}</span>{% endfor %}{% for category in page.categories %}<span>{{ category }}</span>{% endfor %}<span>独立资料页</span></div>
 {% if page.official_url %}<div class="idc-review-actions"><a class="secondary" href="{{ page.official_url }}" target="_blank" rel="nofollow noopener">访问服务商官网</a></div>{% endif %}
 <div class="idc-review-kpis">
@@ -26,7 +26,7 @@
 <div class="idc-review-layout"><article class="idc-review-main">
 
 <section class="idc-review-section dogyun-reference-section" id="provider-content">
-<h2>{{ page.name | escape }}产品系列、配置与网络评测</h2>
+<h2>{% if page.provider_id == "vmiss" %}VMISS 各地区产品系列与配置说明{% else %}{{ page.name | escape }}产品系列、配置与网络评测{% endif %}</h2>
 <div class="idc-rich-content dogyun-reference-content">{{ content }}</div>
 </section>
 
@@ -40,6 +40,9 @@
 <a href="#japan">日本 VPS</a><a href="#tokyo">东京 Intel VPS</a><a href="#osaka-epyc">大阪 EPYC 9354P</a><a href="#osaka-ryzen">大阪 Ryzen 9 7950X</a>
 <a href="#united-states">美国洛杉矶 VPS</a><a href="#la-optimised">AMD Optimised CN2 GIA</a><a href="#la-isp">ISP 双 ISP IP</a><a href="#la-amd-intel">AMD/Intel VPS</a><a href="#la-intel">Intel Platinum 8452Y</a><a href="#la-ryzen">Ryzen 9 7950X</a><a href="#la-global">Global 国际网络</a><a href="#la-vds">AMD VDS</a><a href="#la-performance">AMD EPYC 7003 Performance</a>
 <a href="#network-types">线路类型区别</a><a href="#ip-address">双 ISP 与 IP 属性</a><a href="#hardware">CPU、NVMe 与带宽</a><a href="#selection">VPS 选购建议</a><a href="#checklist">购买前核对事项</a><a href="#deployment-notes">部署注意事项</a><a href="#faq">常见问题</a>
+{% elsif page.provider_id == "vmiss" %}
+<a href="#product-directory">产品目录与地区导航</a>
+<a href="#hk-bgp">香港优化 BGP</a><a href="#hk-dc2">香港 BGP DC2</a><a href="#hk-dc3">香港 BGP DC3</a><a href="#hk-std">香港三网标准网络</a><a href="#hk-intl">香港国际线路</a><a href="#jp-osa-iij">大阪 IIJ</a><a href="#jp-tky-bgp">东京 BGP</a><a href="#jp-tky-iij">东京 IIJ</a><a href="#jp-tky-tri">东京三网优化</a><a href="#kr-seoul">韩国首尔国际线路</a><a href="#us-tri">洛杉矶三网优化</a><a href="#us-tri-dc2">洛杉矶三网优化 DC2</a><a href="#us-9929">洛杉矶 AS9929</a><a href="#us-cmin2">洛杉矶 CMIN2</a><a href="#us-cn2">洛杉矶 CN2 GIA</a><a href="#hk-dedicated">香港独立服务器</a><a href="#us-dedicated">洛杉矶独立服务器</a><a href="#network-notes">线路类型与网络说明</a><a href="#hardware-traffic">硬件、带宽与流量</a><a href="#selection">节点选择建议</a><a href="#checklist">部署前检查事项</a><a href="#faq">常见问题</a>
 {% elsif page.provider_id == "bandwagon" %}
 <a href="#product-directory">产品目录与机房导航</a>
 <a href="#canada">加拿大温哥华</a><a href="#vancouver">CABC_6 CN2 GIA E-Commerce</a>
