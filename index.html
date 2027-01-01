@@ -87,9 +87,10 @@
     {% assign dotdot_featured = site.providers | where: "provider_id", "dotdotnetworks" %}
     {% assign rfchost_featured = site.providers | where: "provider_id", "rfchost" %}
     {% assign lcayun_featured = site.providers | where: "provider_id", "lcayun" %}
+    {% assign akile_featured = site.providers | where: "provider_id", "akile" %}
     {% assign rcvps_featured = site.providers | where: "provider_id", "rcvps" %}
-    {% assign other_featured = site.providers | where_exp: "provider", "provider.provider_id != 'zorocloud'" | reject: "provider_id", "vmiss" | reject: "provider_id", "yunyoo" | reject: "provider_id", "dotdotnetworks" | reject: "provider_id", "rfchost" | reject: "provider_id", "lcayun" | reject: "provider_id", "rcvps" %}
-    {% assign featured_providers = zoro_featured | concat: vmiss_featured | concat: yunyoo_featured | concat: dotdot_featured | concat: rfchost_featured | concat: lcayun_featured | concat: rcvps_featured | concat: other_featured | slice: 0, 12 %}
+    {% assign other_featured = site.providers | where_exp: "provider", "provider.provider_id != 'zorocloud'" | reject: "provider_id", "vmiss" | reject: "provider_id", "yunyoo" | reject: "provider_id", "dotdotnetworks" | reject: "provider_id", "rfchost" | reject: "provider_id", "lcayun" | reject: "provider_id", "rcvps" | reject: "provider_id", "akile" %}
+    {% assign featured_providers = zoro_featured | concat: vmiss_featured | concat: yunyoo_featured | concat: dotdot_featured | concat: rfchost_featured | concat: lcayun_featured | concat: rcvps_featured | concat: akile_featured | concat: other_featured | slice: 0, 12 %}
     <div class="portal-provider-grid">
       {% for provider in featured_providers %}
       <article class="portal-provider-card">
