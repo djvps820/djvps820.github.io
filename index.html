@@ -83,8 +83,9 @@
     </div>
     {% assign zoro_featured = site.providers | where: "provider_id", "zorocloud" %}
     {% assign vmiss_featured = site.providers | where: "provider_id", "vmiss" %}
-    {% assign other_featured = site.providers | where_exp: "provider", "provider.provider_id != 'zorocloud'" | reject: "provider_id", "vmiss" %}
-    {% assign featured_providers = zoro_featured | concat: vmiss_featured | concat: other_featured | slice: 0, 12 %}
+    {% assign yunyoo_featured = site.providers | where: "provider_id", "yunyoo" %}
+    {% assign other_featured = site.providers | where_exp: "provider", "provider.provider_id != 'zorocloud'" | reject: "provider_id", "vmiss" | reject: "provider_id", "yunyoo" %}
+    {% assign featured_providers = zoro_featured | concat: vmiss_featured | concat: yunyoo_featured | concat: other_featured | slice: 0, 12 %}
     <div class="portal-provider-grid">
       {% for provider in featured_providers %}
       <article class="portal-provider-card">
