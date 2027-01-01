@@ -1,5 +1,7 @@
 ---
 name: "Dotdot Networks"
+title: "Dotdot Networks 美国 VPS 怎么选？Global、CU4837、CN2 GIA 与独立服务器档案"
+keywords: ["Dotdot Networks", "Dotdot Networks VPS", "Dotdot Networks 美国 VPS", "美国 VPS", "美国 CN2 GIA VPS", "美国 CU4837 VPS", "CU9929 CMIN2", "美国多 IP VPS", "美国高防 VPS", "美国独立服务器", "AMD EPYC VPS"]
 provider_id: "dotdotnetworks"
 permalink: /idc/dotdotnetworks.html
 description: "Dotdot Networks 美国 VPS 与独立服务器资料档案，整理 Global 国际网络、CU4837、CN2 GIA、CU9929+CMIN2、多个 IPv4 地址 VPS、高防 VPS 及美国物理服务器系列，分别列出 AMD EPYC 配置、NVMe 容量、流量、端口和 IP 资源。"
