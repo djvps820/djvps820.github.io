@@ -57,7 +57,7 @@ tests:
 - **日本与韩国**：[日本 BGP](#jp-bgp)、[日本双 ISP](#jp-dual-isp)、[韩国 CN2](#kr-cn2)、[韩国 CN2 大带宽](#kr-cn2-large)
 - **美国与东南亚**：[美国 CN2](#us-cn2)、[美国 CN2 大带宽](#us-cn2-large)、[美国双 ISP](#us-dual-isp)、[越南双 ISP](#vn-dual-isp)、[新加坡及其他地区](#other-regions)
 - **台湾节点**：[台湾原生 IP 云服务器](#tw-cloud)、[台湾动态 IP](#tw-dynamic)
-- **物理服务器**：[香港 BGP 物理机](#hk-baremetal)、[香港 CN2 宿主机](#hk-cn2-host)、[台湾物理机](#tw-baremetal)、[韩国物理机与宿主机](#kr-baremetal)、[香港显卡服务器](#hk-gpu)、[美国宿主机](#us-host)、[美国多线服务器](#us-multiline)
+- **物理服务器**：[香港 BGP 物理机](#hk-baremetal)、[香港 CN2 物理服务器与宿主机](#hk-cn2-baremetal)、[台湾物理机](#tw-baremetal)、[韩国物理机与宿主机](#kr-baremetal)、[香港显卡服务器](#hk-gpu)、[美国宿主机](#us-host)、[美国多线服务器](#us-multiline)
 - **产品分析**：[DigVPS 历史测试记录](#historical-tests)、[线路与 IP 类型](#network-ip)、[云服务器与物理机区别](#cloud-vs-baremetal)、[选购建议](#selection)、[部署前核对](#checklist)、[常见问题](#faq)
 
 ## 香港 BGP 云服务器：弹性配置与大带宽档位 {#hk-bgp-cloud}
