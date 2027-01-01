@@ -1,14 +1,9 @@
 <!doctype html>
 <html lang="zh-CN"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{% if page.provider_id == "vmiss" %}VMISS 海外节点与独立服务器产品资料｜DJVPS820{% elsif page.provider_id == "dotdotnetworks" %}
-<a href="#product-directory">产品目录与产品类型</a>
-<a href="#global-vps">Global 国际网络 VPS</a><a href="#cu4837-vps">CU4837 联通优化 VPS</a><a href="#cn2gia-vps">CN2 GIA VPS</a><a href="#cu9929-cmin2-vps">CU9929 + CMIN2 VPS</a>
-<a href="#multi-ip-vps">多 IP VPS</a><a href="#anti-ddos-vps">Anti-DDoS 高防 VPS</a>
-<a href="#dedicated-server">美国独立服务器</a><a href="#host-server">EPYC 宿主机型</a><a href="#general-server">通用型物理服务器</a><a href="#multi-ip-dedicated">多 IP 物理服务器</a>
-<a href="#network-differences">线路类型区别</a><a href="#ip-notes">IP 地址与使用限制</a><a href="#resource-notes">资源与流量说明</a><a href="#selection">产品选择建议</a><a href="#checklist">部署前核对</a><a href="#faq">常见问题</a>
-{% elsif page.provider_id == "yunyoo" %}云悠 YUNYOO 海外 VPS 产品档案与机房资料｜DJVPS820{% elsif page.provider_id == "dotdotnetworks" %}Dotdot Networks 美国 VPS 与独立服务器产品资料｜DJVPS820{% else %}{{ page.name | escape }}服务器套餐、线路与网络评测｜DJVPS820{% endif %}</title>
+<title>{% if page.provider_id == "vmiss" %}VMISS 海外节点与独立服务器产品资料｜DJVPS820{% elsif page.provider_id == "yunyoo" %}云悠 YUNYOO 海外 VPS 产品档案与机房资料｜DJVPS820{% elsif page.provider_id == "dotdotnetworks" %}{{ page.title | default: "Dotdot Networks 美国 VPS 与独立服务器档案" | escape }}｜DJVPS820{% else %}{{ page.title | default: page.name | escape }}服务器产品资料与服务商档案｜DJVPS820{% endif %}</title>
 <meta name="description" content="{{ page.description | default: page.excerpt | strip_html | normalize_whitespace | truncate: 155 | escape }}">
+<meta name="keywords" content="{{ page.keywords | join: ', ' | escape }}">
 <meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="{{ page.url | absolute_url }}">
 <link rel="icon" href="/favicon.png">
 <link rel="stylesheet" href="/assets/css/site.css"><link rel="stylesheet" href="/assets/css/idc.css">
@@ -57,6 +52,12 @@
 <a href="#united-kingdom">英国节点</a><a href="#uk-coventry">考文垂 TCVM</a><a href="#uk-newcastle">纽卡斯尔 TCVM</a>
 <a href="#germany">德国节点</a><a href="#de-frankfurt">法兰克福 C.Std</a>
 <a href="#network-and-ip">网络与 IP 参数</a><a href="#selection">地区与业务选择</a><a href="#checklist">购买前核对</a><a href="#faq">常见问题</a>
+{% elsif page.provider_id == "dotdotnetworks" %}
+<a href="#product-directory">产品目录与产品类型</a>
+<a href="#global-vps">Global 国际网络 VPS</a><a href="#cu4837-vps">CU4837 联通优化 VPS</a><a href="#cn2gia-vps">CN2 GIA VPS</a><a href="#cu9929-cmin2-vps">CU9929 + CMIN2 VPS</a>
+<a href="#multi-ip-vps">多 IP VPS</a><a href="#anti-ddos-vps">Anti-DDoS 高防 VPS</a>
+<a href="#dedicated-server">美国独立服务器</a><a href="#host-server">EPYC 宿主机型</a><a href="#general-server">通用型物理服务器</a><a href="#multi-ip-dedicated">多 IP 物理服务器</a>
+<a href="#network-differences">线路类型区别</a><a href="#ip-notes">IP 地址与使用限制</a><a href="#resource-notes">资源与流量说明</a><a href="#selection">产品选择建议</a><a href="#checklist">部署前核对</a><a href="#faq">常见问题</a>
 {% elsif page.provider_id == "bandwagon" %}
 <a href="#product-directory">产品目录与机房导航</a>
 <a href="#canada">加拿大温哥华</a><a href="#vancouver">CABC_6 CN2 GIA E-Commerce</a>
