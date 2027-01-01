@@ -115,12 +115,12 @@ CU9929 + CMIN2 系列的主要特点是联通 CU9929 与移动 CMIN2 的组合�
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
 | 2C1G500GCNBGP | AMD EPYC 2 核 | 1GB DDR4 | 10GB | 500GB 双向 | 50Mbps | 1 个 | KVM |
 | 2C1G3MCNBGP | AMD EPYC 2 核 | 1GB DDR4 | 10GB | 不限流量 | 3Mbps | 1 个 | KVM |
-| 4C2G1TCNBGP | AMD EPYC 4 核 | 2GB DDR4 | 20GB | 1TB 双向 | 100Mbps | 1 个 | KVM |
-| 6C4G2TCNBGP | AMD EPYC 6 核 | 4GB DDR4 | 30GB | 2TB 双向 | 200Mbps | 1 个 | KVM |
+| 4C2G1TCNBGP | AMD EPYC 4 核 | 2GB DDR4 | 20GB | 1TB 双向 | 50Mbps | 1 个 | KVM |
+| 6C4G2TCNBGP | AMD EPYC 6 核 | 4GB DDR4 | 30GB | 2TB 双向 | 100Mbps | 1 个 | KVM |
 | 4C2G10MCNBGP | AMD EPYC 4 核 | 2GB DDR4 | 20GB | 不限流量 | 10Mbps | 1 个 | KVM |
-| 8C6G4TCNBGP | AMD EPYC 8 核 | 6GB DDR4 | 50GB | 4TB 双向 | 300Mbps | 1 个 | KVM |
-| 10C8G6TCNBGP | AMD EPYC 10 核 | 8GB DDR4 | 60GB | 6TB 双向 | 300Mbps | 1 个 | KVM |
-| 12C10G8TCNBGP | AMD EPYC 12 核 | 10GB DDR4 | 80GB | 8TB 双向 | 500Mbps | 1 个 | KVM |
+| 8C6G4TCNBGP | AMD EPYC 8 核 | 6GB DDR4 | 50GB | 4TB 双向 | 100Mbps | 1 个 | KVM |
+| 10C8G6TCNBGP | AMD EPYC 10 核 | 8GB DDR4 | 60GB | 6TB 双向 | 200Mbps | 1 个 | KVM |
+| 12C10G8TCNBGP | AMD EPYC 12 核 | 10GB DDR4 | 80GB | 8TB 双向 | 200Mbps | 1 个 | KVM |
 | 14C12G12TCNBGP | AMD EPYC 14 核 | 12GB DDR4 | 100GB | 12TB 双向 | 500Mbps | 1 个 | KVM |
 | 6C4G30MCNBGP | AMD EPYC 6 核 | 4GB DDR4 | 30GB | 不限流量 | 30Mbps | 1 个 | KVM |
 | 16C14G16TCNBGP | AMD EPYC 16 核 | 14GB DDR4 | 120GB | 16TB 双向 | 500Mbps | 1 个 | KVM |
